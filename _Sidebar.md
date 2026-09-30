@@ -55,3 +55,5 @@
 - Call budget 15: [한국어](Page-Budget-15-KO) / [English](Page-Budget-15-EN)
 
 - CoNaLa audit 16: [한국어](CoNaLa-Audit-16-KO) / [English](CoNaLa-Audit-16-EN)
+
+- Laya relevance 17/17b: [한국어](Laya-Relevance-17-KO) / [English](Laya-Relevance-17-EN)
