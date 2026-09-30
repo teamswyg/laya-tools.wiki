@@ -94,3 +94,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Call-cost claim learning 20: [한국어](Cost-Claim-20-KO) / [English](Cost-Claim-20-EN)
 
 - Cheap score-spread features 21: [한국어](Score-Spread-21-KO) / [English](Score-Spread-21-EN)
+
+- Shallow page-gain claims 22: [한국어](Shallow-Claim-22-KO) / [English](Shallow-Claim-22-EN)
