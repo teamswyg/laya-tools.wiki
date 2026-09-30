@@ -96,3 +96,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Cheap score-spread features 21: [한국어](Score-Spread-21-KO) / [English](Score-Spread-21-EN)
 
 - Shallow page-gain claims 22: [한국어](Shallow-Claim-22-KO) / [English](Shallow-Claim-22-EN)
+
+- Claim input signal audit 23: [한국어](Claim-Signal-Audit-23-KO) / [English](Claim-Signal-Audit-23-EN)
