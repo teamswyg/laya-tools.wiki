@@ -49,3 +49,5 @@ go run ./cmd/riido-sourcepreflight --selected .cache/evaluation-groups-29/select
 고정 입력 projection이 필요하며 첫 명령의 출력 폴더는 새 폴더여야 한다. `selected.json`은 로컬 유지용이다. 다음 단계는 모든 대상의 원천 조건과 수정 전 파일 목록 확인, 긴 요청 입력 계약, 실제 작업에 맞는 평가 지표 고정이다. 새 학습·모델 추론·HF 배포는 없으며 기존 최종 reserve도 사용하지 않았다. **독립성의 일부 위험을 줄인 평가 준비이며 실제 에이전트 비용 절감은 미검증이다.**
 
 [PR #52](https://github.com/teamswyg/laya-tools/pull/52) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36724588922)
+
+Follow-up: [all selected historical roots30](Historical-Roots-30-KO).

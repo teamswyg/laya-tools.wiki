@@ -81,3 +81,5 @@
 - Real GitHub task source audit28: [한국어](Real-Task-Audit-28-KO) / [English](Real-Task-Audit-28-EN)
 
 - Grouped evaluation membership29: [한국어](Evaluation-Groups-29-KO) / [English](Evaluation-Groups-29-EN)
+
+- All historical root metadata30: [한국어](Historical-Roots-30-KO) / [English](Historical-Roots-30-EN)

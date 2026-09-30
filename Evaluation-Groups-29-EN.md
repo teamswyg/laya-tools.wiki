@@ -49,3 +49,5 @@ go run ./cmd/riido-sourcepreflight --selected .cache/evaluation-groups-29/select
 Pinned projections are required and the first output directory must be new. Keep `selected.json` local. Next verify target source conditions/pre-fix file catalogs, define bounded long-request handling and fix task-appropriate evaluation metrics. No new training, inference or HF release; existing final reserves remain unused. **This reduces some evaluation-dependence risks; it does not establish actual agent savings.** Not production ready.
 
 [PR #52](https://github.com/teamswyg/laya-tools/pull/52) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36724588922)
+
+Follow-up: [all selected historical roots30](Historical-Roots-30-EN).
