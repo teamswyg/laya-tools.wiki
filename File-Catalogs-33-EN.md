@@ -49,3 +49,5 @@ Collection, ordinary offline replay and an actual2,400-task race run match both 
 After concurrent race verification finished, one separately timed M4 Pro CPU cache replay took12.16s wall,12.62s user,0.61s sys and46,333,952 bytes maximum RSS (about44.2MiB). This excludes initial network collection, search indexing, models and GPU execution.
 
 Recursive/assembled caches contain3,143 objects and320,112,467 logical bytes; non-recursive tree caches contain10 objects and223,221 bytes. Their combined320,335,688 bytes (about305.5MiB) cover only those two caches, not root metadata, original Parquet, models or the whole workspace. Shared subtrees make object count different from task count.
+
+Follow-up / 후속: [Completed evaluation 34 / 실제 평가 완료](File-Localization-34-EN).
