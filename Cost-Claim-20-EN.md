@@ -46,4 +46,8 @@ Previously observed documentation queries from three repositories are not a fres
 Next hold the cost target fixed and isolate **cheap pre-helper feature contributions**, counting feature overhead alongside pages and calls. Return to INT8/ternary comparison after establishing a useful full-precision candidate.
 
 
-Source: [PR #43](https://github.com/teamswyg/laya-tools/pull/43). Local training/replay checks passed; CI status is on the PR. HF publication remains pending exact-source CI and remote round-trip verification.
+Source: [PR #43](https://github.com/teamswyg/laya-tools/pull/43). [Exact-source CI](https://github.com/teamswyg/laya-tools/actions/runs/36713709295) passed. Merged as `dd8ca93776d48fa52043bf86cddbe4182b519ff0`.
+
+Research archive: [immutable HF revision](https://huggingface.co/JooYoon/riidolaya-cost-claim-research-v0.1/tree/d22c318f9a90916a0d5a1a87a51e1a5421de8dea). Public visibility/inventory verified; all 37 package files downloaded and byte-matched, then passed the publication verifier with exact-source CI. Total 91,166 bytes; head JSON files 928–947 bytes each, distinct from RSS. Not production ready.
+
+Manifest SHA-256: `99cf391ca4696a91a49feef57d4b87f9df5372058e74ec1f106a07c58bf43849`.

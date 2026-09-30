@@ -50,4 +50,8 @@ go run ./cmd/riido-costclaim --out .cache/cost-claim-20
 다음은 비용 목표를 유지하면서 **사전 계산이 저렴한 입력 특징의 기여**를 분리하는 것이다. 모델 차원·특징 계산 비용·페이지·보조 호출을 함께 측정하고, 전체 정밀도에서 유용성이 확인된 뒤 INT8/3진 비교로 돌아간다.
 
 
-Source: [PR #43](https://github.com/teamswyg/laya-tools/pull/43). Local training/replay checks passed; CI status is on the PR. HF publication remains pending exact-source CI and remote round-trip verification.
+Source: [PR #43](https://github.com/teamswyg/laya-tools/pull/43). [Exact-source CI](https://github.com/teamswyg/laya-tools/actions/runs/36713709295) passed. Merged as `dd8ca93776d48fa52043bf86cddbe4182b519ff0`.
+
+연구용 모델: [고정 HF 버전](https://huggingface.co/JooYoon/riidolaya-cost-claim-research-v0.1/tree/d22c318f9a90916a0d5a1a87a51e1a5421de8dea). 공개 상태와 파일 목록을 확인했고 37개 파일을 다시 내려받아 바이트 일치 및 CI 포함 배포 검증을 통과했다. 파일 총합 91,166바이트, 헤드 JSON 각각 928–947바이트이며 실행 메모리와는 다르다. 실사용 권장 단계가 아니다.
+
+Manifest SHA-256: `99cf391ca4696a91a49feef57d4b87f9df5372058e74ec1f106a07c58bf43849`.
