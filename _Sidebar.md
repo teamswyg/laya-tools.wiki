@@ -87,3 +87,5 @@
 - Historical license text coverage 31: [한국어](License-Texts-31-KO) / [English](License-Texts-31-EN)
 
 - Complete long-query execution 32: [한국어](Long-Query-32-KO) / [English](Long-Query-32-EN)
+
+- Complete pre-fix catalogs and isolated labels 33: [한국어](File-Catalogs-33-KO) / [English](File-Catalogs-33-EN)

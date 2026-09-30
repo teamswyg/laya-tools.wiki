@@ -37,3 +37,5 @@ On M4 Pro CPU, the final 2,400-query loop took 109,067,791ns (about 0.109s), 43,
 The whole process took 0.92s wall, 0.56s user, 0.02s sys and 35,749,888 bytes maximum RSS (about 34.1MiB). Timing/allocation observations can vary and remain separate from deterministic result JSON. Synthetic catalog cost does not establish real repository/model/GPU/LLM costs.
 
 The 53 long tasks no longer require exclusion from lexical evaluation. Next construct pre-fix file catalogs and measure search/hint effects against actual candidates. No routing, difficulty or decomposition quality is established here. No training, HF release or default activation occurred; final reserves remain untouched.
+
+Follow-up: [experiment 33](File-Catalogs-33-EN) acquires all 2,400 actual catalogs and isolated file labels. Actual ranking comparison follows separately.
