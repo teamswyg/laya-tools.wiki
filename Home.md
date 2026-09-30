@@ -132,3 +132,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - [개발 자료 13,021개의 정답 준비와 실패 보존](Development-Labels-39-KO) · [Targets and explicit failures across 13,021 development tasks](Development-Labels-39-EN)
 
 - [개발 정답과 수정 전 파일 목록의 연결 검사](Development-Join-40-KO) · [Development targets joined to pre-fix catalogs](Development-Join-40-EN)
+
+- [숫자 모델 학습 범위와 긴 질문 입력 계약](Training-Scope-41-KO) · [Numerical training scope and long-query input contract](Training-Scope-41-EN)

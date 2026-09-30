@@ -39,3 +39,5 @@ go run ./cmd/riido-developmentjoin --out .cache/development-join-new
 
 
 [Source / 원본](https://github.com/teamswyg/laya-tools/blob/76a6e2cb5e5882ea076a26a06bb50943f9fec9f4/experiments/development-join/README.ko.md) · [PR #63](https://github.com/teamswyg/laya-tools/pull/63)
+
+- [숫자 모델 학습 범위와 긴 질문 입력 계약](Training-Scope-41-KO) · [Numerical training scope and long-query input contract](Training-Scope-41-EN)
