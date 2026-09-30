@@ -2,6 +2,8 @@
 
 **English**
 
+- [Ternary training and PDCA](https://github.com/teamswyg/laya-tools/wiki/Ternary-QAT-EN)
+
 - [Tiny-head research](https://github.com/teamswyg/laya-tools/wiki/Tiny-Head-Research-EN)
 
 - [Getting started](https://github.com/teamswyg/laya-tools/wiki/Getting-Started-EN)
@@ -11,6 +13,8 @@
 - [Project & licensing](https://github.com/teamswyg/laya-tools/wiki/Licensing-and-Project-EN)
 
 **한국어**
+
+- [3진 학습·PDCA](https://github.com/teamswyg/laya-tools/wiki/Ternary-QAT-KO)
 
 - [초소형 헤드 연구](https://github.com/teamswyg/laya-tools/wiki/Tiny-Head-Research-KO)
 
