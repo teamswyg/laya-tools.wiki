@@ -47,3 +47,5 @@
 - [후보를 조금씩 읽는 페이지 출력](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-KO) / [Paged candidate output](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-EN)
 
 - Page costs 12: [한국어](Page-Cost-12-KO) / [English](Page-Cost-12-EN)
+
+- Search session 13: [한국어](Hint-Session-13-KO) / [English](Hint-Session-13-EN)

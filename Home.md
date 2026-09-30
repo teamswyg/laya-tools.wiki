@@ -68,3 +68,7 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 ## Page cost experiment 12 / 페이지 비용 시험
 
 [한국어](Page-Cost-12-KO) · [English](Page-Cost-12-EN). 2,948 distinct queries: fewer emitted candidates does not establish lower CPU cost. [PR #35](https://github.com/teamswyg/laya-tools/pull/35) tracks CI and merge status.
+
+## Reusable search session / 검색 결과 재사용 세션
+
+[한국어](Hint-Session-13-KO) · [English](Hint-Session-13-EN). Use `--session --limit 20` to compute once and read subsequent pages using a cursor. See the associated PR for CI and merge status.
