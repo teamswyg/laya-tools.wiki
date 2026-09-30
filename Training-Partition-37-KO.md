@@ -35,3 +35,5 @@ go run ./cmd/riido-trainpartition --fetch-identities --out .cache/training-parti
 라이선스 필드는 **현재 시점의 GitHub 분류 힌트**만 수집했다. 과거 수정 전 시점의 라이선스 본문이나 이슈·패치의 이용 조건을 검토한 것이 아니다. `HistoricalLicensesReviewed=false`, `TrainingApproved=false`를 유지한다. 원문·패치·작업별 소속 목록·원 API 응답은 공개하지 않으며, 표와 정규화된 공개 저장소 정보만 게시한다.
 
 다음은 이 분할을 유지하면서 과거 시점 라이선스·출처를 검토하고, 학습·검증 역할의 파일 목록과 검색 비용 라벨을 준비하는 것이다. 최종 역할은 선택이 끝날 때까지 채점하지 않는다. 파일 검색 힌트의 학습 근거를 만들고 있는 것이며 난이도·작업 분할·모델 라우팅까지 입증한 것은 아니다. 이번 단계에는 모델 학습이나 Hugging Face 배포가 없다.
+
+- [학습·검증 파일 목록과 과거 라이선스 수집](Training-Catalogs-38-KO) · [Development catalogs and historical license collection](Training-Catalogs-38-EN)

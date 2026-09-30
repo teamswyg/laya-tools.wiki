@@ -126,3 +126,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - [별도 학습 후보 15,423개 출처 검사](Training-Source-36-KO) · [Separate 15,423-group training-source audit](Training-Source-36-EN)
 
 - [학습·검증·최종 2,402개 분리](Training-Partition-37-KO) · [Train/validation and 2,402 final tasks](Training-Partition-37-EN)
+
+- [학습·검증 파일 목록과 과거 라이선스 수집](Training-Catalogs-38-KO) · [Development catalogs and historical license collection](Training-Catalogs-38-EN)

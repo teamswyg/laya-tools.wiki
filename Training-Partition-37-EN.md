@@ -35,3 +35,5 @@ Ordinary offline replay and full-data race execution reproduce public aggregates
 License fields are **current GitHub classification hints**, not historical pre-fix license text or reviewed issue/patch permissions. Keep `HistoricalLicensesReviewed=false` and `TrainingApproved=false`. Publish no requests, patches, task memberships or raw API responses; publish aggregates and normalized public repository metadata only.
 
 Next, preserve these roles while reviewing historical licenses/provenance and preparing catalogs and search-cost labels for training/validation. Keep final outcomes unscored until model selection finishes. This prepares a file-search hint task, not validated difficulty, decomposition or model routing. No model training or Hugging Face release occurs in this stage.
+
+- [학습·검증 파일 목록과 과거 라이선스 수집](Training-Catalogs-38-KO) · [Development catalogs and historical license collection](Training-Catalogs-38-EN)
