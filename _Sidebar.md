@@ -115,3 +115,5 @@
 - [확장 비용·출처 준비와 검증 부족](Path-Cost-Data-45-KO) · [Expanded costs and source readiness](Path-Cost-Data-45-EN)
 
 - [24개와 2,400개: 작은 주장 모델 학습 기준](Path-Claim-Plan-46-KO) · [24 versus 2,400: tiny claim fitting requirements](Path-Claim-Plan-46-EN)
+
+- [실제 수천 개 학습·실패·메모리](Path-Claim-Results-46-KO) · [Actual training, failed gates and memory](Path-Claim-Results-46-EN)

@@ -15,6 +15,8 @@
 >
 > 실험 단계입니다. 실제 Codex 비용 절감은 아직 입증하지 않았으며, 저장소 선택 결과도 자동 작업 배정이 아닌 preview입니다.
 
+**Latest / 최근 연구:** [학습 4,456개·검증 2,599개 결과](https://github.com/teamswyg/laya-tools/wiki/Path-Claim-Results-46-KO) / [4,456 training and 2,599 validation examples](https://github.com/teamswyg/laya-tools/wiki/Path-Claim-Results-46-EN). All ten tiny-head fits completed; usefulness gates failed. / 작은 모델 10개 학습은 완료했지만 유용성 기준은 실패했습니다.
+
 ## What do you want to do? / 무엇을 하고 싶나요?
 
 | Goal / 목적 | English | 한국어 |
