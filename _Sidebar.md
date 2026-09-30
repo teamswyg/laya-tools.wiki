@@ -61,3 +61,5 @@
 - Laya implementation / FP32–INT8 diagnostic 18: [한국어](Laya-Parity-18-KO) / [English](Laya-Parity-18-EN)
 
 - Original Laya validation 19: [한국어](Laya-Original-19-KO) / [English](Laya-Original-19-EN)
+
+- Call-cost claim learning 20: [한국어](Cost-Claim-20-KO) / [English](Cost-Claim-20-EN)
