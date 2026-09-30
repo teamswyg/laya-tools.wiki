@@ -38,3 +38,5 @@ go run ./cmd/riido-callchange --out .cache/call-change-new
 [Aggregate results](https://github.com/teamswyg/laya-tools/blob/e9a1169bd9e3fe6d4879c545fa664d1cc658ec9b/experiments/call-change-audit/results-26.json). No new model or HF weights were produced. Git excludes raw questions, individual labels, weights and profiles. No LLM savings established. Not production ready. A final evaluation with **at least2,400 fresh real requests separated from training and tuning** remains necessary. Retrieval results do not establish model-routing, repository-routing or task-decomposition quality.
 
 [PR #49](https://github.com/teamswyg/laya-tools/pull/49) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36721368018)
+
+Follow-up: [deferred helper experiment27](Deferred-Helper-27-EN).

@@ -104,3 +104,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Joint coverage claim training 25: [한국어](Coverage-Claim-25-KO) / [English](Coverage-Claim-25-EN)
 
 - Changed-call loss audit 26: [한국어](Call-Change-Audit-26-KO) / [English](Call-Change-Audit-26-EN)
+
+- Deferred helper on continuation27: [한국어](Deferred-Helper-27-KO) / [English](Deferred-Helper-27-EN)

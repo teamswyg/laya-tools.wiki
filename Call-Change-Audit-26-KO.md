@@ -38,3 +38,5 @@ go run ./cmd/riido-callchange --out .cache/call-change-new
 [전체 집계](https://github.com/teamswyg/laya-tools/blob/e9a1169bd9e3fe6d4879c545fa664d1cc658ec9b/experiments/call-change-audit/results-26.json). 새 모델이나 HF 가중치는 만들지 않았다. Git에는 질문 원문·개별 정답·모델 가중치·프로파일을 넣지 않는다. 실제 LLM 비용 절감과 실사용 적합성은 미검증이다. **학습·튜닝과 분리된 새로운 실제 요청 최소2,400개**의 최종 평가가 여전히 필요하다. 검색 결과를 모델 선택·저장소 선택·작업 분할의 성능 증거로 전용하지 않는다.
 
 [PR #49](https://github.com/teamswyg/laya-tools/pull/49) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36721368018)
+
+Follow-up: [deferred helper experiment27](Deferred-Helper-27-KO).
