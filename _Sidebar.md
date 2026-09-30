@@ -37,3 +37,5 @@
 - [검색 자료 점검 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-KO) / [Retrieval source audit 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-EN)
 
 - [2,948개 질문 검색 시험](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Baseline-07-KO) / [2,948-query retrieval baseline](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Baseline-07-EN)
+
+- [순위 배열 재사용과 메모리 할당](https://github.com/teamswyg/laya-tools/wiki/Rank-Reuse-08-KO) / [Ranking array reuse and allocation](https://github.com/teamswyg/laya-tools/wiki/Rank-Reuse-08-EN)
