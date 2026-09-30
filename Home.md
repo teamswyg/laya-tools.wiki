@@ -50,3 +50,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - [저비용 특징 학습 03](https://github.com/teamswyg/laya-tools/wiki/Lexical-Learning-03-KO) / [Low-cost feature learning 03](https://github.com/teamswyg/laya-tools/wiki/Lexical-Learning-03-EN)
 
 - [정적 임베딩 Go 실행·압축](https://github.com/teamswyg/laya-tools/wiki/Static-Embeddings-04-KO) / [Static embeddings in Go](https://github.com/teamswyg/laya-tools/wiki/Static-Embeddings-04-EN)
+
+- [정적 임베딩 학습 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-KO) / [Static alignment learning 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-EN)
