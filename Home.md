@@ -112,3 +112,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Grouped evaluation membership29: [한국어](Evaluation-Groups-29-KO) / [English](Evaluation-Groups-29-EN)
 
 - All historical root metadata30: [한국어](Historical-Roots-30-KO) / [English](Historical-Roots-30-EN)
+
+- Historical license text coverage 31: [한국어](License-Texts-31-KO) / [English](License-Texts-31-EN)

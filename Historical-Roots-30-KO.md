@@ -46,3 +46,5 @@ M4 Pro CPU에서 캐시만 사용하는 재현1회는 wall0.93초,user0.44초,sy
 다음은170개 대상의 하위 라이선스 경로 확인, 중복 후보 본문의 무결성 검증과 원천 조건 정리다. 긴 요청의 입력 계약과 실제2,400개 평가도 남는다. 학습·모델 추론·새 HF 배포·기본 기능 활성화는 하지 않았고 기존 최종 reserve는 사용하지 않았다.
 
 [PR #53](https://github.com/teamswyg/laya-tools/pull/53) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36726598495)
+
+후속: [실험 31](License-Texts-31-KO)에서 170개 하위 경로를 확인하고 전체 2,400개 버전의 후보 본문 무결성을 검증했다. 전체 법적 조건 및 실제 모델 평가는 별도다.

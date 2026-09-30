@@ -46,3 +46,5 @@ The result establishes **root-list access at every selected commit**. No code or
 Next inspect nested license paths for170 snapshots, verify deduplicated candidate contents and document source conditions. Long-input handling and actual2,400-task evaluation remain pending. No training, inference, new HF release, default activation or use of existing final reserves occurred.
 
 [PR #53](https://github.com/teamswyg/laya-tools/pull/53) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36726598495)
+
+Follow-up: [experiment 31](License-Texts-31-EN) resolves the 170 nested layouts and verifies candidate text for all 2,400 snapshots. Complete legal review and model evaluation remain separate.
