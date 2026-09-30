@@ -120,3 +120,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Complete pre-fix catalogs and isolated labels 33: [한국어](File-Catalogs-33-KO) / [English](File-Catalogs-33-EN)
 
 - [실제 2,400개 파일 검색 결과와 한계](File-Localization-34-KO) · [Actual 2,400-task localization results and limitations](File-Localization-34-EN)
+
+- [인덱스 재사용의 효과와 한계](Path-Index-Reuse-35-KO) · [Index reuse benefits and limits](Path-Index-Reuse-35-EN)
