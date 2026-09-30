@@ -55,3 +55,5 @@ Acquisition runs concurrently, so do not report these runs as isolated speed or 
 Address lagging validation-repository acquisition first. Keep membership and final protection fixed; change collection scheduling using availability rather than search outcomes. Once validation coverage and source review are sufficient, separately precommit fitting and threshold-selection rules. File-search evidence does not validate model up/down routing, repository selection or task decomposition.
 
 [Implementation PR #66](https://github.com/teamswyg/laya-tools/pull/66)
+
+Follow-up [experiment 44](Fair-Catalog-44-EN) changes acquisition order and increases validation catalogs from five to 107. This is new catalog availability, not a rescore of this fixed cost checkpoint or evaluation of 107 validation tasks.

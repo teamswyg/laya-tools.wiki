@@ -138,3 +138,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - [선택할 때만 계산하는 보조 파일 검색](Deferred-Path-Search-42-KO) · [Actually deferred auxiliary path search](Deferred-Path-Search-42-EN)
 
 - [작업별 보조 검색 이득·손해 자료](Path-Cost-Data-43-KO) · [Per-task auxiliary search gains and losses](Path-Cost-Data-43-EN)
+
+- [학습·검증을 함께 수집하는 순서](Fair-Catalog-44-KO) · [Acquire training and validation together](Fair-Catalog-44-EN)
