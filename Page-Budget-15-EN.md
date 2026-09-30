@@ -38,3 +38,5 @@ go run ./cmd/riido-pagebudget --models /path/to/verified-experiment-14-package >
 ```
 
 The pinned projection/ZIPs from experiment 07 are also required. Supply the 31 verified package files without HF download metadata. No new weights were produced, so no duplicate HF model archive is published. Git stores aggregate results, selected thresholds and verification code, not weights, source text, queries or per-row labels.
+
+[PR #38](https://github.com/teamswyg/laya-tools/pull/38) merged after exact-source Linux/macOS, secrets and quality CI 36708459498 passed. [Source follow-up](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5910229534) records CoNaLa/SWE-bench counts, overlap and rights checks. Neither new corpus has been used for training or evaluation yet.

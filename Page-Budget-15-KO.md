@@ -38,3 +38,5 @@ go run ./cmd/riido-pagebudget --models /path/to/verified-experiment-14-package >
 ```
 
 07의 고정 원천 projection·ZIP도 필요하다. 모델 패키지는 HF 다운로드 메타데이터를 제외한 31개 검증 파일로 구성해야 한다. 새로운 가중치가 없으므로 HF에 모델 복제본을 다시 게시하지 않는다. Git에는 집계 결과·선택 임계값·검사 코드만 남기며, 모델 본체·원문·질문·행별 정답은 넣지 않는다.
+
+[PR #38](https://github.com/teamswyg/laya-tools/pull/38)은 정확한 소스 리비전의 Linux/macOS·보안·quality CI 36708459498 통과 후 병합됐다. [추가 자료 검토](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5910229534)에는 CoNaLa·SWE-bench의 질문 수·중복·권리 확인 항목을 기록했다. 아직 새 코퍼스로 학습하거나 평가하지 않았다.
