@@ -47,4 +47,4 @@ go run ./cmd/riido-parityprobe --reference .cache/parity18-reference.json --mode
 다음은 **원본 FP32 모델을 실험 17b와 동일한 검증 질문·입력·범위로 평가**하는 것이다. 이것으로 점수 차이가 실제 관련성 구분에 영향을 주는지 확인한 뒤 학습·증류 방향을 정한다. 미사용 reserve 2,403개·2,401개는 계속 보존한다.
 
 
-Source: [PR #41](https://github.com/teamswyg/laya-tools/pull/41). Native diagnostic results are local evidence; GitHub checks and merge status are available on the PR.
+Source: [PR #41](https://github.com/teamswyg/laya-tools/pull/41). Native diagnostic results are local evidence; [Exact-head CI](https://github.com/teamswyg/laya-tools/actions/runs/36711728069) passed macOS, Linux, secrets and quality. Merged as `de708929c0835259ed052d900983baaf306ef07e`; this does not establish model quality.

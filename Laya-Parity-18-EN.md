@@ -44,4 +44,4 @@ Use the existing maintainer environment with `onnxruntime==1.30.0`; Python is no
 Next evaluate original FP32 on **the same validation queries, input protocol and eligibility scope as 17b** to determine whether drift changes relevance discrimination before choosing a training/distillation path. Preserve the unused 2,403/2,401-question reserves.
 
 
-Source: [PR #41](https://github.com/teamswyg/laya-tools/pull/41). Native diagnostic results are local evidence; GitHub checks and merge status are available on the PR.
+Source: [PR #41](https://github.com/teamswyg/laya-tools/pull/41). Native diagnostic results are local evidence; [Exact-head CI](https://github.com/teamswyg/laya-tools/actions/runs/36711728069) passed macOS, Linux, secrets and quality. Merged as `de708929c0835259ed052d900983baaf306ef07e`; this does not establish model quality.
