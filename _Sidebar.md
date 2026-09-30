@@ -69,3 +69,5 @@
 - Shallow page-gain claims 22: [한국어](Shallow-Claim-22-KO) / [English](Shallow-Claim-22-EN)
 
 - Claim input signal audit 23: [한국어](Claim-Signal-Audit-23-KO) / [English](Claim-Signal-Audit-23-EN)
+
+- Query coverage features 24: [한국어](Query-Coverage-24-KO) / [English](Query-Coverage-24-EN)
