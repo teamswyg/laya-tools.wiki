@@ -111,3 +111,7 @@
 - [작업별 보조 검색 이득·손해 자료](Path-Cost-Data-43-KO) · [Per-task auxiliary search gains and losses](Path-Cost-Data-43-EN)
 
 - [학습·검증을 함께 수집하는 순서](Fair-Catalog-44-KO) · [Acquire training and validation together](Fair-Catalog-44-EN)
+
+- [확장 비용·출처 준비와 검증 부족](Path-Cost-Data-45-KO) · [Expanded costs and source readiness](Path-Cost-Data-45-EN)
+
+- [24개와 2,400개: 작은 주장 모델 학습 기준](Path-Claim-Plan-46-KO) · [24 versus 2,400: tiny claim fitting requirements](Path-Claim-Plan-46-EN)
