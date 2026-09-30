@@ -80,3 +80,7 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 ## Helper-call budget experiment 15 / 보조 호출 예산 시험
 
 [한국어](Page-Budget-15-KO) · [English](Page-Budget-15-EN). Validation-only calibration: the simple score-gap rule beats the learned heads, but all fixed gates fail. Reuses the immutable [experiment-14 models](https://huggingface.co/JooYoon/riidolaya-page-claim-research-v0.1/tree/4e0addaa24d407bb11282f193e039c943a08bd0a).
+
+## CoNaLa distinct-question audit 16 / 실제 질문 수 감사
+
+[한국어](CoNaLa-Audit-16-KO) · [English](CoNaLa-Audit-16-EN). 2,879 curated rows contain 2,074 question IDs / 2,089 normalized original intents, insufficient alone for 2,400 distinct original questions. No model scoring or training.
