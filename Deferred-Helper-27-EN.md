@@ -48,3 +48,5 @@ go run ./cmd/riido-deferred --out .cache/deferred-helper-new
 Next audit separate real-task sources for licensing, duplication, answer leakage and feasible evaluation rather than tuning away the9-page gap on this corpus. Establish whether public issue tasks better represent the intended usage; their patches are not model-routing or decomposition ground truth.
 
 [PR #50](https://github.com/teamswyg/laya-tools/pull/50) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36722268497)
+
+Follow-up: [real-task source audit28](Real-Task-Audit-28-EN).

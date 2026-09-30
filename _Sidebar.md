@@ -77,3 +77,5 @@
 - Changed-call loss audit 26: [한국어](Call-Change-Audit-26-KO) / [English](Call-Change-Audit-26-EN)
 
 - Deferred helper on continuation27: [한국어](Deferred-Helper-27-KO) / [English](Deferred-Helper-27-EN)
+
+- Real GitHub task source audit28: [한국어](Real-Task-Audit-28-KO) / [English](Real-Task-Audit-28-EN)

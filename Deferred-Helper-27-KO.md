@@ -48,3 +48,5 @@ go run ./cmd/riido-deferred --out .cache/deferred-helper-new
 다음은 같은 자료에서9페이지 차이를 줄이는 파라미터 탐색보다, 별도 실제 작업 자료의 라이선스·중복·정답 누출과 평가 가능성을 먼저 점검한다. 공개 이슈 기반 자료가 기존 함수 설명 검색보다 목표에 가까운지 확인하고, 모델 선택·작업 분할의 정답과 혼동하지 않는다.
 
 [PR #50](https://github.com/teamswyg/laya-tools/pull/50) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36722268497)
+
+Follow-up: [real-task source audit28](Real-Task-Audit-28-KO).
