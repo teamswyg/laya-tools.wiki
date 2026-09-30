@@ -42,3 +42,5 @@ Next, join targets against complete pre-fix file catalogs. This report does not 
 
 
 [Source / 원본](https://github.com/teamswyg/laya-tools/blob/7a366894864f36dcb3e209f9b4e4f90eaf3317a4/experiments/development-labels/README.en.md) · [PR #62](https://github.com/teamswyg/laya-tools/pull/62)
+
+- [개발 정답과 수정 전 파일 목록의 연결 검사](Development-Join-40-KO) · [Development targets joined to pre-fix catalogs](Development-Join-40-EN)
