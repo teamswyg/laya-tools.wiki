@@ -33,3 +33,5 @@
 - [정적 임베딩 Go 실행·압축](https://github.com/teamswyg/laya-tools/wiki/Static-Embeddings-04-KO) / [Static embeddings in Go](https://github.com/teamswyg/laya-tools/wiki/Static-Embeddings-04-EN)
 
 - [정적 임베딩 학습 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-KO) / [Static alignment learning 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-EN)
+
+- [검색 자료 점검 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-KO) / [Retrieval source audit 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-EN)
