@@ -88,3 +88,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Laya relevance 17/17b: [한국어](Laya-Relevance-17-KO) / [English](Laya-Relevance-17-EN)
 
 - Laya implementation / FP32–INT8 diagnostic 18: [한국어](Laya-Parity-18-KO) / [English](Laya-Parity-18-EN)
+
+- Original Laya validation 19: [한국어](Laya-Original-19-KO) / [English](Laya-Original-19-EN)
