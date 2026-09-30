@@ -90,3 +90,6 @@ C의 입력은 요청/후보의 고정 크기 문자·단어 특징, 출력은 �
 
 
 [Measured baseline / 기준선 결과](https://github.com/teamswyg/laya-tools/blob/6710b20/experiments/semantic-hints/README.md) · [Issue #19](https://github.com/teamswyg/laya-tools/issues/19) · [PR #20](https://github.com/teamswyg/laya-tools/pull/20)
+
+
+[PDCA 02: BM25 + bounded hints](Semantic-Hints-Cycle-02-KO)

@@ -66,3 +66,6 @@ Publish code/plans/public synthetic results to GitHub. Publish newly trained mod
 
 
 [Measured baseline / 기준선 결과](https://github.com/teamswyg/laya-tools/blob/6710b20/experiments/semantic-hints/README.md) · [Issue #19](https://github.com/teamswyg/laya-tools/issues/19) · [PR #20](https://github.com/teamswyg/laya-tools/pull/20)
+
+
+[PDCA 02: BM25 + bounded hints](Semantic-Hints-Cycle-02-EN)
