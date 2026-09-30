@@ -35,3 +35,5 @@
 - [정적 임베딩 학습 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-KO) / [Static alignment learning 05](https://github.com/teamswyg/laya-tools/wiki/Static-Alignment-05-EN)
 
 - [검색 자료 점검 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-KO) / [Retrieval source audit 06](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Audit-06-EN)
+
+- [2,948개 질문 검색 시험](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Baseline-07-KO) / [2,948-query retrieval baseline](https://github.com/teamswyg/laya-tools/wiki/Retrieval-Baseline-07-EN)
