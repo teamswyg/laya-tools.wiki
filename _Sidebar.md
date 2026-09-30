@@ -27,3 +27,5 @@
 [Downloads / 다운로드](https://github.com/teamswyg/laya-tools/releases/latest) · [Repository / 저장소](https://github.com/teamswyg/laya-tools)
 
 - [실제 관련성 학습 02](https://github.com/teamswyg/laya-tools/wiki/Pair-Training-02-KO) / [Real relevance training 02](https://github.com/teamswyg/laya-tools/wiki/Pair-Training-02-EN)
+
+- [저비용 특징 학습 03](https://github.com/teamswyg/laya-tools/wiki/Lexical-Learning-03-KO) / [Low-cost feature learning 03](https://github.com/teamswyg/laya-tools/wiki/Lexical-Learning-03-EN)
