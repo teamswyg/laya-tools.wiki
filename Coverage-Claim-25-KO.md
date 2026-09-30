@@ -59,3 +59,5 @@ go run ./cmd/riido-coverageclaim --out .cache/coverage-claim-25
 
 
 Publication / 배포: [immutable research archive](https://huggingface.co/JooYoon/riidolaya-coverage-claim-research-v0.1/tree/4579b79d279bdb241bbed2135d22dc6e32a2d5ba). 37/37 files byte-identical after download; exact-source [CI](https://github.com/teamswyg/laya-tools/actions/runs/36719783787) passed. MANIFEST SHA-256: `09abdb32f44119be1ae54f7d38be4fa35d6a8dbc0c88208a3ef6bb044f3b60cf`. [PR #48](https://github.com/teamswyg/laya-tools/pull/48) merged as `b3248efccaadc2701e291afa933bec2f7b8c6865`; research-only, not activated.
+
+Follow-up: [changed-call loss audit 26](Call-Change-Audit-26-KO).

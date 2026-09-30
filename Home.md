@@ -102,3 +102,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Query coverage features 24: [한국어](Query-Coverage-24-KO) / [English](Query-Coverage-24-EN)
 
 - Joint coverage claim training 25: [한국어](Coverage-Claim-25-KO) / [English](Coverage-Claim-25-EN)
+
+- Changed-call loss audit 26: [한국어](Call-Change-Audit-26-KO) / [English](Call-Change-Audit-26-EN)
