@@ -93,3 +93,6 @@ C의 입력은 요청/후보의 고정 크기 문자·단어 특징, 출력은 �
 
 
 [PDCA 02: BM25 + bounded hints](Semantic-Hints-Cycle-02-KO)
+
+
+[Encoder-free learning 01: INT8 / ternary](Encoder-Free-Learning-KO)

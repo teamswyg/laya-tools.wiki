@@ -69,3 +69,6 @@ Publish code/plans/public synthetic results to GitHub. Publish newly trained mod
 
 
 [PDCA 02: BM25 + bounded hints](Semantic-Hints-Cycle-02-EN)
+
+
+[Encoder-free learning 01: INT8 / ternary](Encoder-Free-Learning-EN)
