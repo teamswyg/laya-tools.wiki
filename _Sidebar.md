@@ -2,6 +2,8 @@
 
 **English**
 
+- [Tiny-head research](https://github.com/teamswyg/laya-tools/wiki/Tiny-Head-Research-EN)
+
 - [Getting started](https://github.com/teamswyg/laya-tools/wiki/Getting-Started-EN)
 - [Workflows](https://github.com/teamswyg/laya-tools/wiki/Workflows-EN)
 - [Agents and Go](https://github.com/teamswyg/laya-tools/wiki/Agents-and-Go-EN)
@@ -9,6 +11,8 @@
 - [Project & licensing](https://github.com/teamswyg/laya-tools/wiki/Licensing-and-Project-EN)
 
 **한국어**
+
+- [초소형 헤드 연구](https://github.com/teamswyg/laya-tools/wiki/Tiny-Head-Research-KO)
 
 - [처음 시작하기](https://github.com/teamswyg/laya-tools/wiki/Getting-Started-KO)
 - [기능별 사용법](https://github.com/teamswyg/laya-tools/wiki/Workflows-KO)
