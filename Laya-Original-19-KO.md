@@ -46,4 +46,4 @@ go run ./cmd/riido-sourceprobe --stage evaluate
 다음 방향은 과제에 맞는 주장 학습이다. 현재 코드 헤드의 점수가 유용하다고 전제한 증류는 보류한다. 원본 임베딩의 가능성, 다른 학습 과제, 실제 변경 작업의 후보 순위 도움은 이번 이진 관련성 시험으로 판정하지 않았다. 미사용 2,403개·2,401개 reserve는 다음 후보가 검증 기준을 충족할 때까지 보존한다. 기본 동작 변경·신규 모델 학습·HF 모델 배포는 없다.
 
 
-Source: [PR #42](https://github.com/teamswyg/laya-tools/pull/42). Native evidence is local; CI and merge status are available on the PR.
+Source: [PR #42](https://github.com/teamswyg/laya-tools/pull/42). Native evidence is local; [Exact-head CI](https://github.com/teamswyg/laya-tools/actions/runs/36712710143) passed macOS, Linux, secrets and quality. Merged as `f73fd7f78e54a33febbe7a0861154e6aff327f5b`; software CI does not make the model-quality gate pass.

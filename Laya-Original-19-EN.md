@@ -43,4 +43,4 @@ Follow [experiment 18](https://github.com/teamswyg/laya-tools/wiki/Laya-Parity-1
 Next focus on task-aligned claim learning. Distillation premised on useful current-head outputs remains unsupported. This binary relevance test does not decide whether latent representations, other training tasks or candidate ranking for actual code changes can help. Preserve the unused 2,403/2,401-question reserves until a candidate meets validation criteria. No default changes, new training or HF model release.
 
 
-Source: [PR #42](https://github.com/teamswyg/laya-tools/pull/42). Native evidence is local; CI and merge status are available on the PR.
+Source: [PR #42](https://github.com/teamswyg/laya-tools/pull/42). Native evidence is local; [Exact-head CI](https://github.com/teamswyg/laya-tools/actions/runs/36712710143) passed macOS, Linux, secrets and quality. Merged as `f73fd7f78e54a33febbe7a0861154e6aff327f5b`; software CI does not make the model-quality gate pass.
