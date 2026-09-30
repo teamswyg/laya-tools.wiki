@@ -40,3 +40,7 @@ CI/release badges describe build status and versions, not proven savings or accu
 CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절감 효과의 인증이 아닙니다. 라이선스 배지는 자체 코드 기준이며 외부 구성 요소 고지도 적용됩니다.
 
 [Repository](https://github.com/teamswyg/laya-tools) · [Downloads](https://github.com/teamswyg/laya-tools/releases/latest) · [Detailed bilingual documents / 상세 문서](https://github.com/teamswyg/laya-tools/blob/main/docs/README.md) · [Report an issue / 문제 제보](https://github.com/teamswyg/laya-tools/issues)
+
+
+- [Semantic hints: 초소형 주장·힌트 모델 연구](Semantic-Hints-KO)
+- [Semantic hints: target and experimental plan](Semantic-Hints-EN)
