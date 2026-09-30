@@ -35,3 +35,7 @@ go run ./cmd/riido-pageclaim --out .cache/new-page-claim-run
 ```
 
 07의 고정 원천 projection과 ZIP들이 필요하다. 모델은 Git에 넣지 않고 CI와 공개 패키지 검사를 통과한 뒤 Hugging Face의 별도 연구 아카이브에 보관한다. 기존 라우터·세션 기본값은 바꾸지 않는다. 원문·질문·개인 자료를 배포하지 않으며 원천 라이선스를 재부여하지 않는다. 실제 LLM 절감 또는 프로덕션 적합성은 입증하지 못했다.
+
+## 공개 아카이브 검증 완료
+
+[Hugging Face 고정 리비전](https://huggingface.co/JooYoon/riidolaya-page-claim-research-v0.1/tree/4e0addaa24d407bb11282f193e039c943a08bd0a)에 게시했다. 31개 파일을 다시 내려받아 원본과 바이트·SHA-256이 모두 일치함을 확인했고, 정확한 소스 리비전의 CI도 재검증했다. [PR #37](https://github.com/teamswyg/laya-tools/pull/37)은 CI 통과 후 병합됐다. 공개 컬렉션에 포함된 실패 실험이며 기본 모델로 승격하지 않았다.

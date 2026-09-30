@@ -35,3 +35,7 @@ go run ./cmd/riido-pageclaim --out .cache/new-page-claim-run
 ```
 
 The pinned source projection and ZIPs from experiment 07 are required. Weights stay outside Git and may be archived separately on Hugging Face after exact-source CI and public-package verification. Router/session defaults remain unchanged. No raw source, queries or private data are distributed, and upstream data is not relicensed. Not production ready. No LLM savings established.
+
+## Published archive verified
+
+Published at this [immutable Hugging Face revision](https://huggingface.co/JooYoon/riidolaya-page-claim-research-v0.1/tree/4e0addaa24d407bb11282f193e039c943a08bd0a). All 31 downloaded package files match local bytes and SHA-256 hashes; exact-source CI was verified again. [PR #37](https://github.com/teamswyg/laya-tools/pull/37) merged after CI passed. The archive is in the public research collection and remains a negative experiment, not a promoted default.
