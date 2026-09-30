@@ -25,3 +25,5 @@
 - [프로젝트·라이선스](https://github.com/teamswyg/laya-tools/wiki/Licensing-and-Project-KO)
 
 [Downloads / 다운로드](https://github.com/teamswyg/laya-tools/releases/latest) · [Repository / 저장소](https://github.com/teamswyg/laya-tools)
+
+- [실제 관련성 학습 02](https://github.com/teamswyg/laya-tools/wiki/Pair-Training-02-KO) / [Real relevance training 02](https://github.com/teamswyg/laya-tools/wiki/Pair-Training-02-EN)
