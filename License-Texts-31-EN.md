@@ -45,3 +45,5 @@ Prepare subsequent evaluation with sources kept local and only aggregate finding
 ## Next
 
 53 of the 2,400 requests exceed the existing 8,192-byte input bound. Keep these tasks and precommit input-window and cost accounting before constructing pre-fix file catalogs and evaluating helpful/harmful hints. Source preparation must not substitute for quality evaluation. Production readiness remains false; existing final reserves remain unused.
+
+Follow-up: [experiment 32](Long-Query-32-EN) executes all 2,400 complete requests, including 53 long ones. This uses synthetic candidates; real file retrieval quality remains separate.

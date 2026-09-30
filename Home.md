@@ -114,3 +114,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - All historical root metadata30: [한국어](Historical-Roots-30-KO) / [English](Historical-Roots-30-EN)
 
 - Historical license text coverage 31: [한국어](License-Texts-31-KO) / [English](License-Texts-31-EN)
+
+- Complete long-query execution 32: [한국어](Long-Query-32-KO) / [English](Long-Query-32-EN)
