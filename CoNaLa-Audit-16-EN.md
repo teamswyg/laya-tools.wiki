@@ -34,3 +34,9 @@ go run ./cmd/riido-conalaaudit
 The built auditor took 0.35 s wall, 0.01 s user CPU and 11,796,480 bytes peak RSS on Apple M4 Pro. This is one process execution, not throughput or model inference speed. GPU was unused.
 
 Retain CoNaLa as a smaller original-query auxiliary evaluation candidate, not a standalone 2,400-question final set. For larger sources, do not inflate independent counts with rows, rewrites or repetitions. Next, audit rights and answer quality in other real-question sources or deduplicate multiple sources. No model has been evaluated, and existing unused evaluation reserves remain unscored.
+
+## Distinguish existing evaluation resources
+
+[Follow-up](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5910344029) confirms that existing CoSQA reserve1/2 contain 2,403/2,401 distinct queries in 716/722 connected groups. Source/membership hashes remain unchanged and neither reserve was scored. CoNaLa's standalone shortfall must not be generalized to all available data. Pair relevance, multi-candidate retrieval and actual task success require different evidence.
+
+[PR #39](https://github.com/teamswyg/laya-tools/pull/39) merged after exact-source CI 36709194511 passed.
