@@ -64,3 +64,7 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - [첫 후보를 보존하는 보조 검색](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-KO) / [Baseline-first identifier hints](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-EN)
 
 - [후보를 조금씩 읽는 페이지 출력](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-KO) / [Paged candidate output](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-EN)
+
+## Page cost experiment 12 / 페이지 비용 시험
+
+[한국어](Page-Cost-12-KO) · [English](Page-Cost-12-EN). 2,948 distinct queries: fewer emitted candidates does not establish lower CPU cost. [PR #35](https://github.com/teamswyg/laya-tools/pull/35) tracks CI and merge status.
