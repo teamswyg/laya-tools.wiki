@@ -58,3 +58,7 @@ go test -race ./internal/searchclaim ./internal/retrievalbench
 가중치는 Git에 넣지 않는다. 공개 연구 묶음은 고정 결과·파일 해시와 CI를 확인한 뒤 HF에 게시하는 별도 단계다. 원문 질문·코드·라벨 행과 ZIP은 로컬에만 둔다. `riido-hubcheck`의 새 계약은 숫자 계수, fold/차원/seed, 명시된 파일 목록과 출처 고지를 확인하고 알 수 없는 모델·manifest 필드를 거부한다. 무결성 검사가 사용성이나 이용 조건 전체를 증명하지는 않는다. `.claim.json`은 연구 파일이며 기존 `riido-hints --model`의 `.hbin` 형식과 호환되지 않는다.
 
 원천은 앞선 07에서 점검한 세 공개 저장소의 코드와 설명이다. 별도 고지가 있는 사례 등을 제외한 절차와 라이선스 한계는 [07](Retrieval-Baseline-07-KO)에 기록했다. 이 모델의 특징은 저차원 통계이며 원문 문자열을 가중치 파일에 저장하지 않는다. CoSQA reserve 두 묶음은 학습·점수 계산에 사용하지 않았다. 실제 사용자 작업, 토큰 절감, 배포 준비 완료는 아직 입증하지 못했다.
+
+## 검증한 HF 연구 공개
+
+[고정 연구 묶음](https://huggingface.co/JooYoon/riidolaya-search-claim-research-v0.1/tree/aa3a0abd182e580fc10bc1b802d9c8e8f56bd3d8)을 공개했다. 24개 가중치와 문서를 포함한 31개 파일을 다시 내려받아 전체 원격 목록·바이트·해시가 로컬 묶음과 같은지 확인했다. `riido-hubcheck --require-ci`도 통과했다. 소스 `84a5f74f779cb7d2d0fbbd65a8f303a0d37da1b4`의 [CI](https://github.com/teamswyg/laya-tools/actions/runs/36704042192)가 통과했고 [PR32](https://github.com/teamswyg/laya-tools/pull/32)는 병합됐다. HF 공개 연구 컬렉션에도 추가했다. 배포 무결성이 확인된 실패 기록이며 품질 합격이나 기본 적용을 의미하지 않는다.
