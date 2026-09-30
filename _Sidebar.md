@@ -93,3 +93,5 @@
 - [실제 2,400개 파일 검색 결과와 한계](File-Localization-34-KO) · [Actual 2,400-task localization results and limitations](File-Localization-34-EN)
 
 - [인덱스 재사용의 효과와 한계](Path-Index-Reuse-35-KO) · [Index reuse benefits and limits](Path-Index-Reuse-35-EN)
+
+- [별도 학습 후보 15,423개 출처 검사](Training-Source-36-KO) · [Separate 15,423-group training-source audit](Training-Source-36-EN)
