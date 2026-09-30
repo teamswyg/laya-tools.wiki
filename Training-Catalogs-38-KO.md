@@ -43,3 +43,5 @@ go run ./cmd/riido-trainingcatalog --mode sample --offline --out .cache/training
 
 
 [Source / 원본](https://github.com/teamswyg/laya-tools/blob/837069dbe78c0583b7567804d99b22c48b8f8940/experiments/training-catalogs/README.ko.md) · [PR #61](https://github.com/teamswyg/laya-tools/pull/61)
+
+- [개발 자료 13,021개의 정답 준비와 실패 보존](Development-Labels-39-KO) · [Targets and explicit failures across 13,021 development tasks](Development-Labels-39-EN)

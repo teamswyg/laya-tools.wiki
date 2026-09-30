@@ -99,3 +99,5 @@
 - [학습·검증·최종 2,402개 분리](Training-Partition-37-KO) · [Train/validation and 2,402 final tasks](Training-Partition-37-EN)
 
 - [학습·검증 파일 목록과 과거 라이선스 수집](Training-Catalogs-38-KO) · [Development catalogs and historical license collection](Training-Catalogs-38-EN)
+
+- [개발 자료 13,021개의 정답 준비와 실패 보존](Development-Labels-39-KO) · [Targets and explicit failures across 13,021 development tasks](Development-Labels-39-EN)
