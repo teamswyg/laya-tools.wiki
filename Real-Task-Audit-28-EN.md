@@ -50,3 +50,5 @@ go run ./cmd/riido-taskaudit --out .cache/real-task-audit-new
 [Aggregate results](https://github.com/teamswyg/laya-tools/blob/8300d8cf2300db980843f1db9028c8b0e0a3d234/experiments/real-task-audit/results-28.json). Next verify connected groups, source conditions and pre-fix snapshot access costs before separately freezing evaluation-only membership and the input contract. No training, inference or agent execution occurred. Existing final reserves remain unused. No new model/HF release. **Acquiring2,575 candidate requests is not completing independent evaluation.** Not production ready; no LLM savings established.
 
 [PR #51](https://github.com/teamswyg/laya-tools/pull/51) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36723352785)
+
+Follow-up: [grouped evaluation membership29](Evaluation-Groups-29-EN).

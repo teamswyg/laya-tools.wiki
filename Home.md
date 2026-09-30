@@ -108,3 +108,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 - Deferred helper on continuation27: [한국어](Deferred-Helper-27-KO) / [English](Deferred-Helper-27-EN)
 
 - Real GitHub task source audit28: [한국어](Real-Task-Audit-28-KO) / [English](Real-Task-Audit-28-EN)
+
+- Grouped evaluation membership29: [한국어](Evaluation-Groups-29-KO) / [English](Evaluation-Groups-29-EN)

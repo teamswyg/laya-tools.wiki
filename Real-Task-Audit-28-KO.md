@@ -50,3 +50,5 @@ go run ./cmd/riido-taskaudit --out .cache/real-task-audit-new
 [전체 집계](https://github.com/teamswyg/laya-tools/blob/8300d8cf2300db980843f1db9028c8b0e0a3d234/experiments/real-task-audit/results-28.json). 다음은 연결 그룹·원천 조건·수정 전 스냅샷 접근 비용을 확인하고 평가 전용 목록과 입력 계약을 별도로 고정하는 단계다. 이번에는 학습·모델 추론·에이전트 실행을 하지 않았다. 기존 최종 reserve는 사용하지 않았고 새 모델/HF 배포도 없다. **2,575개 후보 요청 확보와 실제 독립 평가 완료를 혼동하지 않는다.**
 
 [PR #51](https://github.com/teamswyg/laya-tools/pull/51) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/36723352785)
+
+Follow-up: [grouped evaluation membership29](Evaluation-Groups-29-KO).
