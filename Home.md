@@ -86,3 +86,5 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 [한국어](CoNaLa-Audit-16-KO) · [English](CoNaLa-Audit-16-EN). 2,879 curated rows contain 2,074 question IDs / 2,089 normalized original intents, insufficient alone for 2,400 distinct original questions. No model scoring or training.
 
 - Laya relevance 17/17b: [한국어](Laya-Relevance-17-KO) / [English](Laya-Relevance-17-EN)
+
+- Laya implementation / FP32–INT8 diagnostic 18: [한국어](Laya-Parity-18-KO) / [English](Laya-Parity-18-EN)

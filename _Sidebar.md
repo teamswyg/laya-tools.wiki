@@ -57,3 +57,5 @@
 - CoNaLa audit 16: [한국어](CoNaLa-Audit-16-KO) / [English](CoNaLa-Audit-16-EN)
 
 - Laya relevance 17/17b: [한국어](Laya-Relevance-17-KO) / [English](Laya-Relevance-17-EN)
+
+- Laya implementation / FP32–INT8 diagnostic 18: [한국어](Laya-Parity-18-KO) / [English](Laya-Parity-18-EN)
