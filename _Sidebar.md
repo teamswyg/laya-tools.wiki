@@ -43,3 +43,5 @@
 - [보조 검색 주장 모델 학습 09](https://github.com/teamswyg/laya-tools/wiki/Search-Claim-09-KO) / [Auxiliary-search claim training 09](https://github.com/teamswyg/laya-tools/wiki/Search-Claim-09-EN)
 
 - [첫 후보를 보존하는 보조 검색](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-KO) / [Baseline-first identifier hints](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-EN)
+
+- [후보를 조금씩 읽는 페이지 출력](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-KO) / [Paged candidate output](https://github.com/teamswyg/laya-tools/wiki/Hint-Pagination-11-EN)
