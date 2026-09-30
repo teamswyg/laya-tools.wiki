@@ -41,3 +41,5 @@
 - [순위 배열 재사용과 메모리 할당](https://github.com/teamswyg/laya-tools/wiki/Rank-Reuse-08-KO) / [Ranking array reuse and allocation](https://github.com/teamswyg/laya-tools/wiki/Rank-Reuse-08-EN)
 
 - [보조 검색 주장 모델 학습 09](https://github.com/teamswyg/laya-tools/wiki/Search-Claim-09-KO) / [Auxiliary-search claim training 09](https://github.com/teamswyg/laya-tools/wiki/Search-Claim-09-EN)
+
+- [첫 후보를 보존하는 보조 검색](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-KO) / [Baseline-first identifier hints](https://github.com/teamswyg/laya-tools/wiki/Baseline-First-10-EN)
