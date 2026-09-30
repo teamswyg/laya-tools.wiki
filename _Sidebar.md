@@ -71,3 +71,5 @@
 - Claim input signal audit 23: [한국어](Claim-Signal-Audit-23-KO) / [English](Claim-Signal-Audit-23-EN)
 
 - Query coverage features 24: [한국어](Query-Coverage-24-KO) / [English](Query-Coverage-24-EN)
+
+- Joint coverage claim training 25: [한국어](Coverage-Claim-25-KO) / [English](Coverage-Claim-25-EN)

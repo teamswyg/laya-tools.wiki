@@ -56,3 +56,6 @@ go test ./pkg/hintsearch -run '^$' -bench BenchmarkCoverageAndRanking -benchmem
 
 
 [CI](https://github.com/teamswyg/laya-tools/actions/runs/36718657803) passed on macOS and Linux; [PR #47](https://github.com/teamswyg/laya-tools/pull/47) merged. macOS·Linux CI 및 병합 완료. Feature research only; no new model release / 특징 연구이며 새 모델 배포 없음.
+
+
+Follow-up / 후속: [Joint training 25 / 조합 학습](Coverage-Claim-25-EN). Both seeds worsen page cost; additions deferred. 두 초기값 모두 페이지 비용이 악화되어 추가 채택 보류.
