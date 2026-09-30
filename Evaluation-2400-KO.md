@@ -55,3 +55,6 @@ go run ./cmd/riido-corpusaudit \
 ```
 
 점검 도구는 원문 질문·코드를 출력하지 않는다. 큰 파일 입력 한도, SHA 확인, 동일 코드로 이어지는 간접 누출 그룹 및 충돌 검사를 포함한다.
+
+
+[Completed 2,400-pair evaluation / 2,400건 평가 완료](Pair-Evaluation-01-KO)

@@ -49,3 +49,6 @@ go run ./cmd/riido-corpusaudit \
 ```
 
 The Go auditor prints no query/code text and checks file bounds/hash, connected leakage groups and conflicting duplicates.
+
+
+[Completed 2,400-pair evaluation / 2,400건 평가 완료](Pair-Evaluation-01-EN)
