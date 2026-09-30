@@ -2,7 +2,7 @@
 
 **확보된 파일 목록 1,273개 중 기존 파일 정답이 있는 1,267개를 검사했으며, 정답 경로 4,841개가 모두 해당 시점의 일반 파일과 연결됐다. 전체 13,021개 중 11,748개는 아직 목록이 없어 미검증이다.** 이는 정답과 후보 목록의 연결 검사이며 검색 정확도·학습·모델 품질 검증이 아니다.
 
-[계획](https://github.com/teamswyg/laya-tools/blob/76a6e2cb5e5882ea076a26a06bb50943f9fec9f4/experiments/development-join/plan-40.json)을 고정한 뒤 실험 38의 첫 재개 실행이 새 요청 2,000회에서 정상 종료될 때까지 기다렸다. 기존 표본/첫 배치 캐시를 포함한 [수집 체크포인트](https://github.com/teamswyg/laya-tools/blob/76a6e2cb5e5882ea076a26a06bb50943f9fec9f4/experiments/development-join/collection-checkpoint-38.json)는 루트·전체 목록 1,273개, 라이선스 후보 본문이 있는 시점 1,261개다. 후보 본문이 있다는 사실은 라이선스 승인이 아니다. 수집 결과·비공개 객체 목록·실패 목록을 네트워크 없는 재실행으로 재현했다.
+[계획](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/plan-40.json)을 고정한 뒤 실험 38의 첫 재개 실행이 새 요청 2,000회에서 정상 종료될 때까지 기다렸다. 기존 표본/첫 배치 캐시를 포함한 [수집 체크포인트](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/collection-checkpoint-38.json)는 루트·전체 목록 1,273개, 라이선스 후보 본문이 있는 시점 1,261개다. 후보 본문이 있다는 사실은 라이선스 승인이 아니다. 수집 결과·비공개 객체 목록·실패 목록을 네트워크 없는 재실행으로 재현했다.
 
 연결 검사는 고정된 학습 7,335개·검증 5,686개 전체를 순회한다. 최종 2,402개와 미선택 형제 작업을 제외하고, 실험 39의 고정 원문 투영 해시를 먼저 검증한다. 정답을 얻지 못한 작업이나 목록이 없는 작업을 조용히 제거하지 않는다.
 
@@ -18,7 +18,7 @@
 | 검사한 경로 중 누락·디렉터리·하위 모듈·심볼릭 링크 | 각각 0 |
 | 전체 자료의 파싱 실패 / 기존 경로 없음 | 294 / 58 |
 
-[저장소별 결과](https://github.com/teamswyg/laya-tools/blob/76a6e2cb5e5882ea076a26a06bb50943f9fec9f4/experiments/development-join/results-40.json). 1,273−1,267=6개는 목록이 있지만 사용할 기존 파일 정답이 없는 사례다. 294개와 58개는 **전체 13,021개 기준**으로, 이 6개나 확보된 1,273개만의 수량이 아니다. 수집 순서는 역할/저장소/ID 순으로 고정했으므로 현재 부분 집합은 무작위 표본이나 전체 성능의 대표 표본이 아니다.
+[저장소별 결과](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/results-40.json). 1,273−1,267=6개는 목록이 있지만 사용할 기존 파일 정답이 없는 사례다. 294개와 58개는 **전체 13,021개 기준**으로, 이 6개나 확보된 1,273개만의 수량이 아니다. 수집 순서는 역할/저장소/ID 순으로 고정했으므로 현재 부분 집합은 무작위 표본이나 전체 성능의 대표 표본이 아니다.
 
 Go는 검증된 정렬 경로 배열을 이진 탐색한다. 일반 파일·실행 파일·심볼릭 링크·하위 모듈·디렉터리·없는 경로를 구분한다. 기존 검색의 파일명 후보 정의에 맞게 일반 파일과 심볼릭 링크의 이름은 후보로 인정하지만, 링크 대상을 읽거나 따라가지 않는다. 하위 모듈과 디렉터리를 일반 파일 정답으로 바꾸지 않는다. 정답 파싱 실패·지원하지 않는 블록·기존 정답 없음은 완전 연결 성공이 될 수 없다.
 
@@ -37,7 +37,11 @@ go run ./cmd/riido-developmentjoin --out .cache/development-join-new
 
 `AllCatalogsAvailable=false`, `AllSupportedTargetsVerified=false`를 유지한다. 다음은 같은 캐시를 사용한 수집 확대와 미검증 사례의 연결 검사다. 과거 라이선스·이슈 이용 조건·학습 승인은 별도로 미완료다. 이 정답은 목표/사후 평가에만 사용하고 추론 입력에는 넣지 않는다. 이번 단계에는 모델 학습·최종 평가·새 Hugging Face 배포가 없다.
 
+후속 완료 체크포인트: 실험 38의 두 번째 재개 배치가 새 요청 2,000회에서 정상 종료된 뒤 [목록 2,248개](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/collection-resume2-38.json)를 확보했다. 같은 캐시의 [연결 검사](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/results-40-resume2.json)에서는 정답과 목록이 있는 2,236개 작업·7,639개 경로가 모두 일반 파일에 연결됐다. 목록 미확보는 전체 13,021개 중 10,773개다. 수집 집계/비공개 객체·실패 목록과 연결 집계/비공개 증거가 각각 오프라인 재실행과 일치했다. 증거 해시는 `2cfeff79d68a652181b6129914d25062ddce3c33f698106178502fcd709fa6fa`다. 이 추가 체크포인트에서 별도 성능 측정이나 새 품질 채점은 하지 않았으며, 위 2.79초는 최초 1,273개 목록 실행의 측정이다.
 
-[Source / 원본](https://github.com/teamswyg/laya-tools/blob/76a6e2cb5e5882ea076a26a06bb50943f9fec9f4/experiments/development-join/README.ko.md) · [PR #63](https://github.com/teamswyg/laya-tools/pull/63)
 
-- [숫자 모델 학습 범위와 긴 질문 입력 계약](Training-Scope-41-KO) · [Numerical training scope and long-query input contract](Training-Scope-41-EN)
+[Source / 원본](https://github.com/teamswyg/laya-tools/blob/141194e5a9998574cd89f9dff2eb62305f2a8e0b/experiments/development-join/README.ko.md) · [PR #65](https://github.com/teamswyg/laya-tools/pull/65)
+
+[학습 범위 / Training scope](Training-Scope-41-KO)
+
+- [선택할 때만 계산하는 보조 파일 검색](Deferred-Path-Search-42-KO) · [Actually deferred auxiliary path search](Deferred-Path-Search-42-EN)

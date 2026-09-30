@@ -41,3 +41,5 @@
 
 
 [Source / 원본](https://github.com/teamswyg/laya-tools/blob/5de32df636213d723c515f5487a8a0e03eaa3b29/experiments/training-scope/README.ko.md) · [PR #64](https://github.com/teamswyg/laya-tools/pull/64)
+
+- [선택할 때만 계산하는 보조 파일 검색](Deferred-Path-Search-42-KO) · [Actually deferred auxiliary path search](Deferred-Path-Search-42-EN)
