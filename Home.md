@@ -76,3 +76,7 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 ## Page-saving claim training 14 / 페이지 절감 주장 학습
 
 [한국어](Page-Claim-14-KO) · [English](Page-Claim-14-EN). 24 model exports over 2,948 queries all match always-helper; the fixed gate fails. [PR #37](https://github.com/teamswyg/laya-tools/pull/37) tracks CI and publication readiness.
+
+## Helper-call budget experiment 15 / 보조 호출 예산 시험
+
+[한국어](Page-Budget-15-KO) · [English](Page-Budget-15-EN). Validation-only calibration: the simple score-gap rule beats the learned heads, but all fixed gates fail. Reuses the immutable [experiment-14 models](https://huggingface.co/JooYoon/riidolaya-page-claim-research-v0.1/tree/4e0addaa24d407bb11282f193e039c943a08bd0a).
