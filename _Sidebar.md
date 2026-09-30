@@ -63,3 +63,5 @@
 - Original Laya validation 19: [한국어](Laya-Original-19-KO) / [English](Laya-Original-19-EN)
 
 - Call-cost claim learning 20: [한국어](Cost-Claim-20-KO) / [English](Cost-Claim-20-EN)
+
+- Cheap score-spread features 21: [한국어](Score-Spread-21-KO) / [English](Score-Spread-21-EN)
