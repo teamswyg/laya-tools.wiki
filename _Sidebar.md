@@ -49,3 +49,5 @@
 - Page costs 12: [한국어](Page-Cost-12-KO) / [English](Page-Cost-12-EN)
 
 - Search session 13: [한국어](Hint-Session-13-KO) / [English](Hint-Session-13-EN)
+
+- Page claim 14: [한국어](Page-Claim-14-KO) / [English](Page-Claim-14-EN)

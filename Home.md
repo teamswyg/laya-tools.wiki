@@ -72,3 +72,7 @@ CI·릴리스 배지는 검사 상태와 버전을 나타내며 정확도·절�
 ## Reusable search session / 검색 결과 재사용 세션
 
 [한국어](Hint-Session-13-KO) · [English](Hint-Session-13-EN). Use `--session --limit 20` to compute once and read subsequent pages using a cursor. See the associated PR for CI and merge status.
+
+## Page-saving claim training 14 / 페이지 절감 주장 학습
+
+[한국어](Page-Claim-14-KO) · [English](Page-Claim-14-EN). 24 model exports over 2,948 queries all match always-helper; the fixed gate fails. [PR #37](https://github.com/teamswyg/laya-tools/pull/37) tracks CI and publication readiness.
