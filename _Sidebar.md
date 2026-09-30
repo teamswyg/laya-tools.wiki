@@ -107,3 +107,5 @@
 - [숫자 모델 학습 범위와 긴 질문 입력 계약](Training-Scope-41-KO) · [Numerical training scope and long-query input contract](Training-Scope-41-EN)
 
 - [선택할 때만 계산하는 보조 파일 검색](Deferred-Path-Search-42-KO) · [Actually deferred auxiliary path search](Deferred-Path-Search-42-EN)
+
+- [작업별 보조 검색 이득·손해 자료](Path-Cost-Data-43-KO) · [Per-task auxiliary search gains and losses](Path-Cost-Data-43-EN)
