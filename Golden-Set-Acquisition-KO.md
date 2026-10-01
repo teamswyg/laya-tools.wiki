@@ -1,6 +1,6 @@
 # 2,400개 평가를 실제로 준비하는 순서
 
-[English](https://github.com/teamswyg/laya-tools/blob/main/docs/golden-set-acquisition.en.md) · [현재 규모와 분할 원칙](https://github.com/teamswyg/laya-tools/blob/main/docs/golden-set-scale.ko.md)
+[English](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/golden-set-acquisition.en.md) · [현재 규모와 분할 원칙](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/golden-set-scale.ko.md)
 
 24개 수준의 작은 시험은 동작을 확인하는 개발 자료다. 다음 성능 판단은 주장하는 영역마다 **서로 구분되는 최종 요청 최소 2,400개**를 목표로 한다. 2,400개 후보 중 쉬운 24개만 골라 실행해도 최종 평가가 되는 것은 아니다. 이미 읽고 설계에 사용한 24개는 개발 자료로 남긴다.
 
@@ -10,7 +10,7 @@
 
 실제 코딩 라우팅에서는 한 요청마다 공개 원천과 revision, 이용·재배포 범위, 작업 가족, 변경 가능한 파일, 정확한 완료 조건, 독립 검사와 그 해시를 고정한다. 변경하지 않은 기준은 거절하고, 독립적으로 작성한 올바른 구현은 통과하며, 알려진 잘못된 구현은 거절하는지 확인한다. 모델이 만든 테스트나 기존 테스트 통과만으로 요청 완료를 인정하지 않는다.
 
-현재 개발 비교는 한 저장소의 세 계약을 대상으로 한다. 그중 두 개는 주석 변경이다. 이를 반복해 2,400개로 부풀리지 않는다. 별도 versioned 계약으로 실제 동작 변경을 추가하고, 파일·revision·독립 검사·LICENSE/NOTICE를 묶어 검사한다. 과거에 봉인한 계획과 정답 검사는 수정하지 않는다.
+현재 개발 비교는 한 저장소의 고유 요청 네 개·실제 CLI 기록 12개를 대상으로 한다. 그중 두 요청은 주석 변경이다. 같은 요청을 반복해 2,400개로 부풀리지 않는다. [실험53](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-53.ko.md)의 키워드 보호는 새 행동 요청 하나·네 반복이며, 새 파서 계약은 아직 모델 시도가 없다. [공개 원천120개](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/public-go-acquisition-53.ko.md)는 계약 준비 전 후보로 실행 적격 수가0개다. 별도 versioned 계약으로 실제 동작 변경을 추가하고, 파일·revision·독립 검사·LICENSE/NOTICE를 묶어 검사한다. 과거에 봉인한 계획과 정답 검사는 수정하지 않는다.
 
 초기 실제 코딩 영역은 **공개 Go 작업**으로 한정한다. 다른 언어·비공개 저장소·임의의 Codex 작업에 대한 성능 주장은 별도 자료 없이는 할 수 없다. 다음 수치는 수집 목표이며 확보 수가 아니다.
 

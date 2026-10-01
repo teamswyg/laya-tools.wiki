@@ -1,6 +1,6 @@
 # 작업 기록과 요구사항 충족 여부 확인하기
 
-[English](https://github.com/teamswyg/laya-tools/blob/main/docs/task-outcomes.en.md)
+[English](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/task-outcomes.en.md)
 
 라우터가 작은 모델을 추천했다는 사실만으로 비용 절감이나 작업 성공을 알 수는
 없습니다. 실제 사용량과 결과 파일이 요구사항을 충족했는지를 각각 확인해야
@@ -8,20 +8,23 @@
 별도로 검사하는 `riido-taskverify`의 사용법을 설명합니다. 두 도구는 모델을
 실행하지 않습니다. Codex 연동도 선택 사항입니다.
 
-현재 [공개 작업 후보](https://github.com/teamswyg/laya-tools/blob/main/benchmarks/training/public-task-candidates.json)의
-`model_outcomes`에는 실험 51·52의 **기록 8건, 서로 다른 요청 3건**이 연결되어
-있습니다. 실험 52의 여섯 후보는 독립 검사에서 정해진 파일 범위를 수용했습니다.
-그중 다섯 시도는 정상 종료와 완전한 기본 사용량을 확인했고, 행동 작업의
-Sol 시도는 시간 초과로 사용량이 미확정입니다. 실험 51의 정확한 주석 계약
-거절과 프로필 지원 오류도 보존합니다. 따라서 기록 수·후보 수용·실행 완료를
-같은 수치로 읽으면 안 됩니다. 자세한 근거는
-[실험 52](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/RESULTS-52.ko.md)와
-[실험 51](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/RESULTS-51.ko.md)에 있습니다.
+현재 [공개 작업 후보](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/benchmarks/training/public-task-candidates.json)는 **8개·세 코드 가족**입니다.
+실제 시도한 범위는 **서로 다른 요청 4개·두 코드 가족·한 저장소, 직접 소유한 기록
+누적 12건**입니다. [실험 53](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-53.ko.md)은 키워드
+보호 요청 하나를 Luna/Sol low로 각각 두 번 반복했고, 네 후보 모두 독립 범위
+수용·정상 종료·완전한 전체 기본 사용량을 확인했습니다. 네 반복은 네 요청이 아닙니다.
+첫 완료·수용 후보의 키워드 보호를 runtime에 반영하고 고정 계약으로 회귀 검사했습니다.
 
-두 코드 가족·한 저장소의 개발 사례이며 현재 학습 라벨에서 제외합니다.
-새 후보 `repo-keyword-language-guard`는 실제 모델 미실행입니다. 아래 예제는
-별도로 직접 작성한 파서 입력 또는 공개 코드 검증 방법이며, 비용 절감이나
-영역별 2,400건 최종 평가를 대신하지 않습니다.
+51의 정확한 주석 거절·프로필 지원 오류와 52의 여섯 후보 수용·다섯 실행 완료·
+한 시간 초과/사용량 미확정은 역사적 원문 기록으로 보존합니다. 기록 수·후보 수용·
+실행 완료는 다른 수치입니다. 공급자가 확인한 실제 모델과 금액·구독 잔량은 미확정입니다.
+이 개발 사례들은 현재 학습 라벨과 final에서 제외합니다.
+
+새 `taskoutcome-event-key-bounds`는 versioned 검증기를 준비한 별도 parser 후보이며
+**모델 시도 0개**입니다. [공개 Go 원천 후보](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/public-go-acquisition-53.ko.md) 120개·
+8저장소도 **실행 자격 0개**이며 실제 실행 수나 라벨 수로 더하지 않습니다.
+아래 예제는 직접 작성한 파서 입력 또는 검증 방법이고 절감이나 영역별 2,400건
+최종 평가를 대신하지 않습니다.
 
 ## 기존 기록 집계하기
 
@@ -99,7 +102,7 @@ go build -trimpath -o .cache/bin/riido-taskverify ./cmd/riido-taskverify
 입력 SHA-256은 공백과 개행까지 포함한 정확한 bytes를 연결합니다. 누가
 작성했는지, 실제 모델이 실행됐는지 또는 작업을 완료했는지는 증명하지 않습니다.
 본 집계기가 모델을 실행하거나 결과의 생산 출처를 검증하지는 않습니다.
-그 연결은 별도의 [선택적 실행기](https://github.com/teamswyg/laya-tools/blob/main/docs/task-execution.ko.md)가 제공합니다.
+그 연결은 별도의 [선택적 실행기](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/task-execution.ko.md)가 제공합니다.
 
 초기 오류 처리 보완은 실험 51의 두 번째 원본 실행 기록을 바꾸지 않습니다.
 그 기록의 `summary_status: parse_failed`는 당시 고정한 집계기의 실제 결과로
@@ -113,7 +116,8 @@ go build -trimpath -o .cache/bin/riido-taskverify ./cmd/riido-taskverify
 
 ## 결과 파일을 별도로 검증하기
 
-`riido-taskverify`는 현재 아래 **네 작업의 정해진 파일 범위**만 검사합니다.
+아래 네 계약에는 실제 모델 시도가 있습니다. `riido-taskverify`는 해당 **정해진 파일 범위**를 검사하며,
+별도 parser의 versioned 검증기를 준비했습니다. 명세·독립 검사는 버전으로 관리하며 모델 시도는 0개입니다.
 먼저 명세를 읽습니다. 이 명령은 검사나 모델 실행 없이 JSON 명세를 출력합니다.
 
 ```sh
@@ -126,7 +130,7 @@ go build -trimpath -o .cache/bin/riido-taskverify ./cmd/riido-taskverify
 | `comment-budget-period` | 예산 기간 설명 주석을 명세 문장으로 정확히 교체 | 고정 `go.mod`, catalog 소스·테스트 3개 파일. 정확한 변경·gofmt와 고정 테스트 실행 |
 | `comment-preview-authority` | 저장소 추천이 실행 승인을 뜻하지 않는다는 주석으로 정확히 교체 | `pkg/reporouter/router.go` 1개 파일. 정확한 변경·gofmt 정적 검사 |
 | `catalog-min-context` | 선택적 `MinContext` 필드, 음수 거절, 최소 컨텍스트 조건과 기존 동작 보존 | catalog·planner·switchpolicy와 예제를 포함한 고정 9개 파일. 독립 경계값 검사와 고정 catalog·planner 테스트 실행 |
-| `repo-keyword-language-guard` | 선택된 후보의 키워드 중 하나라도 비라틴 글자가 있으면 Judge를 부르지 않고 기존 후보 결과와 보류 이유를 보존 | 별도 기준의 고정 `go.mod`, reporouter 소스·테스트 3개 파일. 독립 계약과 고정 테스트 실행; 실제 모델 미실행 |
+| `repo-keyword-language-guard` | 선택된 후보의 키워드 중 하나라도 비라틴 글자가 있으면 Judge를 부르지 않고 기존 후보 결과와 보류 이유를 보존 | 별도 기준의 고정 `go.mod`, reporouter 소스·테스트 3개 파일. 독립 계약과 고정 테스트 실행; 53의 같은 요청 네 시도 모두 수용 |
 
 파일 범위는 명세의 작업을 검사하기 위한 closure입니다. 범위 밖 파일은
 **미검사**이며, `accepted`가 저장소 전체·모든 요구사항의 안전성을 뜻하지
@@ -205,15 +209,15 @@ SHA-256을 확인합니다. 새 키워드 작업은 공개 리비전
 
 ## 실제 실행과 역사적 예제를 구분하기
 
-[실험 50](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/RESULTS-50.ko.md)은 실행기 패키징 문제로
+[실험 50](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-50.ko.md)은 실행기 패키징 문제로
 코딩 모델 본 실행 전에 중단했습니다.
-[실험 51](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/RESULTS-51.ko.md)은 한 주석 작업의 직접
+[실험 51](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-51.ko.md)은 한 주석 작업의 직접
 소유한 CLI 시도 두 건을 연결했지만, 첫 후보 거절과 두 번째 프로필 지원 오류·
 초기 오류 집계의 호환성 공백으로 나머지 네 항목을 중단했습니다. 첫 시도의
 사용량은 완전히 관측했고 두 번째는 미확정입니다. 비교 가능한 두 프로필의
 능력 결과나 절감 효과는 확보하지 못했습니다.
 
-[실험 52](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/RESULTS-52.ko.md)는 사용 가능한 요청 프로필
+[실험 52](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-52.ko.md)는 사용 가능한 요청 프로필
 `gpt-6-sol`·`gpt-6-luna`를 각각 `low`로 지정한 별도 계획의 여섯 시도를 기록했습니다.
 세 요청의 양쪽 후보 모두 독립 범위 검사에서 수용했지만, 정상 종료와 전체 기본
 사용량은 다섯 시도에서만 확인했습니다. `catalog-min-context`의 Sol 시도는 120초
@@ -221,24 +225,32 @@ SHA-256을 확인합니다. 새 키워드 작업은 공개 리비전
 `unknown`으로 남깁니다. 두 주석 요청에서만 양쪽의 완전한 사용량을 비교할 수
 있습니다. 큰 프로필이 언제나 더 좋다는 가정이나 일반적인 절감률을 만들지 않습니다.
 
-실험 51·52 누적 기록은 8건, 서로 다른 요청은 3건입니다. 수용 후보 6건은 52에서
-나왔고, 기본 사용량이 완전한 기록 6건에는 51의 거절된 첫 시도도 포함됩니다.
-지원 오류 1건과 시간 초과 1건을 누락하지 않습니다. 공급자가 확인한 실제 모델
-정체성은 여전히 미확정이며, 새 키워드 행동 계약은 모델이 아직 시도하지 않았습니다.
+51·52만의 역사적 합계는 8기록·3요청입니다. 현재 53까지는 **12기록·4요청**이고
+실제 시도한 가족은 두 개·저장소는 하나입니다. 53의 키워드 계약 네 시도 모두
+수용·정상 종료·전체 기본 사용량을 확인했습니다. 현재 수용 후보는 52의 여섯 개와
+53의 네 개이고, 완전한 기본 사용량 10기록에는 51의 거절된 첫 시도도 포함됩니다.
+지원 오류 1건과 시간 초과 1건을 누락하지 않습니다. 공급자가 확인한 실제 모델은
+여전히 미확정이며 parser 후보는 모델이 아직 시도하지 않았습니다.
+
+53의 합계는 입력 339,805·그중 캐시 280,576·출력 4,890·그중 reasoning 76입니다.
+Luna의 총 입력은 적었지만 캐시를 제외하면 Luna 31,425·Sol 27,804였습니다.
+부분집합을 중복 합산하거나 이 차이를 실제 비용 절감으로 해석하지 않습니다.
 
 실제 라우터 평가에는 같은 작업 명세·기준 파일에서 실행할 수 있는 모델들의
 독립 수용 결과, 모든 시도·재시도의 사용량과 요청·관측 근거가 더 필요합니다.
 완료율과 전체 작업당 사용량을 함께 비교해야 상향·하향 라우팅의 유용성을
-판단할 수 있습니다. [골든셋 설계](https://github.com/teamswyg/laya-tools/blob/main/docs/golden-set-scale.ko.md)의 영역별 최소
+판단할 수 있습니다. [골든셋 설계](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/golden-set-scale.ko.md)의 영역별 최소
 2,400개 최종 요청 목표는 이 개발 기록으로 대체하지 않습니다.
 구체적인 원천 확보·그룹 분할·비교 실행 예산은
-[골든셋 확보 계획](https://github.com/teamswyg/laya-tools/blob/main/docs/golden-set-acquisition.ko.md)에 설명되어 있습니다.
+[골든셋 확보 계획](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/golden-set-acquisition.ko.md)에 설명되어 있습니다.
 
 현재 직접 작성한 JSONL 예제와 공개 코드 검증 예제는 도구의 동작을 설명하는
 자료입니다. 실제 모델 작업 결과가 아닙니다. 이 초기 도구 구현의 범위와 검증
-계획은 역사적 [계획 49](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/plan-49.json)에 있습니다.
+계획은 역사적 [계획 49](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/plan-49.json)에 있습니다.
 
-[직접 작성한 예제의 실제 도구 실행 기록](https://github.com/teamswyg/laya-tools/blob/main/experiments/task-outcomes/fixtures-49.json)은
+[직접 작성한 예제의 실제 도구 실행 기록](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/fixtures-49.json)은
 집계 두 건, 정확한 주석 변경의 수용, 변경 없는 기준 파일의 거절을 담습니다.
 여기서 도구 종료 코드는 모델 프로세스의 종료 코드가 아니며, **그 역사적 예제
-기록의 모델 결과는 0건**입니다. 이후 실험 51·52의 실제 시도 기록과 구분합니다.
+기록의 모델 결과는 0건**입니다. 이후 실험 51·52·53의 실제 시도 기록과 구분합니다.
+
+원천 수집과 실행 계약은 [공개 Go 후보 120개 조사](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/public-go-acquisition-53.ko.md)에 별도로 설명합니다.
