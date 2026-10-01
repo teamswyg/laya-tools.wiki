@@ -1,6 +1,6 @@
 # 2,400개 평가를 실제로 준비하는 순서
 
-[English](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-acquisition.en.md) · [현재 규모와 분할 원칙](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-scale.ko.md)
+[English](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/docs/golden-set-acquisition.en.md) · [현재 규모와 분할 원칙](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/docs/golden-set-scale.ko.md)
 
 24개 수준의 작은 시험은 동작을 확인하는 개발 자료다. 다음 성능 판단은 주장하는 영역마다 **서로 구분되는 최종 요청 최소 2,400개**를 목표로 한다. 2,400개 후보 중 쉬운 24개만 골라 실행해도 최종 평가가 되는 것은 아니다. 이미 읽고 설계에 사용한 24개는 개발 자료로 남긴다.
 
@@ -10,19 +10,34 @@
 
 실제 코딩 라우팅에서는 한 요청마다 공개 원천과 revision, 이용·재배포 범위, 작업 가족, 변경 가능한 파일, 정확한 완료 조건, 독립 검사와 그 해시를 고정한다. 변경하지 않은 기준은 거절하고, 독립적으로 작성한 올바른 구현은 통과하며, 알려진 잘못된 구현은 거절하는지 확인한다. 모델이 만든 테스트나 기존 테스트 통과만으로 요청 완료를 인정하지 않는다.
 
-현재 개발 비교는 **한 저장소의 고유 요청 5개·세 실제 시도 가족·CLI 기록 16개**를 대상으로 한다.
+현재 누적 개발 관측은 **고유 요청 7개·실제 시도 가족 5개·CLI 기록 20개·저장소 3개**다.
+55 이전의 역사적 소계는 한 저장소의 고유 요청 5개·세 가족·16기록이며,
 그중 두 요청은 주석 변경이다. 같은 요청의 반복과 한 계약의 테스트 수를 2,400개 요청으로
-부풀리지 않는다. [실험 53](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.ko.md)의 키워드 보호는
-새 행동 요청 하나·네 반복이고, [실험 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-54.ko.md)의
+부풀리지 않는다. [실험 53](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/experiments/task-outcomes/RESULTS-53.ko.md)의 키워드 보호는
+새 행동 요청 하나·네 반복이고, [실험 54](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/experiments/task-outcomes/RESULTS-54.ko.md)의
 파서 경계 요청도 새 요청 하나·네 반복이다. 54의 네 시도 모두 독립 검사 75개·정상 종료·
 전체 기본 사용량을 확인했지만 일반 성능·금액 절감을 입증하지 않는다.
 
-[공개 원천 120개](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-acquisition-53.ko.md)의 실행 적격 0개는 53 시점의 역사적
-snapshot으로 보존한다. 54에서 그중 외부 두 요청의 [독립 계약](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-contracts-54.ko.md)을
-로컬에서 준비·검사했지만 외부 모델 실행·학습 라벨·final 적격은 0개다.
+[공개 원천 120개](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/docs/public-go-acquisition-53.ko.md)의 실행 적격 0개는 53 시점의 역사적
+snapshot으로 보존한다. 54에서 그중 외부 두 요청의 [독립 계약](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/docs/public-go-contracts-54.ko.md)을
+로컬에서 준비·검사했으며, 그 준비 시점에는 외부 모델 실행·학습 라벨·final 적격이 0개였다.
 컴파일된 검사 작업 7개·3개 저장소와 로컬 후보 registry 8개는 다른 범위이며 합산하지 않는다.
 별도 버전 계약으로 파일·revision·독립 검사·LICENSE/존재하는 NOTICE를 묶고,
 과거에 봉인한 계획과 정답 검사는 수정하지 않는다.
+
+[실험 55](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/experiments/task-outcomes/RESULTS-55.ko.md)는 이 기존 외부 두 논리 요청을
+명확한 v2 전체 Prompt·원본 모듈 언어 조건으로 각각 두 요청 프로필에서 실행했다.
+CLI 네 시도 중 세 후보가 독립 검증을 통과했다. humanize는 양쪽 요청 프로필이 통과했고,
+UUID는 Luna low가 실패하고 Sol low가 통과했다. UUID 실패는 오류 시 부분 UUID를 반환하는
+소스상 경계 조건 누락이며, 후보 소스 정적 검토만 했고 재실행하지 않았다.
+새 버전이 컴파일된 registry에 추가한 논리 요청은 **0개**이며, 실제 관측 범위만 5개에서
+7개로 늘었다. [기계 판독 결과](https://github.com/teamswyg/laya-tools/blob/919442048594a69e6d39fc8bb3123a5adaca9773/experiments/task-outcomes/results-55.json)를 기준으로 센다.
+
+네 실행 모두 전체 사용량과 정리 영수증이 있지만, 실제 제공된 모델 정체는 미확인이다.
+사용자 요청에 따른 슬롯 2·3 사이 일시정지와 캐시 차이, 프로필별 요청당 한 관측을 명시한다.
+전체 Prompt를 그대로 쓴 사전 Laya 예측 두 건은 입력이 잘려 보류했다. 따라서 기본 라우팅의
+절감·일반 모델 순위·초저자원 목표 달성은 입증하지 않았으며, 학습·final 채점·새 가중치 배포도
+수행하지 않았다. 실제 개발 관측 7개는 적격 학습 라벨이나 라우팅 final 2,400개가 아니다.
 
 초기 실제 코딩 영역은 **공개 Go 작업**으로 한정한다. 다른 언어·비공개 저장소·임의의 Codex 작업에 대한 성능 주장은 별도 자료 없이는 할 수 없다. 다음 수치는 수집 목표이며 확보 수가 아니다.
 
