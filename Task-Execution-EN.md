@@ -1,6 +1,6 @@
 # Execute a public task and connect its evidence
 
-[한국어](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-execution.ko.md)
+[한국어](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-execution.ko.md)
 
 `riido-taskrun` is a Go executor that gives one small public coding task to Codex
 CLI and **connects that invocation to its files, usage, process termination, and
@@ -12,7 +12,7 @@ for maintainers checking the measurement procedure.
 
 A usage trace does not establish that the code is correct. A tested candidate
 does not establish which invocation produced it. The
-[existing outcome tools](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-outcomes.en.md) provide usage parsing and file
+[existing outcome tools](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-outcomes.en.md) provide usage parsing and file
 verification separately. The new executor connects a process it starts directly
 to the resulting evidence.
 
@@ -29,18 +29,18 @@ absence of other attempts.
 
 ## Current development pilot and preserved history
 
-[Precommitted plan 50](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-50.json) stopped before
+[Precommitted plan 50](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-50.json) stopped before
 coding-model launch when the packaged executor could not resolve its Go toolchain.
-[Those results](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-50.en.md) are retained; modified
+[Those results](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-50.en.md) are retained; modified
 code does not overwrite that plan with successful outcomes.
 
-[Plan 51](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-51.json) stopped after two attempts on
-one comment task. [Its results](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-51.en.md)
+[Plan 51](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-51.json) stopped after two attempts on
+one comment task. [Its results](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-51.en.md)
 preserve the exact-contract rejection, requested-profile support failure, and
 startup-parser compatibility gap.
 
 The repaired tools were used under a separate
-[plan 52](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-52.json), frozen first at commit
+[plan 52](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-52.json), frozen first at commit
 `d202ff042106ad36209ef4cdee6ca1e1c9e64514`. Three existing public development tasks
 requested `gpt-6-sol` and `gpt-6-luna`, both with `low`. **All six planned Codex
 CLI attempts were recorded**, and all six candidates passed independent checks
@@ -48,7 +48,7 @@ within their declared closures. Five attempts exited zero with complete core
 usage. The Sol attempt on `catalog-min-context` reached the 120-second deadline
 and has unknown whole usage. Candidate acceptance and completed execution must
 not be combined into six successful runs. Read
-[results 52](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-52.en.md) for per-attempt evidence.
+[results 52](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-52.en.md) for per-attempt evidence.
 
 Plan 52 ran one attempt at a time, with a 120-second main-attempt deadline and a
 separate 45-second verification deadline. Completed plans 52/53/54 and stopped plans
@@ -58,9 +58,11 @@ profiles and tools.
 The six attempts in 52 or the four in each of 53 and 54 do not count internal LLM calls. One CLI invocation may contain
 multiple model requests and provider retries; those counts are currently
 `unknown`. The executor performs no retries, resume, or fallback. A started
-failure or timeout counts toward the pilot's limit. The executor owns only
-one attempt, so the maintainer must also enforce the complete plan's count and
-order and retain entries that were not executed.
+failure or timeout counts toward the pilot's limit. Maintainers still manage the
+complete count, order and unexecuted slots for preserved v1 plans. New external
+v2 tasks use a [shared parent ledger](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/fair-upstream-comparison.en.md) to enforce
+four ordered reservations across two child plans. This applies to one fixed
+ledger, not every process on the host, the account or internal provider calls.
 
 | Task ID | Requirement checked independently | Declared file scope |
 | --- | --- | --- |
@@ -84,7 +86,7 @@ three-file source scope is `go.mod`, `pkg/reporouter/router.go` and
 `pkg/reporouter/router_test.go`, with LICENSE/NOTICE pinned separately.
 The original three task specifications and hashes remain unchanged.
 
-[Experiment 53](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.en.md) ran **this one request
+[Experiment 53](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-53.en.md) ran **this one request
 twice per Luna/Sol low profile: four CLI attempts**. All four candidates passed
 independent closure checks with zero exit and complete whole core usage.
 Four repetitions are not four distinct requests. All four produced the same
@@ -97,8 +99,8 @@ The historical 51/52 subtotal is eight records over three requests; through 53,
 there were 12 records, four requests and two actually attempted families.
 Preserve 52's six accepted candidates, 53's four and 51's rejection/support error.
 
-[Experiment 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-54.en.md), under
-[pre-outcome plan 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-54.json), ran
+[Experiment 54](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-54.en.md), under
+[pre-outcome plan 54](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-54.json), ran
 **one `taskoutcome-event-key-bounds` request twice per Sol6/Luna low profile**.
 All four attempts passed 75 independent terminal tests, exited zero and had complete
 whole core usage. The tests and repetitions do not add distinct requests. The current
@@ -113,19 +115,49 @@ The contract covers duplicate event-envelope keys, the inclusive 64-key count an
 The first accepted zero-exit candidate's fixed-array implementation was integrated
 into runtime. Frozen specifications and the 51–53 records remain unchanged.
 
-The [public Go inventory](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-acquisition-53.en.md) is the preserved **historical
+The [public Go inventory](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/public-go-acquisition-53.en.md) is the preserved **historical
 snapshot at 53**: 120 candidates, eight repositories and zero execution-eligible tasks.
-At 54, [independent contracts](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-contracts-54.en.md) for two of those external
+At 54, [independent contracts](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/public-go-contracts-54.en.md) for two of those external
 requests were prepared and checked locally, with **zero external model attempts,
 training labels or final-eligible requests**. There are **seven compiled verifier tasks
 across three repositories**: five actually attempted local tasks and two external
 contracts. This is a separate scope from the eight-candidate local registry. Contract
 preparation and authored controls do not add attempts, answers or
-[2,400 final requests](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-scale.en.md).
+[2,400 final requests](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-scale.en.md).
+
+55 adds v2 evaluation versions linked to the same two external logical requests.
+All conditions are exposed in actual stdin, and actor and independent verifier
+use matching original module language settings. Registry IDs increase by two;
+distinct verifier tasks remain seven. External model attempts, training labels
+and final eligibility remain zero. [Fair comparison preparation](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/fair-upstream-comparison.en.md)
+explains original language versus the Go 1.27.1 executable, unsupported source
+shapes and the scope of license checks.
+
+v2 execution requires `--parent-file`, `--parent-sha256`, `--budget-dir` and
+`--global-ordinal` alongside existing arguments. A slot is permanently consumed
+before model launch, including failures. The next slot opens only after checking
+start/final files and cleanup; unknown launch or completion states stop the
+ledger. Keep it outside every attempt directory. Plans and hashes must be frozen
+first; this preparation document is not a precommitted execution plan.
+
+```sh
+riido-taskrun --budget-status \
+  --parent-file /absolute/public/parent.json \
+  --parent-sha256 PARENT_SHA256 \
+  --budget-dir /absolute/private/shared-ledger
+```
+
+Inspection only reads an existing ledger; it launches no model and performs no
+reservation or repair. `reservations`, `durable_start_markers`,
+`terminal_receipts` and `launch_state_unknown` are separate counts. After a main
+start, unavailable ledger finalization produces diagnostic
+`parent_budget_finalization_failed` and exit 3. Model-attempt JSON is immutable
+and written first; a separate terminal receipt binds its bytes. An accepted JSON
+record alone therefore does not prove completion of the parent budget.
 
 ## What Laya predicted before coding outcomes
 
-The [recorded predictions](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-50.json)
+The [recorded predictions](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-50.json)
 used the unchanged pinned Laya INT8 checkpoint on CPU with one thread and the
 default threshold of `0.9`. No threshold adjustment or training on these three
 tasks took place. Plan 52 references these unchanged predictions; it does not
@@ -150,7 +182,7 @@ processes. Each observation includes loading the model and native session for
 one request. It is not warm request latency, Go heap usage, or GPU memory. These
 measurements do not establish that the very small memory target has been met.
 
-Before 53's coding outcomes, a [separate prediction](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-53.json)
+Before 53's coding outcomes, a [separate prediction](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-53.json)
 was sealed. INT8 base, one CPU thread and a 0.9 threshold suggested standard,
 but a maximum score of about **0.669** caused abstention. The configured fallback
 is strong/Astra; no Astra coding attempt occurred. The new standard/Sol6 mapping
@@ -158,7 +190,7 @@ applies only to this prediction. One cold maximum-RSS observation was about
 **1.50 GB/1.40 GiB**; this is not warm latency, Go heap, GPU memory or a calibrated
 coding-success probability.
 
-54's [pre-coding prediction](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-54.json)
+54's [pre-coding prediction](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-54.json)
 used the same INT8 base, one CPU thread and threshold 0.9. It suggested standard
 at **0.610351** and abstained. Strong/Astra fallback is configuration; Astra was not run.
 One cold whole-process observation took **1,183ms**, with maximum RSS
@@ -295,7 +327,7 @@ that the plan was published before outcomes.
 ## What this establishes and what comes next
 
 The command examples explain execution; they do not themselves create model
-outcomes. [Experiment 52](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-52.en.md) separately
+outcomes. [Experiment 52](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-52.en.md) separately
 records actual executions under its frozen plan. Both profiles have acceptance
 and complete usage on the two comment requests, but the Sol behavioral attempt
 has unknown whole usage, preventing a complete cost comparison for that request.
@@ -303,8 +335,8 @@ Only three requests had been attempted by 52, so that comparison does not establ
 or useful production routing. No new training, model-weight release, production
 routing activation, or final 2,400-case scoring took place.
 
-The stopped records for [experiment 50](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-50.en.md)
-and [experiment 51](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-51.en.md) remain preserved.
+The stopped records for [experiment 50](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-50.en.md)
+and [experiment 51](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-51.en.md) remain preserved.
 A new actual run needs verified available profiles, a separate frozen plan and
 fresh output directories.
 
@@ -313,17 +345,17 @@ evidence can be recorded correctly. Later, distinct public tasks and paired
 profile outcomes can support comparisons of success and usage across every
 attempt under the same conditions. Only then can upward routing, downward
 routing, and abstention be judged. Read
-[task usage and independent verification](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-outcomes.en.md) for interpretation
-and the [golden-set design](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-scale.en.md) for required scale and split
-separation. The [acquisition plan](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-acquisition.en.md) describes staged
+[task usage and independent verification](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-outcomes.en.md) for interpretation
+and the [golden-set design](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-scale.en.md) for required scale and split
+separation. The [acquisition plan](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-acquisition.en.md) describes staged
 collection and execution budgets.
 
-[Historical results 53](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.en.md) cover four
+[Historical results 53](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-53.en.md) cover four
 repetitions of one behavior request. Input 339,805 includes cached 280,576; output
 4,890 includes reasoning 76. Luna had less total input, but uncached input was
 Luna 31,425 versus Sol 27,804. Do not mix those observations with 54 or infer money saved.
 
-Current [results 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-54.en.md) cover four repetitions
+Current [results 54](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-54.en.md) cover four repetitions
 of one parser request: input 485,609 includes cached 423,552, and output 5,282 includes
 reasoning 157. Luna had smaller input/output and observed main time in both
 repetitions of this request, while actual served identity, subscription consumption,

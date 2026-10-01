@@ -1,6 +1,6 @@
 # 공개 작업을 실제로 실행하고 결과를 연결하기
 
-[English](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-execution.en.md)
+[English](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-execution.en.md)
 
 `riido-taskrun`은 공개된 작은 코딩 작업 하나를 Codex CLI에 맡기고, **그 실행에서
 나온 파일·사용량·종료 상태·독립 검사 결과를 연결하는** Go 실행기입니다.
@@ -11,7 +11,7 @@
 
 사용량 기록이 있다고 코드가 맞는 것은 아닙니다. 테스트를 통과한 파일이
 있다고 어느 실행에서 만들어졌는지 알 수 있는 것도 아닙니다.
-[기존 기록 도구](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-outcomes.ko.md)는 사용량을 읽고 파일을 검사하는 두 부분을
+[기존 기록 도구](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-outcomes.ko.md)는 사용량을 읽고 파일을 검사하는 두 부분을
 제공했습니다. 새 실행기는 직접 시작한 하나의 프로세스와 그 결과를 연결합니다.
 
 고정한 공개 작업과 기준 파일을 새 작업 공간에 복사하고, 명시한 모델·추론
@@ -25,23 +25,23 @@
 
 ## 현재 개발 파일럿과 보존한 역사 기록
 
-[사전 계획 50](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-50.json)은 배포형 실행기가 Go 도구
+[사전 계획 50](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-50.json)은 배포형 실행기가 Go 도구
 경로를 찾지 못해 코딩 모델 실행 전에 중단했습니다.
-[그 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-50.ko.md)를 보존하며, 수정한 실행기를
+[그 결과](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-50.ko.md)를 보존하며, 수정한 실행기를
 이전 계획의 성공 결과로 덮어쓰지 않습니다.
 
-[계획 51](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-51.json)은 한 주석 작업의 두 시도 후
+[계획 51](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-51.json)은 한 주석 작업의 두 시도 후
 중단했습니다. 정확한 주석 계약 거절과 요청 프로필 지원 오류, 초기 오류 집계의
-호환성 공백을 [그 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-51.ko.md)에 그대로 남깁니다.
+호환성 공백을 [그 결과](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-51.ko.md)에 그대로 남깁니다.
 
-수정한 도구를 사용한 [별도 계획 52](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-52.json)는
+수정한 도구를 사용한 [별도 계획 52](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-52.json)는
 커밋 `d202ff042106ad36209ef4cdee6ca1e1c9e64514`에 먼저 고정했습니다. 같은 공개
 개발 작업 3개에서 `gpt-6-sol`과 `gpt-6-luna`를 각각 `low`로 요청했고,
 계획한 **Codex CLI 시도 6번을 모두 기록**했습니다. 여섯 후보의 정해진 파일
 범위는 독립 검사에서 수용했습니다. 다섯 시도는 정상 종료와 완전한 기본
 사용량을 확인했지만, `catalog-min-context`의 Sol 시도는 120초 한도에 걸렸고
 사용량은 미확정입니다. 후보 수용과 실행 완료를 합쳐 성공 6건으로 세지 않습니다.
-[실험 52 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-52.ko.md)에 항목별 근거가 있습니다.
+[실험 52 결과](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-52.ko.md)에 항목별 근거가 있습니다.
 
 계획 52는 한 번에 하나, 작업 실행 120초와 별도 검사 45초를 한도로 했습니다.
 완료한 계획 52·53·54와 중단한 계획 50·51은 다시 실행하지 않습니다. 새 실제 실행에는
@@ -50,8 +50,10 @@
 52의 여섯 시도, 53·54 각각의 네 시도가 내부 LLM 호출 수라는 뜻은 아닙니다. 한 CLI 실행 안에 여러 모델
 요청이나 공급자 재시도가 있을 수 있으며, 현재 그 수는 `unknown`입니다.
 실행기는 자체 재시도·resume·fallback을 하지 않습니다. 시작한 실패·시간 초과도
-파일럿의 실행 수에 포함합니다. 실행기는 한 시도만 실행하므로, 관리자가
-계획 전체의 횟수·순서와 미실행 항목까지 관리해야 합니다.
+파일럿의 실행 수에 포함합니다. 기존 v1 계획은 관리자가 전체 횟수·순서와
+미실행 항목을 관리합니다. 새 외부 v2 작업은 [공유 parent ledger](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/fair-upstream-comparison.ko.md)가
+두 child plan의 네 예약과 순서를 함께 제한합니다. 하나의 고정 ledger에 대한
+한도이며 호스트·계정 전체 또는 provider 내부 호출의 전역 한도는 아닙니다.
 
 | 작업 ID | 독립 검사할 요구사항 | 검사하는 파일 범위 |
 | --- | --- | --- |
@@ -73,7 +75,7 @@
 파일이며 LICENSE·NOTICE도 별도로 고정합니다. 기존 세 작업의 명세와 해시는
 그대로 보존합니다.
 
-[실험 53](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.ko.md)은 **이 요청 하나를 Luna/Sol
+[실험 53](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-53.ko.md)은 **이 요청 하나를 Luna/Sol
 low로 각각 두 번, 총 네 CLI 시도**했습니다. 네 후보 모두 독립 범위 수용·정상
 종료·완전한 전체 기본 사용량을 확인했습니다. 네 반복은 고유 요청 네 개가
 아닙니다. 네 시도에서 같은 mutable 소스 변경이 관측됐고, 첫 완료·수용 후보의
@@ -84,8 +86,8 @@ low로 각각 두 번, 총 네 CLI 시도**했습니다. 네 후보 모두 독�
 51·52만의 역사적 합계는 8기록·3요청이고, 53까지는 12기록·4요청·두 실제 시도 가족입니다.
 52의 수용 후보 여섯 개와 53의 네 개, 51의 거절·지원 오류를 원문 그대로 보존합니다.
 
-[실험 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-54.ko.md)는
-[사전 계획 54](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-54.json)에 따라
+[실험 54](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-54.ko.md)는
+[사전 계획 54](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/plan-54.json)에 따라
 `taskoutcome-event-key-bounds` **새 요청 하나를 Sol6/Luna low로 각각 두 번** 실행했습니다.
 네 시도 모두 독립 검사 75개·정상 종료·완전한 전체 기본 사용량을 확인했습니다.
 75개 검사와 네 반복은 고유 요청 하나의 검증·반복 수입니다. 현재 누적은
@@ -98,17 +100,44 @@ low로 각각 두 번, 총 네 CLI 시도**했습니다. 네 후보 모두 독�
 후보의 고정 배열 구현을 runtime에 반영했습니다. 기존 봉인된 명세와 51~53의 기록은
 변경하지 않았습니다.
 
-[공개 Go 원천 목록](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-acquisition-53.ko.md)의 **53 시점 역사적 snapshot**은
+[공개 Go 원천 목록](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/public-go-acquisition-53.ko.md)의 **53 시점 역사적 snapshot**은
 120개·8저장소·실행 적격 0개입니다. 이 목록은 그대로 보존합니다.
-54에서는 그중 외부 두 요청의 [독립 검증 계약](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-contracts-54.ko.md)을
+54에서는 그중 외부 두 요청의 [독립 검증 계약](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/public-go-contracts-54.ko.md)을
 로컬에서 준비·검사했지만 **외부 모델 실행·학습 라벨·final 적격은 0개**입니다.
 컴파일된 검사 작업은 기존 실제 시도 작업 다섯 개와 외부 두 개, 합계 **7개 작업·3개 저장소**이며,
 로컬 후보 registry 8개와 별도로 셉니다. 계약 준비와 대조군 검사는 실행 수·정답 수나
-[2,400개 최종 평가](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-scale.ko.md)를 대신하지 않습니다.
+[2,400개 최종 평가](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-scale.ko.md)를 대신하지 않습니다.
+
+55에서는 외부 두 논리요청을 그대로 연결한 v2 평가 버전을 추가했습니다.
+전체 조건을 실제 stdin에 공개하고 actor와 독립 검사의 원본 `go.mod` 언어를
+일치시켰습니다. registry ID는 두 개 늘지만 고유 검사 작업은 여전히 7개입니다.
+외부 모델 실행·학습 라벨·최종 적격은 아직 0개입니다. [공정한 비교 준비](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/fair-upstream-comparison.ko.md)에
+원본 언어와 Go 1.27.1 실행 파일, 범위 밖 형태, 라이선스 검사 범위가 있습니다.
+
+v2 실행에는 기존 인자와 함께 `--parent-file`, `--parent-sha256`,
+`--budget-dir`, `--global-ordinal`이 필요합니다. 모델 시작 전에 슬롯을
+영구 소비하고 실패에도 돌려주지 않습니다. 시작·종료 파일과 정리 결과를
+확인한 뒤에만 다음 슬롯을 열며, 불명확한 시작·종료는 ledger를 중단합니다.
+ledger는 모든 실행 디렉터리 밖에 둡니다. 이 안내는 실제 실행 계획이 아니므로,
+실행할 계획과 해시를 별도로 먼저 봉인합니다.
+
+```sh
+riido-taskrun --budget-status \
+  --parent-file /absolute/public/parent.json \
+  --parent-sha256 PARENT_SHA256 \
+  --budget-dir /absolute/private/shared-ledger
+```
+
+이 조회는 기존 ledger만 읽으며 모델 실행·복구·예약을 하지 않습니다.
+`reservations`, `durable_start_markers`, `terminal_receipts`,
+`launch_state_unknown`을 따로 표시합니다. CLI는 시작 뒤 ledger 종료 증거를
+확인하지 못하면 진단 `parent_budget_finalization_failed`와 exit 3을 반환합니다.
+모델 실행 JSON은 먼저 쓴 불변 자료이고 별도 terminal receipt가 그 바이트를
+연결하므로 JSON의 accepted만으로 parent 완료를 판단하지 않습니다.
 
 ## 실제 작업 결과를 보기 전 Laya가 예측한 것
 
-[미리 기록한 예측](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-50.json)은
+[미리 기록한 예측](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-50.json)은
 기존 고정 Laya INT8 모델을 CPU, 한 스레드, 기본 임계값 `0.9`로 실행한 결과입니다.
 임계값을 바꾸거나 이 세 작업으로 학습하지 않았습니다. 계획 52는 이 예측을
 변경 없이 참조하며, 새 예측이나 새로운 독립 작업 세 개로 세지 않습니다.
@@ -131,14 +160,14 @@ low로 각각 두 번, 총 네 CLI 시도**했습니다. 네 후보 모두 독�
 각 한 번의 관측이며, 반복 요청의 지연이나 Go heap·GPU 메모리가 아닙니다.
 현재 수치는 아주 작은 메모리라는 목표를 달성했다는 근거가 아닙니다.
 
-53에서는 코딩 결과 전에 [별도 예측](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-53.json)을
+53에서는 코딩 결과 전에 [별도 예측](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-53.json)을
 고정했습니다. INT8 base·CPU 한 스레드·임계값 0.9에서 standard를 제안했지만,
 최대 점수 약 **0.669**로 보류했습니다. 설정상 fallback은 strong/Astra이고 실제
 Astra 코딩 실행은 없습니다. 새 standard/Sol6 매핑은 이 새 예측에만 적용합니다.
 한 번의 cold 최대 RSS는 약 **1.50 GB/1.40 GiB**였으며 warm 지연·Go heap·GPU
 메모리나 보정된 코딩 성공 확률을 측정한 것이 아닙니다.
 
-54의 [사전 예측](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-54.json)은
+54의 [사전 예측](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/routing-predictions-54.json)은
 같은 INT8 base·CPU 한 스레드·임계값 0.9에서 standard를 제안했지만
 **0.610351**로 보류했습니다. strong/Astra fallback은 설정이며 실제 Astra 실행은 없습니다.
 한 번의 cold 전체 시간은 **1,183ms**, 최대 RSS는 **1,508,032,512 bytes**
@@ -263,30 +292,30 @@ stdout은 64 MiB, stderr는 1 MiB로 제한합니다. 시간·회수 한도·파
 ## 지금 확인하는 것과 다음 단계
 
 위 명령 예제는 실행 방법을 설명하며 자체로 모델 결과를 만들지 않습니다.
-[실험 52](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-52.ko.md)는 별도로 고정한 실제 실행
+[실험 52](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-52.ko.md)는 별도로 고정한 실제 실행
 기록입니다. 두 주석 작업에서는 양쪽 프로필의 수용과 사용량을 비교할 수 있지만,
 행동 작업의 Sol 시도에는 전체 사용량이 없어 완전한 비용 비교를 할 수 없습니다.
 52 시점의 표본은 세 요청뿐이므로 프로필 절감이나 실사용 라우팅 성공을 입증하지 않습니다.
 새 학습, 모델 가중치 공개, 실사용 라우팅 활성화나 최종 2,400건 채점은 하지 않았습니다.
 
-[실험 50](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-50.ko.md)과
-[실험 51](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-51.ko.md)의 중단 기록은 그대로 보존합니다.
+[실험 50](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-50.ko.md)과
+[실험 51](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-51.ko.md)의 중단 기록은 그대로 보존합니다.
 새 실제 실행은 사용 가능한 프로필을 확인하고 별도 계획·새 출력 디렉터리로
 고정해야 합니다.
 
 적은 개발 작업으로 먼저 성공·실패·미확정 근거를 정확하게 남길 수 있는지
 확인합니다. 이후 서로 다른 공개 작업을 늘리고 같은 조건에서 모델별 성공과
 모든 시도의 사용량을 비교해야 상향·하향·보류 라우팅의 효과를 판단할 수
-있습니다. 자세한 해석은 [작업 기록과 독립 검사](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/task-outcomes.ko.md), 필요한
-규모와 분리는 [골든셋 설계](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-scale.ko.md), 확보 순서와 실행 예산은
-[골든셋 확보 계획](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-acquisition.ko.md)에 설명되어 있습니다.
+있습니다. 자세한 해석은 [작업 기록과 독립 검사](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/task-outcomes.ko.md), 필요한
+규모와 분리는 [골든셋 설계](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-scale.ko.md), 확보 순서와 실행 예산은
+[골든셋 확보 계획](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/docs/golden-set-acquisition.ko.md)에 설명되어 있습니다.
 
-[53의 역사적 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.ko.md)는 한 행동 요청의
+[53의 역사적 결과](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-53.ko.md)는 한 행동 요청의
 네 반복입니다. 입력 339,805·그중 캐시 280,576·출력 4,890·그중 reasoning 76을
 기록했습니다. Luna의 총 입력은 적었지만 uncached 입력은 Luna 31,425·Sol 27,804로
 순서가 바뀌었습니다. 이 수치를 54의 기록과 혼합하거나 실제 금액 절감으로 바꾸지 않습니다.
 
-현재 [54 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-54.ko.md)는 파서 요청 하나의
+현재 [54 결과](https://github.com/teamswyg/laya-tools/blob/c8d1cf66413b696b7c0872c01df8155e3cca29d4/experiments/task-outcomes/RESULTS-54.ko.md)는 파서 요청 하나의
 네 반복이며 입력 485,609·그중 캐시 423,552·출력 5,282·그중 reasoning 157입니다.
 이 요청에서 Luna의 입력·출력과 관측 실행 시간은 두 반복 모두 작았지만,
 실제 모델 정체·구독 사용량·금액·공급자 내부 호출 수는 미확정입니다.
