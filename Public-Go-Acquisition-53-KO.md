@@ -1,6 +1,8 @@
+> 이 페이지는 PDCA53 조사 당시의 역사적 snapshot입니다. 아래의 ‘현재’와 실행 적격 0개는 그 당시 기준입니다. 이후 PDCA54에서 원천 120개 중 외부 2개 계약을 로컬에서 준비했으며, 그 두 작업의 모델 실행·학습 라벨·final 적격은 여전히 0개입니다. 별도로 기존 laya-tools의 새 파서 요청 한 개를 실제 4회 실행했습니다. [54의 외부 계약](https://github.com/teamswyg/laya-tools/wiki/Public-Go-Contracts-54-KO) · [54 실제 결과](https://github.com/teamswyg/laya-tools/wiki/Task-Results-54-KO). 원본 조사 목록과 본문은 보존했습니다.
+
 # 공개 Go 작업 후보 120개: 실행 계약을 준비하기 위한 원천 목록
 
-[English](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/public-go-acquisition-53.en.md) · [정규 JSON](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/benchmarks/training/public-go-acquisition-53.json) · [2,400개 확보 계획](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/golden-set-acquisition.ko.md)
+[English](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-acquisition-53.en.md) · [정규 JSON](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/benchmarks/training/public-go-acquisition-53.json) · [2,400개 확보 계획](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/golden-set-acquisition.ko.md)
 
 공개 Go 저장소 **8개에서 서로 다른 동작을 요청하는 원본 후보 120개**를 작성했다. 각 저장소의 revision, 실제 파일, 함수·타입 선언, 루트 LICENSE, 파일별 출처 신호와 NOTICE 존재 여부를 읽었다. **현재 실행 가능한 후보는 0개**다. 120은 요청 초안 수이며 모델 실행 수·난이도 정답 수·학습 정답 수·독립 통계 표본 수가 아니다.
 
@@ -54,7 +56,7 @@ JSON의 완료 조건은 **제안**이다. 아직 계약을 구현·봉인하지
 
 같은 파일, 복사된 원전, fork, 공통 지원 코드, 해결 템플릿과 부모·자식·형제 관계를 더 검토하면 그룹이 합쳐질 수 있다. 예를 들어 원자성·자원 상한·소유권·시계 주입을 다른 저장소에서 요청해도 의미론적으로 관련될 수 있다. JSON의 mechanism 태그는 이 검토를 돕는 표시이고 고유 난이도 정답이 아니다. 저장소 일반화 평가에서는 저장소 전체를 나누고 연결 그룹을 학습·선택·보정·final에 흩뿌리지 않는다.
 
-조사 시점의 역사적 7개는 `catalog-budget` 3개와 `repo-preview` 4개다. [현재 registry](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/benchmarks/training/public-task-candidates.json)는 별도 `taskoutcome-parser` 후보 하나를 추가해 **8개·세 가족**이며 새 parser는 versioned 검증기 준비·모델 0시도다. 키워드 작업의 실제 네 반복은 [53 결과](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-53.ko.md)에 별도로 기록한다. 조사 JSON의 역사적 7개 관계와 신규 원천 120개 수는 이 추가로 덮어쓰지 않는다. 새 원천은 기존 laya-tools의 파일과 다르지만 budget·snapshot·filter·상태 처리라는 개념은 관련될 수 있어 중복/그룹 검토를 남겼다. 과거의 봉인된 요청·실행 기록은 수정하지 않고, 신규 120개를 과거 실행 수나 모델 라벨 수에 합산하지 않는다.
+조사 시점의 역사적 7개는 `catalog-budget` 3개와 `repo-preview` 4개다. [현재 registry](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/benchmarks/training/public-task-candidates.json)는 별도 `taskoutcome-parser` 후보 하나를 추가해 **8개·세 가족**이며 새 parser는 versioned 검증기 준비·모델 0시도다. 키워드 작업의 실제 네 반복은 [53 결과](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.ko.md)에 별도로 기록한다. 조사 JSON의 역사적 7개 관계와 신규 원천 120개 수는 이 추가로 덮어쓰지 않는다. 새 원천은 기존 laya-tools의 파일과 다르지만 budget·snapshot·filter·상태 처리라는 개념은 관련될 수 있어 중복/그룹 검토를 남겼다. 과거의 봉인된 요청·실행 기록은 수정하지 않고, 신규 120개를 과거 실행 수나 모델 라벨 수에 합산하지 않는다.
 
 ## 먼저 계약을 만들 후보 10개
 
@@ -77,7 +79,7 @@ JSON의 완료 조건은 **제안**이다. 아직 계약을 구현·봉인하지
 
 ## 120개 전체 목록
 
-모든 행은 실행 자격이 없는 개발 원천 후보다. 행동 가족 이름이 다르다는 것만으로 독립성을 증명하지 않는다. 함수·타입의 고정 line 앵커, Git blob SHA-1, 영문 원본 요청과 제안 완료 조건은 [JSON](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/benchmarks/training/public-go-acquisition-53.json)에 있다.
+모든 행은 실행 자격이 없는 개발 원천 후보다. 행동 가족 이름이 다르다는 것만으로 독립성을 증명하지 않는다. 함수·타입의 고정 line 앵커, Git blob SHA-1, 영문 원본 요청과 제안 완료 조건은 [JSON](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/benchmarks/training/public-go-acquisition-53.json)에 있다.
 
 ### spf13/pflag
 

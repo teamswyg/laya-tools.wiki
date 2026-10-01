@@ -1,6 +1,6 @@
 # PDCA 53: 행동 변경의 반복 실행과 공개 Go 원천 확대
 
-[English](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/RESULTS-53.en.md) · [봉인한 계획](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/plan-53.json) · [사전 Laya 관측](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/routing-predictions-53.json) · [전체 수치](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/experiments/task-outcomes/results-53.json)
+[English](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/RESULTS-53.en.md) · [봉인한 계획](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/plan-53.json) · [사전 Laya 관측](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/routing-predictions-53.json) · [전체 수치](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/experiments/task-outcomes/results-53.json)
 
 새 행동 요청 `repo-keyword-language-guard` 하나를 두 요청 프로필로 각각 두 번 수행했다. 고정한 네 CLI 시도 모두 독립 요구사항 검사를 통과했고, 정상 종료와 기본 사용량을 확인했다. **새 요청은 1개이며 실행 4개가 아니다.** 핵심 소스 변경은 네 번 모두 같은 bytes였다. 검증한 키워드 보호 변경을 실제 저장소 선택 코드에도 반영한다.
 
@@ -43,7 +43,7 @@ Sol의 두 번은 모두 수용됐지만 실행38.435/58.658초, 입력80,278/11
 
 첫 완료·수용 후보의 `router.go` SHA `e0d9ddb2373604e41b35e151e7b593174dbdc005410ab5132567f15285d7883b`와 같은 변경을 runtime에 반영했다. 실제 기준 소스와 대조했고, 게시한 독립 계약을 함수 이름만 바꿔 runtime 회귀 검사로 가져왔다. 후보가 작성한 테스트는 가져오지 않았다. 선택된 후보의 키워드만 검사하며 nil-Judge·기존 쿼리 보호·lexical fallback을 유지한다. 할당·공유 상태·lock을 추가하지 않았고 기존8후보×32키워드×128byte 한도 안에서 순회한다.
 
-[공개 Go 확보 조사](https://github.com/teamswyg/laya-tools/blob/32ba95ed3e0e0ca92698c6b5c65718da1318641e/docs/public-go-acquisition-53.ko.md)는 8개 저장소에서 직접 작성한 행동 요청 후보120개를 원천 revision·실제 파일·라이선스 근거에 연결한다. 이는 **실행 적격 요청120개가 아니다**. 독립 완료 검사·닫힌 소스 범위·파일별 귀속·의존성·격리·실행 예산은 다음 단계에서 검증해야 하며 학습 라벨과 final 적격성은 없다. 템플릿·공유 코드·부모/자식·fork 관계는 분할 시 연결한다.
+[공개 Go 확보 조사](https://github.com/teamswyg/laya-tools/blob/51c1f1ce9d790ffe3fa81160a6c07ef9a64f71b5/docs/public-go-acquisition-53.ko.md)는 8개 저장소에서 직접 작성한 행동 요청 후보120개를 원천 revision·실제 파일·라이선스 근거에 연결한다. 이는 **실행 적격 요청120개가 아니다**. 독립 완료 검사·닫힌 소스 범위·파일별 귀속·의존성·격리·실행 예산은 다음 단계에서 검증해야 하며 학습 라벨과 final 적격성은 없다. 템플릿·공유 코드·부모/자식·fork 관계는 분할 시 연결한다.
 
 별도 새 파싱 작업은 JSONL event 최상위 키의 중복·64개 개수·128byte 길이 경계를 검증하는 versioned 계약이다. 게시 전 독립 검토에서 type 앞의 키 생략, startup 내부 키의 과도한 제한, 기존 usage 오류 종류 변경, unknown 키 이름 보존, JSON 출력만 숨긴 이름 보존, 비문자열 unknown 값 보존의 여섯 false acceptance를 재현해 계약을 보강했다. 작성한 잘못된 구현17종을 거절하고 올바른 구현을 수용했다. 최종 독립 재검사에서도 privacy 오류3종 거절·같은 올바른 구현 수용을 확인했다. 복수 오류가 섞인 입력의 오류 우선순위는 평가 범위 밖이다. **새 파싱 작업의 실제 모델 시도는0개**이며 기존에 봉인한 계약·이번 네 실행은 바꾸지 않는다. 이 검증용 구현들은 모델 실행 결과나 별도 golden 요청 수가 아니다.
 
