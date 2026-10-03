@@ -35,6 +35,6 @@ An oversized result remains a failure. If storage completes successfully, a boun
 
 [한국어](Bias37-KO) · [HF37 publication record](https://github.com/teamswyg/laya-tools/blob/fcf64766d176c1b493baebcb2ca64b8a58fcb7b0/experiments/short-claim/next60-hf37-publication/README.en.md)
 
-HF37 publication verification is complete. The initial comparison CI failure is preserved and successor local controls passed. Fresh CI is still being checked.
+HF37 publication verification and successor Linux/macOS/secrets/quality CI passed. PR133 was automatically merged; checked and merged Git trees match exactly. Initial failures and both platform reports remain preserved.
 
 [PR #133](https://github.com/teamswyg/laya-tools/pull/133) · [새 CI / Fresh CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890).

@@ -37,6 +37,6 @@ bash scripts/verify-next60-bias37.sh
 
 [English](Bias37-EN) · [HF37 게시 기록](https://github.com/teamswyg/laya-tools/blob/fcf64766d176c1b493baebcb2ca64b8a58fcb7b0/experiments/short-claim/next60-hf37-publication/README.ko.md)
 
-HF37 게시 검증은 완료했습니다. 첫 비교 CI의 실패를 보존했고, 후속 로컬 검사는 통과했습니다. 새 CI 결과는 확인 중입니다.
+HF37 게시 검증과 후속 Linux/macOS·보안·quality CI가 모두 통과했습니다. PR133은 자동 병합됐고, 검사한 코드와 병합 코드의 전체 Git 트리가 동일합니다. 첫 비교 CI의 실패와 양쪽 결과는 보존했습니다.
 
 [PR #133](https://github.com/teamswyg/laya-tools/pull/133) · [새 CI / Fresh CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890).
