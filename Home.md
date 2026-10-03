@@ -2,6 +2,8 @@
 
 **필요한 기능부터 선택해 사용하세요. / Start with the feature you need.**
 
+[검증 기록을 작게 저장하는 Go 준비 코드](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.md) · [Compact Go evidence preparation](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.en.md): 확인되지 않은 값은 그대로 남기면서 검증 결과 저장을 줄이는 작업입니다. 공개 합성 검사 34개와 저장소 전체 race 검사를 통과했습니다. 한 행의 직렬화 실험은 중앙값 12.958µs→1.133µs, 할당량 5,888→586B/op였지만 할당 횟수는 3→7로 늘었습니다. 실제 원본 실행·모델 추론·전체 작업 비용 개선은 아직 검증하지 않았습니다. / This work reduces stored evidence while preserving unknown values. All 34 public synthetic controls and the full repository race checks passed locally. A matched one-row serialization microbenchmark measured median 12.958µs→1.133µs and 5,888→586B/op, with allocation count increasing from 3 to 7. Original execution, model inference and whole-work savings remain unverified. [변경과 CI / Change and CI](https://github.com/teamswyg/laya-tools/pull/130).
+
 [현재 개발 자료 35개·실제 HF 게시](Next60-Development-KO) · [35 verified requests and actual HF publication](Next60-Development-EN): 요청 35·라벨 102, 새·변경 84파일과 표 35행 전체 값 일치, 새 학습 0회. / 35 requests, 102 labels; 84 new/changed files and all 35 viewer rows matched; zero new Fits.
 
 [개발용 학습 자료 2개 확정](Native2-Training-KO) · [Two qualified development-training requests](Native2-Training-EN): 후보 정답 5개·기존 입력 제한 통과, 새 학습 0회 / Five candidate labels, existing input limits passed, zero new fits.
