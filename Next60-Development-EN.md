@@ -1,43 +1,35 @@
-# Twenty-one development requests for a tiny claim model
+# Development data for a small claim model
 
-The current immutable release contains **21 requests and 61 candidate labels**.
-[Hugging Face `next60-21-finite-v1`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-21-finite-v1) is published. The real Go reader also checked all 21 rows against their text, provenance, labels and weights. New model training and model inference in these added data checks remain 0.
+The current immutable public release has **23 distinct semantic requests and67 candidate labels**. Download [Hugging Face `next60-23-finite-v1`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-23-finite-v1). The separately adopted development pool has **25 requests and73 labels**; its last two requests are not yet part of that23-row file.
 
-The goal is a **claim or hint model** that is cheap to call repeatedly with very little CPU and memory. It narrows promising candidates; tests and verified evidence determine the outcome. This release prepares training material. It does not establish LLM acceleration, GPU efficiency or Codex token savings.
+The target is a **claim or hint model** called repeatedly with very little CPU and memory. It supplies candidate hints; tests and verified evidence determine outcomes. We are expanding verified training material. These added data checks perform zero new training or model inference. LLM acceleration and Codex token savings remain unproven.
 
-| Unit | Current immutable release |
-|---|---:|
-| Distinct semantic requests | 21 |
-| Candidate labels | 61: 21 positive, 40 negative |
-| Selected-candidate weight | 1 each |
-| Frozen input variants | 103 |
-| Original evidence observations | 305 |
-| Selected training-candidate observations | 301 |
-| Reused connected groups | 76, 77, 78 |
+| Unit | Public immutable release | Separately adopted pool |
+|---|---:|---:|
+| Distinct semantic requests | 23 | 25 |
+| Candidate labels | 67:23 positive,44 negative | 73:25 positive,48 negative |
+| Frozen input variants | 113 | 122 |
+| All original observations | 335 | 362 |
+| Selected candidate observations | 331 | 358 |
+| New corpus Fits | 0 | 0 |
 
-Input variants and candidate executions are not additional independent requests. All rows are `development_train`. They reuse humanize group 76, pflag/Cobra group 77 and mapstructure group 78. They add no unseen source family or protected evaluation sample. Labels have finite evidence from frozen inputs and do not guarantee behavior on every input.
+Input variants and candidate executions are not independent requests. All public rows are `development_train`; selected weights are1. They reuse humanize group76, pflag/Cobra group77 and mapstructure group78. The source connections for the later Afero/retryablehttp requests and existing helpers must be checked **before the next materialization**. We do not assign invented numeric groups or claim unseen-source generalization.
 
-## Download and read it
+## Download and read
 
-Choose the HF `development` configuration and `train` split. The selected file is
-`releases/next60-21-finite-v1/next60-development-twentyone/data/train.jsonl`. Root `data/train.jsonl` remains the original two-request history and is separate from the current 21 rows.
-
-This example uses the current `hf` CLI format:
+Choose HF config `development` and split `train`. The actual file is `releases/next60-23-finite-v1/next60-development-twentythree/data/train.jsonl`. Root `data/train.jsonl` is the original two-request history.
 
 ```sh
 hf download JooYoon/riidolaya-shortclaim-next60-development \
   --type dataset \
-  --revision c19c6c833b55391cc3accdcb8c50be4d6454ceb9 \
-  --include "releases/next60-21-finite-v1/next60-development-twentyone/data/train.jsonl" \
-  --local-dir ./next60-21
+  --revision 0d964a547708db596b13b0eae18d2c93dd3e3ac4 \
+  --include "releases/next60-23-finite-v1/next60-development-twentythree/data/train.jsonl" \
+  --local-dir ./next60-23
 ```
 
-The selected file is **28,800 bytes**, SHA-256
-`f8d9beb88393d2c1d2d8f690e366342157fd13bee25abb79078287e62c94b828`.
-Its first sixteen rows preserve the previous 22,097 bytes exactly. Read
-[the data guide and actual validation](https://github.com/teamswyg/laya-tools/tree/36d7e86b14781221095bffacbf5f2769687c2140/experiments/short-claim/next60-development-twentyone) alongside it.
+The file is **31,493bytes**, SHA-256 `39edb1bb60e88d56cb2fec271b511a5ce09a0ff8bd33ce21d0dda7defb3ce362`. Its first28,800bytes preserve the prior21 rows exactly. See [the data guide and actual reader proof](https://github.com/teamswyg/laya-tools/tree/67319e639b52d302292a0abdbbd83149c1fb0d99/experiments/short-claim/next60-development-twentythree).
 
-The [Go reader](https://github.com/teamswyg/laya-tools/tree/36d7e86b14781221095bffacbf5f2769687c2140/pkg/shortclaimdata) accepts **one JSONL row at a time**. Each row is at most 16KiB, with at most 8 candidates, unit candidate weights and a development role. This example assumes one row is already in `line`:
+[The Go reader](https://github.com/teamswyg/laya-tools/tree/67319e639b52d302292a0abdbbd83149c1fb0d99/pkg/shortclaimdata) reads one row at a time, bounded to16KiB and8 candidates. It owns fixed arrays and immutable strings without locks.
 
 ```go
 example, err := shortclaimdata.LoadDevelopmentRow(bytes.NewReader(line))
@@ -48,30 +40,28 @@ input := example.Input()
 supervision := example.Supervision()
 ```
 
-Import `bytes` and `github.com/teamswyg/laya-tools/pkg/shortclaimdata`. This call runs no model, scoring or fitting. `Input()` returns a value copy of the validated input; `Supervision()` returns copied label and weight arrays in candidate order. Internally the reader owns fixed arrays and immutable strings without locks. That describes ownership, not a measured model speed improvement.
+Import `bytes` and `github.com/teamswyg/laya-tools/pkg/shortclaimdata`. Only **request and candidate text** enter model features. IDs, sources, groups, revisions and finite scope are provenance; labels and weights are supervision. The reader invokes no scoring or training. Array ownership is not a measured speed improvement.
 
-**Only request and candidate text enter features.** Stored input IDs are also bookkeeping. Keep IDs, provenance, groups, revisions, finite scope, labels and weights outside the encoder. Passing the reader's structural checks grants no new label, role, rights or training authority.
+## Actual verification
 
-## What was verified
+[PR119](https://github.com/teamswyg/laya-tools/pull/119) passed [all four required CI jobs](https://github.com/teamswyg/laya-tools/actions/runs/37093356839) at exact head `9d4b0b5e39628a8d7a2bb50a3eb9f9b018ccd0ef`. GitHub Actions merged `67319e639b52d302292a0abdbbd83149c1fb0d99` with the same source tree. The two new Go checks reproduce saved finite comparisons, regenerate23 rows and verify actual project reader correspondence. Existing Laya native-inference CI is a separate step.
 
-[PR118](https://github.com/teamswyg/laya-tools/pull/118) passed [all four required CI checks](https://github.com/teamswyg/laya-tools/actions/runs/37088094521) at exact source head `0361fbaaf1f1a2741e205109eeab32310ebd3d8e`. The CI bot merged it as `36d7e86b14781221095bffacbf5f2769687c2140`. Added CI checks reproduce saved-result comparison, data generation, real reader correspondence and owned synthetic failures. They do not replay the original observation worker or train a model. Existing Laya native-inference CI is a separate step.
+At immutable HF commit [`0d964a547708db596b13b0eae18d2c93dd3e3ac4`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/0d964a547708db596b13b0eae18d2c93dd3e3ac4), we downloaded and verified all **401 owned files,2,989,766bytes**, including399 current manifest payload checksums. The402 remote files contain one additional HF-managed `.gitattributes`, unchanged from21. Use root `FILE-MANIFEST.v6.json` and `SHA256SUMS.v6`; historical inventories are checked at their historical tags. Previous2/3/7/16/21 tags did not move.
 
-The HF publication commit is [`c19c6c833b55391cc3accdcb8c50be4d6454ceb9`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/c19c6c833b55391cc3accdcb8c50be4d6454ceb9). Pinned readback verified 295 owned files and 293 payload files. The remote has 296 files because it also retains one HF-managed `.gitattributes`. Current inventory uses `FILE-MANIFEST.v5.json` and `SHA256SUMS.v5`; older checksums describe their historical tags.
+The viewer returned HTTP200 with23 observed rows, identical order and every field, `truncated=false` and zero truncated cells. Its response has no commit or total-row-count field; current viewer correspondence is separate from pinned all-files proof. The first HTTP500 response is preserved and the subsequent actual200 response supplied the accepted rows. The first actual Go reader run also matched23 dispatches, returns and rows with46 durable before/after checkpoints.
 
-The viewer returned HTTP 200, 21 total rows and `partial=false`. Every ordered field matched and no cells were truncated. That API response has no commit field. Viewer acceptance therefore checks current content, separately from the pinned-commit download and byte checks. Older 2-, 3-, 7- and 16-request tags did not move. The [sixteen-request release](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-16-finite-v1) remains available with 47 labels, 80 inputs and 236 observations.
+The two requests newly included in23 concern cumulative string-slice entry limits and validation retaining all errors. Ten inputs×three candidates produced30 actual observations:23 satisfied,7 unsatisfied and0 unknown aggregate outcomes. Detailed conditions were125 true,15 false and1 unknown. That error-code unknown is retained. Four earlier writer-baseline observations remain excluded from training selection. Unknown is not converted to negative.
 
-The five added requests cover nil decoder configuration, diagnostic-writer error propagation, required annotations, pre-cancelled context and large-integer precision. All 69 original observations preserve 67 returns and 2 panics. Finite comparison produced 42 satisfied, 21 unsatisfied and 6 unknown observations. The diagnostic-writer baseline return is unknown, so its candidate and four observations are excluded from training selection. This explains 305 original versus 301 selected observations. Unknown is not relabeled negative; adopted negative candidates have known finite counterexamples.
+The two separately adopted requests concern `IOFS.Sub` name validation and byte-slice request-body snapshots. Their27 first observations yielded15 satisfied,12 unsatisfied and0 unknown aggregate outcomes; detailed conditions were57 true,16 false and2 unknown. Two Sub error-type unknowns are preserved alongside known contradictions. Each reference satisfied the frozen inputs and other candidates had known counterexamples, supporting separate Root finite-development adoption. This does not guarantee all paths or body types. Unmeasured original nested and startup calls remain null.
 
-Position bias remains. Always choosing selected index 1 gives `18/21≈85.7%` per request; always predicting negative gives `40/61≈65.6%` per candidate label. These arithmetic controls have different denominators and are not measured model accuracy. Candidate-order and lexical controls and independent validation remain necessary.
+## Next steps
 
-## Next work and limits
+The next five requests concern INI quoted values, INI section-deletion bounds, total INI input-byte budgets, bounded file reads and exclusive file writes. Frozen inputs and expectations precede first native observation, saved-result comparison and separate adoption. Preparation alone does not increase the qualified count.
 
-Two additional requests, bounded string slice and Cobra error composition, completed their first original observations and saved-result comparison. Root adopted them as finite development requests. Ten inputs with three candidates produced 30 normal observations and 0 panics. Each child had one Start and one Wait and was reaped. Their RSS values were 6,537,216 and 6,488,064 bytes; times were about 0.6513 and 0.4894 seconds. These are **collection-process** measurements including startup and durable IO, not model or GPU performance.
+Position bias remains substantial. Always choosing candidate index1 gives20/23≈87.0% per public request; always predicting negative gives44/67≈65.7% per label. The separate25-request pool gives22/25 and48/73 respectively. These denominators differ and neither control is model accuracy. Position permutations, lexical controls and connected-source separation are required before accepting improvement.
 
-Both reference candidates matched all five frozen inputs; every comparison candidate had a known counterexample. Observation comparison produced 23 satisfied, 7 unsatisfied and 0 unknown rows. Individual predicates produced 125 matches, 15 mismatches and 1 unavailable value; the negative candidate retains its unavailable code value separately from known contradictions. The qualified development pool now contains **23 requests and 67 candidate labels (23 positive, 44 negative)**. Materializing and validating the 23-row reader input is in preparation; the immutable HF release above still contains **21 requests**. Both added requests reuse connected group 77 and add no independent source-family evaluation.
+**No new corpus Fit starts before30 qualified semantic requests.** The later60-request checkpoint, protected2,400 requests per claimed domain and5% utility guard against simple controls remain. Historical79-row data,3 corpus Fits,3 logical models and failed inactive models are unchanged. We activate a hint model only after evidence supports utility. Follow [issue19](https://github.com/teamswyg/laya-tools/issues/19).
 
-No new corpus Fit starts before 30 qualified semantic requests. The later 60-request checkpoint, 2,400 protected semantic evaluations per claimed domain and a 5% utility guard against simple baselines remain in place. The old 79-row corpus, historical 3 corpus Fits and 3 logical models, and inactive model state are unchanged. A new model is not activated before actual utility validation. Follow [issue19](https://github.com/teamswyg/laya-tools/issues/19) for progress.
+Own documentation, annotations and source use Apache-2.0; full upstream notices retain their original licenses. Public data exclude raw upstream bodies, weights, private inputs, credentials and raw journals. Unresolved historical join ancestry remains excluded; this is not blanket model-ancestry clearance.
 
-Owned prose, annotations and authored source use Apache-2.0. Complete upstream notices retain their original licenses; unresolved historical join ancestry remains excluded. This dataset and its notices grant no blanket model-ancestry rights.
-
-[First two training requests](Native2-Training-EN) · [First original observations](Native2-Observation-EN) · [한국어](Next60-Development-KO)
+[First two requests' training data](Native2-Training-EN) · [First native observations](Native2-Observation-EN) · [한국어](Next60-Development-KO)
