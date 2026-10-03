@@ -1,19 +1,19 @@
 # Development data for a small claim model
 
-The current immutable public release has **23 distinct semantic requests and67 candidate labels**. Download [Hugging Face `next60-23-finite-v1`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-23-finite-v1). The separately adopted development pool has **25 requests and73 labels**; its last two requests are not yet part of that23-row file.
+The current immutable public release has **23 distinct semantic requests and67 candidate labels**. Download [Hugging Face `next60-23-finite-v1`](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-23-finite-v1). The separately adopted development pool has **27 requests and79 labels**; its last four requests are not yet part of that23-row file.
 
 The target is a **claim or hint model** called repeatedly with very little CPU and memory. It supplies candidate hints; tests and verified evidence determine outcomes. We are expanding verified training material. These added data checks perform zero new training or model inference. LLM acceleration and Codex token savings remain unproven.
 
 | Unit | Public immutable release | Separately adopted pool |
 |---|---:|---:|
-| Distinct semantic requests | 23 | 25 |
-| Candidate labels | 67:23 positive,44 negative | 73:25 positive,48 negative |
-| Frozen input variants | 113 | 122 |
-| All original observations | 335 | 362 |
-| Selected candidate observations | 331 | 358 |
+| Distinct semantic requests | 23 | 27 |
+| Candidate labels | 67:23 positive,44 negative | 79:27 positive,52 negative |
+| Frozen input variants | 113 | 132 |
+| All original observations | 335 | 392 |
+| Selected candidate observations | 331 | 388 |
 | New corpus Fits | 0 | 0 |
 
-Input variants and candidate executions are not independent requests. All public rows are `development_train`; selected weights are1. They reuse humanize group76, pflag/Cobra group77 and mapstructure group78. The source connections for the later Afero/retryablehttp requests and existing helpers must be checked **before the next materialization**. We do not assign invented numeric groups or claim unseen-source generalization.
+Input variants and candidate executions are not independent requests. All public rows are `development_train`; selected weights are1. They reuse humanize group76, pflag/Cobra group77 and mapstructure group78. The source connections for the later Afero/retryablehttp/INI requests and existing helpers must be checked **before the next materialization**. We do not assign invented numeric groups or claim unseen-source generalization.
 
 ## Download and read
 
@@ -56,9 +56,11 @@ The two separately adopted requests concern `IOFS.Sub` name validation and byte-
 
 ## Next steps
 
-The next five requests concern INI quoted values, INI section-deletion bounds, total INI input-byte budgets, bounded file reads and exclusive file writes. Frozen inputs and expectations precede first native observation, saved-result comparison and separate adoption. Preparation alone does not increase the qualified count.
+INI quoted values and section-deletion bounds also completed first actual observation, saved-result comparison and separate adoption over five fixed inputs each. Observation counts were9 satisfied/6 unsatisfied and10 satisfied/5 unsatisfied respectively, retaining two unknown predicates in each. State unavailable after an original getter panic remains unknown; public occurrence order is separate from private indexes. Neither concurrent atomicity nor exhaustive parser-option coverage is established. See the [detailed records](https://github.com/teamswyg/laya-tools/tree/research/next60-ini-two-qualified-and-hf23-120/experiments/short-claim/next60-ini-two-actual-observation).
 
-Position bias remains substantial. Always choosing candidate index1 gives20/23≈87.0% per public request; always predicting negative gives44/67≈65.7% per label. The separate25-request pool gives22/25 and48/73 respectively. These denominators differ and neither control is model accuracy. Position permutations, lexical controls and connected-source separation are required before accepting improvement.
+The remaining three requests concern total INI input-byte budgets, bounded file reads and exclusive file writes. Frozen inputs and expectations precede first native observation, saved-result comparison and separate adoption. Preparation alone does not increase the qualified count.
+
+Position bias remains substantial. Always choosing candidate index1 gives20/23≈87.0% per public request; always predicting negative gives44/67≈65.7% per label. The separate27-request pool gives24/27 and52/79 respectively. These denominators differ and neither control is model accuracy. Position permutations, lexical controls and connected-source separation are required before accepting improvement.
 
 **No new corpus Fit starts before30 qualified semantic requests.** The later60-request checkpoint, protected2,400 requests per claimed domain and5% utility guard against simple controls remain. Historical79-row data,3 corpus Fits,3 logical models and failed inactive models are unchanged. We activate a hint model only after evidence supports utility. Follow [issue19](https://github.com/teamswyg/laya-tools/issues/19).
 
