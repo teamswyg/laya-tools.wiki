@@ -47,4 +47,4 @@ Codex 연동은 선택 사항입니다. 현재 도구의 추천은 실험이며 
 - [기존 전체 연구 링크 / Previous full research index](Research-Index-75)
 - [전체 문서 목록 / Full documentation index](https://github.com/teamswyg/laya-tools/blob/main/docs/README.md)
 
-[새37개 비교 CI / New37-comparison CI](https://github.com/teamswyg/laya-tools/pull/133): 검토 중 / pending. HF37 게시 검증은 이미 완료 / HF37 publication verification is complete.
+[새37개 비교 CI / New37-comparison CI](https://github.com/teamswyg/laya-tools/pull/133): 첫 실패를 보존하고 점수 근접 동점·최초 종료 원인을 수정했습니다. 후속 로컬 검사는 통과했고 [새 CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890)는 확인 중입니다. HF37 게시 검증은 완료했습니다. / Initial failures retained; near-tie platform comparison and first abort reporting corrected. Successor local controls passed; fresh CI pending. HF37 publication verification is complete.

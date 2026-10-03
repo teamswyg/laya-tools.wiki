@@ -67,3 +67,5 @@ After an independent implementation matched all819 predicates, Root qualified si
 [PR #132: 필수 CI 통과·동일 트리 병합 / CI passed; identical tree merged](https://github.com/teamswyg/laya-tools/pull/132).
 
 [학습 없는37개 비교 / Nonlearned37 comparison](Bias37-EN) · [HF37 게시 증거 / HF37 publication evidence](https://github.com/teamswyg/laya-tools/blob/decf0fbfb88ad843978f49de6a8e7d5bb0432b5e/experiments/short-claim/next60-hf37-publication/README.en.md).
+
+A separate controller correction preserves first accepted abort cause and signal outcome/errno. Default/compatibility race controls passed; historical observations and sealed source are preserved. It does not guarantee reaping an arbitrary child that continues running after a real signal failure. [Correction details](https://github.com/teamswyg/laya-tools/blob/fcf64766d176c1b493baebcb2ca64b8a58fcb7b0/experiments/short-claim/next60-native-process-cause-overlay/README.en.md).

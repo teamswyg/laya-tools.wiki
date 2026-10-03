@@ -67,3 +67,5 @@ bash scripts/verify-next60-native-wire3.sh
 [PR #132: 필수 CI 통과·동일 트리 병합 / CI passed; identical tree merged](https://github.com/teamswyg/laya-tools/pull/132).
 
 [학습 없는37개 비교 / Nonlearned37 comparison](Bias37-KO) · [HF37 게시 증거 / HF37 publication evidence](https://github.com/teamswyg/laya-tools/blob/decf0fbfb88ad843978f49de6a8e7d5bb0432b5e/experiments/short-claim/next60-hf37-publication/README.ko.md).
+
+별도 종료 제어 수정은 최초 수락된 중단 원인과 신호 결과·errno를 함께 보존합니다. 기본/호환 race 검사를 통과했으며 기존 실제 관측과 원본 소스는 그대로입니다. 실제 신호 실패 후 계속 실행되는 자식의 회수 완료까지 보장하는 변경은 아닙니다. [수정 설명](https://github.com/teamswyg/laya-tools/blob/fcf64766d176c1b493baebcb2ca64b8a58fcb7b0/experiments/short-claim/next60-native-process-cause-overlay/README.ko.md).
