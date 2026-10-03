@@ -60,8 +60,10 @@ bash scripts/verify-next60-native-wire3.sh
 
 이번 방식은 **스트림 비교**이며 실제 디스크 복원을 했다는 뜻은 아닙니다. 기존44개 실제 복원 검증 보관 절차와 구분합니다. 실패 부분 파일도 보존하고 자동 재시도하지 않습니다. 유지 연구 자료512MiB 제한은 실제 누적 파일 기준으로 계속 적용하며 Mac 전체 RAM·디스크 용량과 구분합니다.
 
-[실행 증거](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-CACHE-RESET-RUN.actual.public.v2.json) · [첫 실패](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-FIRST-RUN-FAILURE.actual.public.v1.json) · [보관 읽기 검증](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-COLD-STREAM-READBACK.actual.public.v1.json) · [이슈19](https://github.com/teamswyg/laya-tools/issues/19) · [English](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/README.en.md)
+[실행 증거](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-CACHE-RESET-RUN.actual.public.v2.json) · [첫 실패](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-FIRST-RUN-FAILURE.actual.public.v1.json) · [보관 읽기 검증](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-native-wire3-execution/NATIVE-COLD-STREAM-READBACK.actual.public.v1.json) · [이슈19](https://github.com/teamswyg/laya-tools/issues/19) · [English](Native-Wire3-EN)
 
 별도 비교기의 실제819조건 재계산이 모두 일치한 뒤 두 요청의 라벨6개를 채택했고, [37행 개발 자료](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-development-thirtyseven/README.ko.md)를 Go로 생성해 Reader 전체 값37행과 바이트를 확인했습니다. 새 미확인68조건을 기존 선택 범위46개와 연결했으며 새 Fit은0입니다. 기본 CI는 저장 자료와 자체 대조 사례만 재현합니다.
 
-[PR #132: CI 검토 중 / CI pending](https://github.com/teamswyg/laya-tools/pull/132).
+[PR #132: 필수 CI 통과·동일 트리 병합 / CI passed; identical tree merged](https://github.com/teamswyg/laya-tools/pull/132).
+
+[학습 없는37개 비교 / Nonlearned37 comparison](Bias37-KO) · [HF37 게시 증거 / HF37 publication evidence](https://github.com/teamswyg/laya-tools/blob/decf0fbfb88ad843978f49de6a8e7d5bb0432b5e/experiments/short-claim/next60-hf37-publication/README.ko.md).

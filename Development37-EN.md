@@ -28,8 +28,10 @@ bash scripts/verify-next60-thirtyseven.sh
 
 Go1.27.1 is required. Temporary files are generated from previous35 and pinned qualified rows, then checked byte-for-byte and against all Reader input/supervision/metadata values. Original tasks and models are not rerun. Passing these checks does not automatically authorize a new Fit or protected evaluation.
 
-The HF public release remains [the pinned35-row version](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-35-finite-v1). The37-row successor is prepared for a separate version and complete public-file readback after new CI passes. Original implementations, executables, raw journals, host paths and model bodies are not added to GitHub. Publication covers owned requests, short captions and primitive labels; it expands neither upstream implementation licensing nor source independence.
+[HF37 immutable release](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/next60-37-finite-v1) is published. Fixed-commit readback matched61 new/changed files plus attributes; all37 viewer rows matched full values/order. All721 old paths/nine tags remain. New Fits/independent families:0.
 
-[Issue19](https://github.com/teamswyg/laya-tools/issues/19) · [한국어](https://github.com/teamswyg/laya-tools/blob/aa6594db73a1525482ee0c7f216ae1158df75734/experiments/short-claim/next60-development-thirtyseven/README.ko.md)
+[Issue19](https://github.com/teamswyg/laya-tools/issues/19) · [한국어](Development37-KO)
 
-[PR #132: CI 검토 중 / CI pending](https://github.com/teamswyg/laya-tools/pull/132).
+[PR #132: 필수 CI 통과·동일 트리 병합 / CI passed; identical tree merged](https://github.com/teamswyg/laya-tools/pull/132).
+
+[학습 없는37개 비교 / Nonlearned37 comparison](Bias37-EN) · [HF37 게시 증거 / HF37 publication evidence](https://github.com/teamswyg/laya-tools/blob/decf0fbfb88ad843978f49de6a8e7d5bb0432b5e/experiments/short-claim/next60-hf37-publication/README.en.md).

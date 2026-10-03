@@ -1,6 +1,8 @@
 # laya-tools · User Guide / 사용자 안내
 
-[실제39행 관측·37행 개발 자료](Native-Wire3-KO) · [Actual39 observations and37 development rows](Native-Wire3-EN): 실제 원본 메서드96회, 최대 RSS 약11.63MiB, 고정 조건819개 독립 비교 일치. 통과24·불일치12·미확인3행이며 두 요청의 라벨6개를 추가해 개발37행을 생성했습니다. 원천 독립성·보호 평가·새 Fit 추가는0, 새 CI 검토 중이며 HF 공개판은35행입니다. /96 directly observed original methods, child maximum RSS about11.63MiB, and819 matching independent predicate comparisons.24T/12F/3U support six labels for two requests, yielding37 local development rows. New source independence, protected evaluation and Fit remain0; new CI is pending and HF remains35.
+[학습 없는37개 후보 순서 비교](Bias37-KO) · [Nonlearned37 ordering comparison](Bias37-EN): 어휘 비교29/37, 둘째 후보 고정28/37. 가상 비용 진단이며 모델·전체 작업 개선은 미입증입니다. / Lexical top1=29/37 versus always-second28/37. Unit-cost diagnostic; no demonstrated model or whole-work gain.
+
+[실제39행 관측·37행 개발 자료](Native-Wire3-KO) · [Actual39 observations and37 development rows](Native-Wire3-EN): 실제 원본 메서드96회, 최대 RSS 약11.63MiB, 고정 조건819개 독립 비교 일치. 통과24·불일치12·미확인3행이며 두 요청의 라벨6개를 추가해 개발37행을 생성했습니다. 원천 독립성·보호 평가·새 Fit 추가는0입니다. CI132 통과·동일 트리 병합 후 HF37 게시와 읽기 검증을 마쳤습니다. /96 directly observed original methods, child maximum RSS about11.63MiB, and819 matching independent predicate comparisons.24T/12F/3U support six labels for two requests, yielding37 local development rows. New source independence, protected evaluation and Fit remain0. CI132 passed/merged the identical tree, and HF37 publication/readback completed.
 
 **필요한 기능부터 선택해 사용하세요. / Start with the feature you need.**
 
@@ -8,9 +10,9 @@
 
 [검증 기록을 작게 저장하는 Go 준비 코드](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.md) · [Compact Go evidence preparation](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.en.md): 확인되지 않은 값은 그대로 남기면서 검증 결과 저장을 줄이는 작업입니다. 공개 합성 검사 34개와 저장소 전체 race 검사를 통과했습니다. 한 행의 직렬화 실험은 중앙값 12.958µs→1.133µs, 할당량 5,888→586B/op였지만 할당 횟수는 3→7로 늘었습니다. 실제 원본 실행·모델 추론·전체 작업 비용 개선은 아직 검증하지 않았습니다. / This work reduces stored evidence while preserving unknown values. All 34 public synthetic controls and the full repository race checks passed locally. A matched one-row serialization microbenchmark measured median 12.958µs→1.133µs and 5,888→586B/op, with allocation count increasing from 3 to 7. Original execution, model inference and whole-work savings remain unverified. [변경과 CI / Change and CI](https://github.com/teamswyg/laya-tools/pull/130).
 
-[로컬37행 후속 자료](Development37-KO) · [Local37-row successor](Development37-EN): 기존35 prefix 보존, Reader37 전체 값 일치; HF37은 CI·게시 검증 전입니다. /35-row prefix preserved,37 complete Reader matches; HF37 awaits CI and publication readback.
+[로컬37행 후속 자료](Development37-KO) · [Local37-row successor](Development37-EN): 기존35 prefix 보존, Reader37 전체 값 일치; HF37 고정 게시·62파일 읽기 대조·37행 Viewer 검증 완료입니다. /35-row prefix preserved,37 complete Reader matches; HF37 fixed publication,62-file readback and37-row viewer checks complete.
 
-[현재 개발 자료 35개·실제 HF 게시](Next60-Development-KO) · [35 verified requests and actual HF publication](Next60-Development-EN): 요청 35·라벨 102, 새·변경 84파일과 표 35행 전체 값 일치, 새 학습 0회. / 35 requests, 102 labels; 84 new/changed files and all 35 viewer rows matched; zero new Fits.
+[이전35개 개발 자료 게시 기록](Next60-Development-KO) · [Earlier35-request publication record](Next60-Development-EN): 요청 35·라벨 102, 새·변경 84파일과 표 35행 전체 값 일치, 새 학습 0회. / 35 requests, 102 labels; 84 new/changed files and all 35 viewer rows matched; zero new Fits.
 
 [개발용 학습 자료 2개 확정](Native2-Training-KO) · [Two qualified development-training requests](Native2-Training-EN): 후보 정답 5개·기존 입력 제한 통과, 새 학습 0회 / Five candidate labels, existing input limits passed, zero new fits.
 
@@ -44,3 +46,5 @@ Codex 연동은 선택 사항입니다. 현재 도구의 추천은 실험이며 
 - [시점별 연구 안내 원문 / Previous chronological guide](Research-History-75)
 - [기존 전체 연구 링크 / Previous full research index](Research-Index-75)
 - [전체 문서 목록 / Full documentation index](https://github.com/teamswyg/laya-tools/blob/main/docs/README.md)
+
+[새37개 비교 CI / New37-comparison CI](https://github.com/teamswyg/laya-tools/pull/133): 검토 중 / pending. HF37 게시 검증은 이미 완료 / HF37 publication verification is complete.
