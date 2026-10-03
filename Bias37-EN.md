@@ -1,5 +1,7 @@
 # Candidate-order comparison on 37 development requests
 
+The next cohort has a separate [Go usage guide](https://github.com/teamswyg/laya-tools/blob/074c5c9a01ba48183930c20d1c1a187f75633caa/pkg/shortclaimdata/COHORT.en.md). Five/eight candidates retain T/F/U and ambiguity; only complete known parents enter the existing projection. An unnecessary4KiB heap allocation was removed from audit-only bridge calls. See [both measured iterations](https://github.com/teamswyg/laya-tools/tree/074c5c9a01ba48183930c20d1c1a187f75633caa/experiments/short-claim/next60-cohort-reader). New corpus observations, labels and training remain0; the finite37 results below are unchanged.
+
 The tiny `riidolaya` claim/hint model aims to propose a useful verification order. We first measured inexpensive nonlearned controls. **Lexical ordering is the strongest current control; a new model has not demonstrated utility beyond it.**
 
 | Nonlearned control | Primary top-1 positive | Primary unit checks to first positive | Equal-parent permutation mean checks |

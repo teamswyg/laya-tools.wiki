@@ -1,5 +1,7 @@
 # 37개 개발 요청의 후보 순서 비교
 
+다음 코호트의 입력 경로는 별도 [Go 사용 안내](https://github.com/teamswyg/laya-tools/blob/074c5c9a01ba48183930c20d1c1a187f75633caa/pkg/shortclaimdata/COHORT.ko.md)에 있습니다. 후보5/8개와 T/F/U·모호함을 보존하고, 완전히 알려진 요청만 기존 학습 변환기에 연결합니다. 감사 전용 연결의 불필요한4KiB 힙 할당을 없앴습니다. [초기/변경 후 근거](https://github.com/teamswyg/laya-tools/tree/074c5c9a01ba48183930c20d1c1a187f75633caa/experiments/short-claim/next60-cohort-reader)를 보세요. 새 코호트 관측·라벨·모델 학습은0이고 아래37개 결과는 바꾸지 않았습니다.
+
 `riidolaya`의 작은 주장·힌트 모델은 검증할 후보의 순서를 제안하는 것이 목표입니다. 먼저 학습 없는 저렴한 방법을 기준으로 삼았습니다. **현재 어휘 순서 비교가 가장 좋은 기준이며, 새 모델이 이보다 유용하다는 증거는 아직 없습니다.**
 
 | 학습 없는 방법 | 현재 순서의 첫 후보가 정답 | 첫 정답까지 단위 검사 수 | 순열의 요청별 평균 검사 수 |
