@@ -44,3 +44,5 @@ HF37 게시 검증과 후속 Linux/macOS·보안·quality CI가 모두 통과했
 [PR #133](https://github.com/teamswyg/laya-tools/pull/133) · [새 CI / Fresh CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890).
 
 다음 수집의 [xxhash 단일 부모 감사](https://github.com/teamswyg/laya-tools/blob/07dcdf45794227ae264d98ea5a2456ccb11e8902/experiments/short-claim/next-cohort-xxhash-audit/README.ko.md)를 실행했습니다.75회 관측은 독립 사례75개가 아닙니다. 같은 입력에서도 해시값 비교는7/15, 전체 상태 비교는15/15를 만족했습니다. 계보가 미확인인 이 부모는 학습에서 제외하며 기존37행을 유지합니다. 로컬 재현과 저장 자료 대조는 통과했고 [PR135](https://github.com/teamswyg/laya-tools/pull/135)은 Linux/macOS·secrets·quality CI를 통과해 봇이 병합했습니다.
+
+실제 힌트 시험에서는 기존 비활성 모델이7/15 후보 legacy를1위로 추천했고 BM25·어휘 비교는15/15 direct를 골랐습니다. [사후 반례 설명](https://github.com/teamswyg/laya-tools/blob/134b76aec31814ee0d8368ffdc90fbe1486674d8/experiments/short-claim/next-cohort-xxhash-audit/posthoc-hint-preview/README.ko.md)에 전체 점수와 선택적 재실행을 보존했습니다. 한 사례이며 기본 활성화/새 학습은 없습니다. [PR136](https://github.com/teamswyg/laya-tools/pull/136)의 CI는 진행 중입니다.
