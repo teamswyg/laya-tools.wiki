@@ -1,3 +1,19 @@
+## 새 결과: 모든 후보를 남기는 가벼운 관계 힌트
+
+요청과 후보 설명의 방향·구간 경계·중단 조건을 작은 Go 배열로 비교해 확인 순서를 제안합니다. [한글 사용법](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/cmd/riido-hintpreview/README.ko.md) · [실험 전체](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/experiments/short-claim/text-representation-preview/README.ko.md). stdin JSON 한 개를 받아 관계값과 후보 순서를 출력하는 별도 `riido-hintpreview`입니다. 기본 `riidolaya`와 Codex 연동은 선택 사항이며 모델 다운로드는 필요 없습니다.
+
+이미 본 B-tree 12요청의 모의 확인 횟수는 **54→26회**입니다. 정답·오답 혼합 9요청은 Top1 9/9, 정답만 있는 1요청과 정답 없는 2요청은 따로 기록했습니다. 저장 관측 비용 합은 187,673→85,793ns지만 실제 재정렬 실행의 속도 개선은 아닙니다. 새 학습·가중치·원본 API 실행 0회이며 독립 2,400개 평가와 Codex 절감은 미입증입니다.
+
+지원 문장 하나를 8번 반복한 좁은 CPU 측정에서 관계 파싱 중앙값은 **2,895ns·Go 할당 0B/0회**였습니다. 전체 CLI·JSON·정렬·검증·RSS·GPU 수치는 아닙니다. 기호 보존 해시는 기존보다 느렸습니다. 지원 문법 밖은 미인식/부분 인식을 보존하며, 인식률은 정답이나 평가 자격을 뜻하지 않습니다.
+
+저장소 루트에서 `bash scripts/verify-text-representations.sh`로 저장 결과를 재현합니다. [PR150](https://github.com/teamswyg/laya-tools/pull/150)은 [필수 CI](https://github.com/teamswyg/laya-tools/actions/runs/37227079440) 네 작업을 통과했고 봇이 동일 트리로 병합했습니다. 양 OS의 전체 12응답이 일치합니다. [HF 추가 공개 14파일](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/15c214b67320177e18d75916d68610c1918d9fe6/followups/text150-2072847)을 완전 읽기 대조했고 기존 820파일·10태그를 보존했습니다. 자체 소스는 Apache-2.0, 원천 고지는 고정 B-tree 자료를 따릅니다.
+
+다음은 다른 소스 가족의 JWT 정책 검증을 준비합니다. 반복 서명 검증을 줄이는 단순 캐시와 먼저 비교하며, 기존 구간 표현의 전이나 새 모델 효과는 아직 관측하지 않았습니다.
+
+---
+
+이전 기록:
+
 ## 새 자료: 작은 힌트가 줄일 수 있는 작업부터 찾기
 
 [B-tree 사용법·결과](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/README.ko.md)에서 다음 튜닝용 **12개 요청·96개 유한 라벨**을 별도로 준비했습니다. 경계값을 포함할지, 어떤 방향으로 순회할지, 두 번 확인한 뒤 멈출지 같은 요구를 원본 Go API 여덟 개와 비교했습니다. 34개 입력에서 후보 272회를 실제 실행했고, 첫 결과 전체를 별도 계산으로 재검증했습니다.

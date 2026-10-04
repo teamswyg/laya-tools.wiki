@@ -1,3 +1,19 @@
+## New result: lightweight relation hints retain every candidate
+
+Small Go arrays compare direction, interval boundaries and stopping conditions in request/candidate text to propose a verification order. [English usage](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/cmd/riido-hintpreview/README.en.md) · [full experiment](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/experiments/short-claim/text-representation-preview/README.en.md). The separate `riido-hintpreview` accepts one stdin JSON object and emits relations and an order. The primary `riidolaya` and Codex integration remain optional; no model download is needed.
+
+On 12 already-exposed B-tree requests, counterfactual checks are **54→26**. Mixed true/false requests have Top1 9/9; one all-positive and two no-answer requests are separate. Saved observation sums are 187,673→85,793ns, not measured reordered speed. New Fits, weights and original API executions are zero. Independent 2,400-request evaluation and Codex savings remain unproven.
+
+A narrow CPU microbenchmark repeats one supported sentence eight times: relation parsing median **2,895ns and 0B/0 Go allocations**. It excludes full CLI/JSON/ranking/verification/RSS/GPU. Symbol-retaining hashing was slower than legacy hashing. Unsupported/partial grammar recognition is preserved; coverage is neither truth nor evaluation eligibility.
+
+Run `bash scripts/verify-text-representations.sh` at the repository root. [PR150](https://github.com/teamswyg/laya-tools/pull/150) passed all four [required CI jobs](https://github.com/teamswyg/laya-tools/actions/runs/37227079440); the bot merged an identical tree. Both operating systems reproduced all 12 full responses. All [14 additive HF files](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/15c214b67320177e18d75916d68610c1918d9fe6/followups/text150-2072847) were fully read back, preserving 820 previous files and 10 tags. Owned sources are Apache-2.0; upstream notices follow the pinned B-tree corpus.
+
+Next, prepare JWT policy verification from a different source family and compare against a simple cache that avoids repeated signature checks. Transfer of the interval representation and new learned benefit have not been observed.
+
+---
+
+Earlier records:
+
 ## New corpus: find work that a tiny hint could avoid
 
 The [B-tree guide and results](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/README.en.md) prepare a separate **12-request, 96-label finite development corpus**. Requests distinguish boundary inclusion, traversal direction and callback stopping against eight original Go APIs. All 272 candidate trials across 34 fixtures were preserved and independently reconstructed.
