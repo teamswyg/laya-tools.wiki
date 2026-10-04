@@ -85,6 +85,32 @@ Codex 연동은 선택 사항입니다. 현재 도구의 추천은 실험이며 
 
 저장소에서 `go run ./experiments/short-claim/next-cohort-decimal-audit/replay`로 실행합니다. [PR143](https://github.com/teamswyg/laya-tools/pull/143)의 [필수 CI](https://github.com/teamswyg/laya-tools/actions/runs/37186700197)는 모두 성공했고 CI 봇이 동일 트리57a07c7c로 병합했습니다. 원본 MIT/fpd·전체 역사적 Go BSD 고지를 유지하며 복사 계보·전체 family 학습 편입은 아직 미해결입니다. / Run the offline Go command from the repository. PR143 required checks passed and the CI bot merged the identical source/merge tree at57a07c7c. Complete notices are retained; historical copying ancestry and whole-family training admission remain unresolved.
 
-[다음 진행 기록](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5976137143): 후보를 모두 유지한 실제 검증 비용 비교를 준비합니다. 노출 부모1개·후보·순열·반복은 독립 Golden 추가가 아니며 labels/roles/Fit/활성화0입니다. 독립2400·전체 작업/LLM 절감은 미입증입니다. / Next: paired actual verification-cost diagnostics with all candidates retained. One exposed parent, permutations and repeats add no independent Golden parents; no labels/roles/Fit/activation. Independent2400 and whole-task/LLM savings remain unproven.
+[진행 기록](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5976137143): 후보를 모두 유지한 실제 검증 비용 비교 결과는 아래에 기록했습니다. 노출 부모1개·후보·순열·반복은 독립 Golden 추가가 아니며 labels/roles/Fit/활성화0입니다. 독립2400·전체 작업/LLM 절감은 미입증입니다. / Paired actual verification-cost results with all candidates retained are recorded below. One exposed parent, permutations and repeats add no independent Golden parents; no labels/roles/Fit/activation. Independent2400 and whole-task/LLM savings remain unproven.
 
-[다음 실제 비용 비교 계획 / Next paired-cost plan](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5977864827) · [독립 실행 순서 검토 / Independent order review](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5977907302): 부모1개에서32회 반복·주 비교8쌍을 준비합니다. 실행 전 계획이며 새 모델 성능 결과가 아닙니다. / Preparation only:32 repeated pipeline observations/eight primary pairs on one exposed parent, with no new model-quality result.
+[실제 비용 비교 계획과 결과 / Paired-cost plan and results](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5977864827) · [실행 전 독립 순서 검토 / Independent pre-execution order review](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5977907302): 아래 Chi 비용 실험으로32회·주 비교8쌍을 완료했습니다. 원래 계획과 실행 결과를 함께 보존합니다. / The Chi cost pilot below completed32 observations/eight primary pairs; the original plan and actual results are both retained.
+
+## 작은 모델이 확인할 일도 줄이는가 / Does the small model reduce verification work?
+
+작은 모델은 정답을 대신 결정하지 않고, 확인할 후보의 순서를 제안합니다. 이번에는 같은 공개 라우팅 과제 하나를32회 실행해, 일반 검색 순서(BM25)와 기존 모델 순서가 실제 확인 작업에 드는 비용을 비교했습니다.32개 독립 과제가 아니라 이미 본 부모1개에서 반복한8쌍입니다.
+
+The small model proposes which candidate to verify first. We ran 32 pipelines on one exposed public routing task, comparing BM25 ordering with the existing model's ordering. These are eight paired repeats on one parent, not 32 independent tasks.
+
+| 파이프라인당 실제 작업 / Actual work per pipeline | BM25 | 기존 모델 / Existing model |
+|---|---:|---:|
+| 방문 후보 / Candidates visited | 1 | 5 |
+| 요구사항 검사 / Fixture checks | 9 | 16 |
+| 명시적인 Chi API 호출 / Explicit Chi API calls | 107 | 198 |
+
+32회 모두 같은 통과 후보를 찾았습니다. 모델 순서는 그 후보를5위에 놓아 확인할 일이 늘었습니다. 새 프로세스 내부 측정 시간은 BM25 대비5.10–6.57배였지만, 프로세스 전체 시간 비율은0.89–1.39로 달랐습니다. 이미 준비한 상태의 내부 측정은2쌍에서 빨랐고2쌍에서 느렸습니다. 준비 자체에1.37–1.60ms와 약702kB의 Go 할당이 들었고 각 준비 블록에서 모델을 한 번만 호출했습니다. 따라서 같은 모델을 여러 번 호출해 준비 비용을 분산하는 효과는 아직 측정하지 않았습니다. Go 할당량은 현재 점유 메모리·RSS·GPU 메모리가 아닙니다.
+
+All 32 pipelines found the same passing candidate. The model ranked it fifth and increased verification work. Fresh-process in-process time was 5.10–6.57× BM25; complete-process ratios were 0.89–1.39. Warm in-process pairs were mixed: two faster and two slower. Each warm block paid 1.37–1.60ms and about 702kB of Go allocations for setup, then called the model only once. Repeated same-model preparation amortization remains unmeasured. Go allocations are allocation activity, not current memory, RSS or GPU memory.
+
+기존32,792B FP32 특징 점수 모델을 사용했으며 Laya 인코더·GPU·MPS 실행은 아닙니다. 새 학습·라벨·역할 변경·활성화는0입니다. 모델은 비활성을 유지합니다. 독립2,400개 Golden 평가나 Codex 비용 절감도 입증하지 않았습니다. 다음 실험에서는 같은 입력·점수·후보를 유지하면서 준비 단계별 비용과 동일 모델 반복 호출을 따로 비교합니다.
+
+This pilot used the existing 32,792-byte FP32 feature scorer, without a Laya encoder, GPU or MPS. No new training, labels, roles or activation; the model remains inactive. Independent 2,400-parent evaluation and Codex savings remain unproven. Next, separate setup-stage costs and repeated same-model calls while preserving inputs, scores and every candidate.
+
+[한국어 설명·실행법](https://github.com/teamswyg/laya-tools/blob/899fb15831946ada5716a83a1ffc994961b06fed/experiments/short-claim/next-cohort-chi-audit/cost-pilot/README.ko.md) · [English usage and evidence](https://github.com/teamswyg/laya-tools/blob/899fb15831946ada5716a83a1ffc994961b06fed/experiments/short-claim/next-cohort-chi-audit/cost-pilot/README.en.md) · [진행 기록 / Progress](https://github.com/teamswyg/laya-tools/issues/19#issuecomment-5976137143).
+
+저장소에서 `go run ./experiments/short-claim/next-cohort-chi-audit/cost-pilot/run -saved experiments/short-claim/next-cohort-chi-audit/cost-pilot/OBSERVATIONS.actual.public.v1.json.gz`로 저장 기록을 검사합니다. 이 모드는 모델·원본 worker를 새로 실행하지 않습니다. [PR144](https://github.com/teamswyg/laya-tools/pull/144)의 [필수 CI](https://github.com/teamswyg/laya-tools/actions/runs/37192904133)는 모두 성공했고 CI 봇이 동일 트리8f5494e8로 병합했습니다. Linux/macOS에서 새 저장 기록 검사도 통과했습니다. / Run the saved-record command from the repository; it validates the complete saved bundle without new model or target-worker calls. All required PR144 checks passed, including the new Linux/macOS saved-record checks; the CI bot merged identical source/merge trees at8f5494e8. Other existing CI inference steps retain their separate scopes.
+
+[HF 추가 공개 기록8파일](https://huggingface.co/JooYoon/riidolaya-shortclaim-data-effect-failed-79/tree/0ea8caadc7d10c3474cde4d19f32166af4ec7b47/followups/chi-cost144-899fb15)은 모두 완전 읽기 대조했습니다. 처음7파일의 CI pending 표기는 당시 상태이며, 추가 CI 병합 영수증에서 완료를 확인할 수 있습니다. 기존39파일·모델 카드·가중치는 보존했습니다. / Eight additive public HF records were read back byte-for-byte. Pending in the initial seven files records their publication-time state; the added CI receipt confirms completion. All39 pre-existing files, the model card and weights remain unchanged.
