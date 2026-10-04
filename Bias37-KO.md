@@ -42,3 +42,5 @@ bash scripts/verify-next60-bias37.sh
 HF37 게시 검증과 후속 Linux/macOS·보안·quality CI가 모두 통과했습니다. PR133은 자동 병합됐고, 검사한 코드와 병합 코드의 전체 Git 트리가 동일합니다. 첫 비교 CI의 실패와 양쪽 결과는 보존했습니다.
 
 [PR #133](https://github.com/teamswyg/laya-tools/pull/133) · [새 CI / Fresh CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890).
+
+다음 수집의 [xxhash 단일 부모 감사](https://github.com/teamswyg/laya-tools/blob/07dcdf45794227ae264d98ea5a2456ccb11e8902/experiments/short-claim/next-cohort-xxhash-audit/README.ko.md)를 실행했습니다.75회 관측은 독립 사례75개가 아닙니다. 같은 입력에서도 해시값 비교는7/15, 전체 상태 비교는15/15를 만족했습니다. 계보가 미확인인 이 부모는 학습에서 제외하며 기존37행을 유지합니다. 로컬 재현과 저장 자료 대조는 통과했고 [PR135](https://github.com/teamswyg/laya-tools/pull/135) CI는 진행 중입니다.

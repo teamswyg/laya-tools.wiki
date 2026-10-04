@@ -40,3 +40,5 @@ An oversized result remains a failure. If storage completes successfully, a boun
 HF37 publication verification and successor Linux/macOS/secrets/quality CI passed. PR133 was automatically merged; checked and merged Git trees match exactly. Initial failures and both platform reports remain preserved.
 
 [PR #133](https://github.com/teamswyg/laya-tools/pull/133) · [새 CI / Fresh CI](https://github.com/teamswyg/laya-tools/actions/runs/37156465890).
+
+The next-cohort [single-parent xxhash audit](https://github.com/teamswyg/laya-tools/blob/07dcdf45794227ae264d98ea5a2456ccb11e8902/experiments/short-claim/next-cohort-xxhash-audit/README.en.md) completed75 finite trials, not75 independent examples. Digest comparison matched7/15 while full-state reconstruction matched15/15. Unresolved lineage keeps the parent out of training and preserves existing37 rows. Local replay and saved-data controls passed; [PR135](https://github.com/teamswyg/laya-tools/pull/135) CI is pending.
