@@ -1,5 +1,8 @@
 ## 새 결과: 모든 후보를 남기는 가벼운 관계 힌트
 
+최근 JWT 개발 검증 / Latest JWT development validation: [한국어](JWT-Policy-Preview-KO) · [English](JWT-Policy-Preview-EN). 실제 원본160회,32조합4T/28F/0U,OS 최대RSS11.94MiB. 안전한 캐시 재사용의 실제 비용은 다음 별도 비교이며 새 학습·독립 평가·토큰 절감의 증거는 아닙니다. /160 actual original calls;32 combinations4T/28F/0U;11.94MiB peak RSS. Safe-cache costs are a separate next comparison; no new training/independent evaluation/token-savings evidence. [PR151](https://github.com/teamswyg/laya-tools/pull/151) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37241687919) · [Hugging Face](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/a327841c1ec0a36b3b1ba3254f3c7c4495b91a0a/followups/jwt151-ddb6ed6)
+
+
 요청과 후보 설명의 방향·구간 경계·중단 조건을 작은 Go 배열로 비교해 확인 순서를 제안합니다. [한글 사용법](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/cmd/riido-hintpreview/README.ko.md) · [실험 전체](https://github.com/teamswyg/laya-tools/blob/20728470952fce4b6398026d547b22d55ff9786b/experiments/short-claim/text-representation-preview/README.ko.md). stdin JSON 한 개를 받아 관계값과 후보 순서를 출력하는 별도 `riido-hintpreview`입니다. 기본 `riidolaya`와 Codex 연동은 선택 사항이며 모델 다운로드는 필요 없습니다.
 
 이미 본 B-tree 12요청의 모의 확인 횟수는 **54→26회**입니다. 정답·오답 혼합 9요청은 Top1 9/9, 정답만 있는 1요청과 정답 없는 2요청은 따로 기록했습니다. 저장 관측 비용 합은 187,673→85,793ns지만 실제 재정렬 실행의 속도 개선은 아닙니다. 새 학습·가중치·원본 API 실행 0회이며 독립 2,400개 평가와 Codex 절감은 미입증입니다.
