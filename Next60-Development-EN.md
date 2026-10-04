@@ -1,3 +1,21 @@
+## New corpus: find work that a tiny hint could avoid
+
+The [B-tree guide and results](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/README.en.md) prepare a separate **12-request, 96-label finite development corpus**. Requests distinguish boundary inclusion, traversal direction and callback stopping against eight original Go APIs. All 272 candidate trials across 34 fixtures were preserved and independently reconstructed.
+
+Simple controls needed 54–59 checks; an optimistic oracle needed 26. This reveals potential headroom, not achieved model quality or speed. The small verifier also leaves only about 8µs per request for additional hint work. Next experiments compare checks together with preparation, inference and fallback costs.
+
+This is one connected development source family. Previous 37 rows and roles are unchanged; the combined requests are not 49 independent Golden cases. Wording differs for the two no-answer requests, so future collection varies wording independently of truth. The [representation plan](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/NEXT-ABLATION-PLAN.en.md) separates existing FP32 features, a tiny relation representation and later INT8/ternary children. **New Fits, weights, Laya encoder and GPU executions are zero.** Independent 2,400-request evaluation and real agent savings remain unmet.
+
+Run `bash scripts/verify-btree-utility.sh` at the repository root for saved evidence, synthetic controls and the actual Go data Reader. Append `replay` for original API CPU execution. Neither Codex integration nor model downloads are required. Pinned Apache-2.0 source and the complete notice are preserved; this is not a blanket certification of future model rights.
+
+All four required CI jobs passed and the bot merged the identical source tree. All40 added HF files were fully read back at the fixed commit;780 prior file identities/sizes and10 existing tags were preserved. Each OS reproduced272 exact Got values without rank changes. Separate timing samples remain separate.
+
+[PR149](https://github.com/teamswyg/laya-tools/pull/149) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37220669456) · [Hugging Face 40 public files](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/85b2a7f773d0d0965442643bb2dc92f171944fb8/followups/btree149-dcb6f4a)
+
+---
+
+Earlier checkpoint:
+
 # Development data for a tiny claim and hint model: 35 verified requests
 
 The target is a tiny model that frequently proposes code-behavior hints at low cost. For example, it might suggest that a candidate can continue to a later line after an error; an actual check then verifies that claim. A hint alone grants neither execution approval nor correctness.

@@ -1,3 +1,21 @@
+## 새 자료: 작은 힌트가 줄일 수 있는 작업부터 찾기
+
+[B-tree 사용법·결과](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/README.ko.md)에서 다음 튜닝용 **12개 요청·96개 유한 라벨**을 별도로 준비했습니다. 경계값을 포함할지, 어떤 방향으로 순회할지, 두 번 확인한 뒤 멈출지 같은 요구를 원본 Go API 여덟 개와 비교했습니다. 34개 입력에서 후보 272회를 실제 실행했고, 첫 결과 전체를 별도 계산으로 재검증했습니다.
+
+단순 검색은 정답까지 54~59회 확인했으며, 정답을 미리 아는 낙관적인 최소치는 26회였습니다. 개선 여지를 발견한 것이며 새 모델의 성공률이나 실제 속도 개선은 아닙니다. 이 작은 검증에서는 추가 힌트 계산에 쓸 시간도 요청당 약 8µs로 좁습니다. 다음 실험은 후보 확인 횟수와 준비·추론·fallback 비용을 모두 비교합니다.
+
+이 자료는 연결된 소스 가족 하나의 개발 학습 자료입니다. 기존 37행과 역할은 유지하며, 합쳐서 49개 독립 Golden 사례로 세지 않습니다. 정답 없음 두 요청의 문체가 다른 편향도 공개하고 다음 수집에서 표현과 truth를 독립적으로 다양화합니다. [다음 표현 비교 계획](https://github.com/teamswyg/laya-tools/blob/dcb6f4a3820a3c977985571819610f8f8b5ae0e5/experiments/short-claim/next-cohort-btree-audit/NEXT-ABLATION-PLAN.ko.md)에 기존 FP32 특징 모델, 작은 관계 표현, 후속 INT8/3진 모델을 별도 단계로 두었습니다. **새 학습·가중치·Laya 인코더·GPU 실행은 0**이며, 독립 2,400개 평가와 실제 에이전트 절감은 아직 달성하지 않았습니다.
+
+저장소 루트에서 `bash scripts/verify-btree-utility.sh`를 실행하면 저장 결과·합성 대조·실제 Go 데이터 Reader를 검사합니다. `replay`를 붙이면 원본 API도 CPU에서 다시 실행합니다. Codex 연동이나 모델 다운로드는 필요 없습니다. upstream Apache-2.0 고정 소스와 전체 고지를 보존했고, 미래 모델의 모든 권리를 포괄 인증한다는 뜻은 아닙니다.
+
+필수 CI 네 작업이 통과했고 봇이 같은 소스 트리로 병합했습니다. HF 새40파일은 고정 커밋에서 전체 바이트를 다시 대조했으며, 이전780파일의 Git/LFS 지문·크기와 기존10태그를 유지했습니다. Linux/macOS의272개 Got는 각각 원래 기록과 정확히 같고 순위 변화가 없었습니다. 서로 다른 시간 표본은 각각 보존했습니다.
+
+[PR149](https://github.com/teamswyg/laya-tools/pull/149) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37220669456) · [Hugging Face 40 public files](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/85b2a7f773d0d0965442643bb2dc92f171944fb8/followups/btree149-dcb6f4a)
+
+---
+
+이전 단계 기록:
+
 # 주장·힌트 모델용 개발 자료: 검증한 35개
 
 목표는 아주 적은 자원으로 코드 후보에 대한 힌트를 자주 제안하는 작은 모델입니다. 예를 들어 “이 후보가 오류 뒤에도 다음 줄을 처리할 수 있다”는 주장을 먼저 제시하고, 실제 검사로 확인합니다. 힌트만으로 실행을 승인하거나 정답을 확정하지 않습니다.
