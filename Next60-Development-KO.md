@@ -1,5 +1,8 @@
 ## 새 결과: 모든 후보를 남기는 가벼운 관계 힌트
 
+실제 JWT 캐시 비용 비교 / Actual JWT cache costs: [한국어](JWT-Cache-Cost-Preview-KO) · [English](JWT-Cache-Cost-Preview-EN). 160쌍 동등성·48개 운영 기록 완료. 같은 요청 4개·3회 준비 상태 반복의 합계에서 고정 순서는 약 1.90배 빨라졌고 첫 후보 일치 시 캐시는 약 6.8% 느렸습니다. / 160 paired outcomes match; 48 operations complete. Aggregate fixed-order warm work is about 1.90× faster; a matching predeclared-first candidate is about 6.8% slower with caching. 독립 평가·모델 이득·토큰 절감의 증거는 아닙니다. / No independent evaluation, model benefit or token-savings evidence. [PR152](https://github.com/teamswyg/laya-tools/pull/152) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37248135320) · [Hub](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/d18c8a471864a37dfb2846d5482771f3931d64da/followups/jwt-cache-cost152-v1)
+
+
 최근 JWT 개발 검증 / Latest JWT development validation: [한국어](JWT-Policy-Preview-KO) · [English](JWT-Policy-Preview-EN). 실제 원본160회,32조합4T/28F/0U,OS 최대RSS11.94MiB. 안전한 캐시 재사용의 실제 비용은 다음 별도 비교이며 새 학습·독립 평가·토큰 절감의 증거는 아닙니다. /160 actual original calls;32 combinations4T/28F/0U;11.94MiB peak RSS. Safe-cache costs are a separate next comparison; no new training/independent evaluation/token-savings evidence. [PR151](https://github.com/teamswyg/laya-tools/pull/151) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37241687919) · [Hugging Face](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/a327841c1ec0a36b3b1ba3254f3c7c4495b91a0a/followups/jwt151-ddb6ed6)
 
 
