@@ -1,5 +1,15 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
+## 최신 준비 버전002 — 2026-10-06
+
+현재 검토 자료는 **275개 가상 상황·한영550문장·269선언계보**이며 모두train입니다. 원본300상황/600행 중25상황/50행은 의미·기술 일관성·유사한 문장 틀 때문에 보류했습니다. AI 검토자가 정확한 문장을 읽었지만 예상 라벨을 볼 수 있어 편향이 남고, 사람 정답이나 실제 제품 정확도가 아닙니다.
+
+[HF preview002](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/1b8f4a45b0d132ba328126e12333eb1f8725a055)에 공개했고17파일/855,062바이트를 모두 다시 받아 원본 바이트·SHA와 대조했습니다. v4-preparation-002태그도 같은commit입니다. [한국어 사용법](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/1b8f4a45b0d132ba328126e12333eb1f8725a055/docs/preview002/README.ko.md)을 참고하세요. 이전 preview001과 그 자료·태그는 보존했으며 두 버전은 누적snapshot이라 합치면 중복됩니다.
+
+[PR165](https://github.com/teamswyg/laya-tools/pull/165)의 네CI가 통과해 동일트리로 봇병합됐습니다. Go 구조 검사도 현재550행에서 통과했습니다. 전체1200상황/2400행과 분할·검토·실행계획 잠금은 아직 진행 중이고 새 V4 Fit/Predict·heldout작성·운영상태 변경은0입니다. [최근 체크 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6017588135).
+
+아래 수치와 CI대기 문구는 이전 preview001 작성 시점의 기록입니다.
+
 개발 글에서 **진행·완료 보고·질문**을 작은 Go 모델로 보조하는 것이 목표입니다. 완료 보고는 글쓴이의 주장이고, 실제 업무 완료의 검증이 아닙니다. 라벨·이모지 표시를 위한 판단을 준비하지만 이 단계에서 표시를 만들거나 업무 상태를 바꾸지는 않습니다. 낮은 비용을 목표로 하며, 실제 제품에서의 비용 절감이나 품질 개선은 아직 입증하지 않았습니다.
 
 현재 비교의 부모는 실제 학습 이력이 있는 Go v0.2 모델로 **32,960바이트(약32KiB)**입니다. 새 학습 실행기도 Go의 교차 엔트로피와 AdamW를 사용합니다. Python이나 GPU가 필요하지 않으며, Laya 신경망·LoRA·3진 가중치 학습과는 다른 경로입니다. 기존 모델과 표시 기준을 자동 교체하지 않습니다.

@@ -1,5 +1,15 @@
 # V4 preparation: development progress, completion-report and question hints
 
+## Latest preparation preview002 — 2026-10-06
+
+The reviewed train-only subset now contains **275 fictional scenarios,550 bilingual rows and269 declared lineages**. Of300 original candidates/600rows,25families/50rows remain held for semantic, technical-coherence or repeated-template concerns. An AI reviewer read every exact text with expected labels visible; anchoring and correlated AI judgement remain. This is not human gold or product accuracy.
+
+[HF preview002](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/1b8f4a45b0d132ba328126e12333eb1f8725a055) is published: all17files/855062bytes were downloaded and matched against original bytes and SHA-256. Tag v4-preparation-002 resolves to that commit. Read the [English usage card](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/1b8f4a45b0d132ba328126e12333eb1f8725a055/docs/preview002/README.en.md). Preview001 assets and tag remain fixed; the two previews are cumulative snapshots and must not be concatenated.
+
+All four [PR165](https://github.com/teamswyg/laya-tools/pull/165) CI gates passed and the bot merged the source-identical tree. The real Go structure checker also passed on550rows. Complete1200-family/2400-row data, splits and execution locks remain pending. New V4 fitting/forwards, heldout authoring and operational effects remain0. See the [latest checks](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6017588135).
+
+The numbers and CI-pending statements below preserve the earlier preview001 snapshot.
+
 The goal is inexpensive assistance for **progress, completion reports and questions** in development prose using a tiny Go model. A completion report is an author's claim, not verification that a task is done. This work prepares judgments for labels or emoji; it creates no display and writes no task state at this stage. Product cost savings and quality gains remain unverified.
 
 The comparison parent is the previously trained Go v0.2 model, **32,960 bytes (about32KiB)**. The new fitting driver also uses Go cross-entropy and AdamW. It needs no Python or GPU and is separate from Laya neural-network, LoRA and ternary-weight training. Existing models and display gates are not automatically replaced.
