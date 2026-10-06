@@ -32,7 +32,7 @@ go build -trimpath -o .cache/statehint/v4-fit ./cmd/riido-statehint-tune-v4
 
 Go1.27.1과 검증된 깨끗한 소스 commit을 사용합니다. `--check`는 부모와 학습·검증·보정 자료를 읽어 확인하지만 추론·학습·최종 평가 본문 읽기는 하지 않습니다. 실제 학습은 별도의 명시적 `--fit` 절차입니다. 계획은 부모 이어 학습 세 후보와 새로 시작하는 한 후보를 비교하고, 검증에서 잘못된 완료 제안 비용을 크게 둡니다. 표시 기준 .9/.05를 유지하며, 별도 보정과 파일 잠금 뒤에만 최종 평가를 열도록 구현했습니다. [실행기 사용법·제한](https://github.com/teamswyg/laya-tools/blob/c6d83093deb4c0d2fea8d667452c38877243d7ca/internal/statehintfit/README.ko.md)은 현재 검토 중인 소스를 가리킵니다.
 
-이 초안 작성 시점에 [PR164](https://github.com/teamswyg/laya-tools/pull/164)는 CI를 통과해 병합됐고, 병합 commit [`c0d8b16`](https://github.com/teamswyg/laya-tools/commit/c0d8b16e7270c2592a55f5b9ee1225e531b271f9)의 tree가 검사 대상과 같음을 확인했습니다. 새 학습 실행기의 [PR165](https://github.com/teamswyg/laya-tools/pull/165)는 CI 대기 중입니다. 코드 검사를 통과하는 것과 실제 새 학습·제품 품질 검증은 별개입니다. 데이터셋의 외부 게시도 별도로 진행 중이며 아직 확정된 링크를 안내하지 않습니다.
+이 초안 작성 시점에 [PR164](https://github.com/teamswyg/laya-tools/pull/164)는 CI를 통과해 병합됐고, 병합 commit [`c0d8b16`](https://github.com/teamswyg/laya-tools/commit/c0d8b16e7270c2592a55f5b9ee1225e531b271f9)의 tree가 검사 대상과 같음을 확인했습니다. 새 학습 실행기의 [PR165](https://github.com/teamswyg/laya-tools/pull/165)는 CI 대기 중입니다. 코드 검사를 통과하는 것과 실제 새 학습·제품 품질 검증은 별개입니다. 공개 준비 데이터셋 [preview001](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/9afc5f509938094b4f258fcc77eb0f664a2dee3a)에 학습용190행을 게시했습니다. 실제11파일/233,373바이트를 고정commit으로 다시 읽어 명시적10자료의 모든 바이트·SHA-256과 비교했고, 버전태그 v4-preparation-001도 같은commit으로 해석됐습니다. 모델이나 전체2400행의 학습 결과가 아닙니다.
 
 이 페이지는 V4 준비 상태를 추가하는 안내입니다. 기존 Wiki의 측정값·실패·당시 상태는 고치거나 덮어쓰지 않습니다. [이전 V3 기록](https://github.com/teamswyg/laya-tools/wiki/State-Hints-V3-KO)과 [시점별 연구 기록](https://github.com/teamswyg/laya-tools/wiki/Research-History-75)을 그대로 보존합니다.
 
