@@ -1,6 +1,6 @@
 # laya-tools · User Guide / 사용자 안내
 
-현재 목표 / Current target: [진행·완료 보고·질문 힌트 KO](State-Hints-KO) · [Development content hints EN](State-Hints-EN). Go v0.2는 기존32KB 모델의 실제 CE+AdamW 이어 학습이며 새 합성40건에서55%→85%였습니다.17개 수락은 작은 개발 근거이고 실제 서비스 쓰기는0입니다. / Actual32KB warm-start tuning:55%→85% on40 synthetic cases, development only, no service writes. [HF v0.2](https://huggingface.co/JooYoon/riidolaya-statehint-go-v0.2/tree/81335eadd9f2753d3b86c932e9b00c636714e3b4) · [첫 적용 계획 KO](Development-Pilot-KO) / [Pilot EN](Development-Pilot-EN).
+현재 목표 / Current target: [진행·완료 보고·질문100건 결과 KO](Pilot100-Results-KO) · [100-case development results EN](Pilot100-Results-EN). 고정 Go v0.2는 새 합성100건에서69정답(부모31)이었지만 완료 보고10/25,98.8%점수의 잘못된 완료 제안도 보존합니다. 가중치 변경·실제 Riido 조회·설치는0입니다. / Frozen Go v0.2 scored69/100versus31/100for its parent; completion recall10/25and a98.8%incorrect completion proposal remain visible. No weight change/live Riido read/installation. [검증된14파일 HF 자료](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-pilot100-development/tree/0169415e3cfb80fa46bc99fa943129e6dc2cb626) · [기능 KO](State-Hints-KO) / [Feature EN](State-Hints-EN) · [앞서 정한 적용 계획 KO](Development-Pilot-KO) / [Prior pilot scope EN](Development-Pilot-EN).
 
 이전 코드 힌트 실험 / Earlier code-hint experiments:
 

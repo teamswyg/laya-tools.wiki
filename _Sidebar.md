@@ -1,6 +1,7 @@
 # laya-tools
 
 - [사용자 안내 / User guide](Home)
+- [진행·완료 보고·질문100건 결과 KO](Pilot100-Results-KO) · [100-case results EN](Pilot100-Results-EN)
 - [라벨·이모지·상태 힌트 KO](State-Hints-KO) · [Content/state hints EN](State-Hints-EN)
 - [개발 진행·완료 보고·질문 pilot KO](Development-Pilot-KO) · [Development pilot EN](Development-Pilot-EN)
 - [작은 검증 기록 KO](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.md) · [Compact evidence EN](https://github.com/teamswyg/laya-tools/blob/82ee3148de0bc1a7b3716e51c2397789150bed30/experiments/short-claim/next60-compact-evidence-preparation/README.en.md)
