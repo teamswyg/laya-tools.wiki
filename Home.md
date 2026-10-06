@@ -1,5 +1,9 @@
 # laya-tools · User Guide / 사용자 안내
 
+**현재 목표: 개발 진행·완료 보고·질문 힌트 / Current target: development progress, completion-report and question hints.**
+
+[V4 준비·사용 안내 한국어](State-Hint-V4-Preparation-KO) · [V4 preparation and usage English](State-Hint-V4-Preparation-EN): 작은 Go 모델과 별도 학습 실행기를 준비합니다. 원본 후보108사건/216행 중 AI 검토 후95사건/190행을 남겼으며 전체1200사건/2400행과 실제 새 학습은 아직 미완성입니다. 아래 이전 연구 기록은 당시 상태로 보존합니다. / Original108scenarios/216rows yielded95AI-reviewed families/190train rows; full1200/2400 data and actual new fitting remain pending. Historical research entries below are retained at their original scope.
+
 현재 목표 / Current target: [실제 이어 학습 V3 · 한국어](State-Hints-V3-KO) · [Actual V3 training · English](State-Hints-V3-EN). 원본 합성 400개로 CE+AdamW 이어 학습한 Go 연구 후보를 게시했습니다. 새 test 200개에서 158정답(부모152), 제안 90/94정답(부모57/57)이지만 잘못된 완료 보고 제안도 4개(부모0)입니다. **연구 후보이며 기본 활성화는 하지 않습니다.** / A Go research candidate was actually warm-trained on 400 original synthetic messages and published. On the new 200-case test: 158 correct versus 152; 90/94 correct proposals versus 57/57, with 4 incorrect completion-report proposals versus 0. **Research only; no default activation.**
 
 [검증된 HF 19파일 / Verified HF 19 files](https://huggingface.co/JooYoon/riidolaya-statehint-go-v0.3/tree/cf6deca9eb2c9919b1bbbbe82ce3576453d67a40) · [연구 태그 / Research tag](https://huggingface.co/JooYoon/riidolaya-statehint-go-v0.3/tree/statehint-v0.3-research) · [PR159](https://github.com/teamswyg/laya-tools/pull/159) · [성공한 source CI / Successful source CI](https://github.com/teamswyg/laya-tools/actions/runs/37425182268). 소스와 봇 병합본의 tree가 같고, 게시된 1,156,546바이트를 전체 읽기 대조했습니다. 실제 뤼이도 reader 개발과는 별도이며 이 모델 평가는 합성자료의 관찰입니다. / Source and bot merge have an identical tree; all 1,156,546 published bytes were read back. This training evaluation is synthetic and separate from actual Riido reader development.

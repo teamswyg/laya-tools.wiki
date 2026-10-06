@@ -1,0 +1,39 @@
+# V4 preparation: development progress, completion-report and question hints
+
+The goal is inexpensive assistance for **progress, completion reports and questions** in development prose using a tiny Go model. A completion report is an author's claim, not verification that a task is done. This work prepares judgments for labels or emoji; it creates no display and writes no task state at this stage. Product cost savings and quality gains remain unverified.
+
+The comparison parent is the previously trained Go v0.2 model, **32,960 bytes (about32KiB)**. The new fitting driver also uses Go cross-entropy and AdamW. It needs no Python or GPU and is separate from Laya neural-network, LoRA and ternary-weight training. Existing models and display gates are not automatically replaced.
+
+The current data covers newly authored fictional development scenarios, **all in the training partition**.
+
+| Data status | Scenario families | Korean/English rows |
+| --- | ---: | ---: |
+| All authored originals | 108 | 216 |
+| Retained after AI review | 95 | 190 |
+| Quarantined for disagreement, scope or scenario similarity | 13 | 26 |
+| Full proposal | 1,200 | 2,400 |
+
+Originals and disagreements are retained. Names or filler changes do not create new scenarios. The current subset is class-unbalanced, and **the full1200-family/2400-row corpus is unfinished**. This is AI-authored and AI-reviewed material, not a human-verified golden set or independent product observations. New V4 fits:0; authored heldout rows:0; state writes:0.
+
+People and agents use the same Go command. First check the structure of one supplied training file.
+
+```sh
+riidolaya corpus-check --partition train --rubric-sha256 "$RUBRIC_RECEIPT_SHA256" < train.jsonl
+```
+
+It checks bilingual pairs, duplicate IDs, declared lineages and input bounds, returning counts only. A pass does not establish semantic truth, translation correctness or training rights. Explicitly supplying a final-test file does read it; this command does not enforce the fitting driver's final-test seal. See the [structure-check guide](https://github.com/teamswyg/laya-tools/blob/c0d8b16e7270c2592a55f5b9ee1225e531b271f9/internal/statehintcorpus/README.en.md).
+
+A **complete ready-to-run plan is still pending**: it must pin the full originals, splits, reviews, source and executable. The following maintainer check is for when that plan exists; the example paths do not refer to files already created.
+
+```sh
+go build -trimpath -o .cache/statehint/v4-fit ./cmd/riido-statehint-tune-v4
+.cache/statehint/v4-fit --plan .cache/statehint/v4/PLAN.ready.json --check
+```
+
+Use Go1.27.1 and a verified clean source commit. `--check` reads the parent and train/validation/calibration files, with no model forwards, fitting or final-test text access. Actual fitting is a separate explicit `--fit` procedure. The fixed proposal compares three parent warm starts with one fresh start, emphasizing wrong completion proposals in validation. The .9/.05 display gate stays fixed. Separate calibration and a saved lock must precede final-test access. The [driver guide and limits](https://github.com/teamswyg/laya-tools/blob/c6d83093deb4c0d2fea8d667452c38877243d7ca/internal/statehintfit/README.en.md) currently point to source under review.
+
+At this draft's snapshot, [PR164](https://github.com/teamswyg/laya-tools/pull/164) passed CI and merged at [`c0d8b16`](https://github.com/teamswyg/laya-tools/commit/c0d8b16e7270c2592a55f5b9ee1225e531b271f9); its merged tree was checked against the reviewed tree. [PR165](https://github.com/teamswyg/laya-tools/pull/165), containing the new fitting driver, is awaiting CI. Code checks are separate from a new fitting run or product-quality evidence. Dataset publication is also being handled separately; no final dataset link is announced here.
+
+This page adds V4 preparation status while preserving existing Wiki context. Earlier measurements, failures and status-at-the-time are not rewritten. The [V3 record](https://github.com/teamswyg/laya-tools/wiki/State-Hints-V3-EN) and [chronological research history](https://github.com/teamswyg/laya-tools/wiki/Research-History-75) remain available.
+
+[한국어](State-Hint-V4-Preparation-KO)

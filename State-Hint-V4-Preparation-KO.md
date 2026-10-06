@@ -1,0 +1,39 @@
+# V4 준비: 개발 진행·완료 보고·질문 힌트
+
+개발 글에서 **진행·완료 보고·질문**을 작은 Go 모델로 보조하는 것이 목표입니다. 완료 보고는 글쓴이의 주장이고, 실제 업무 완료의 검증이 아닙니다. 라벨·이모지 표시를 위한 판단을 준비하지만 이 단계에서 표시를 만들거나 업무 상태를 바꾸지는 않습니다. 낮은 비용을 목표로 하며, 실제 제품에서의 비용 절감이나 품질 개선은 아직 입증하지 않았습니다.
+
+현재 비교의 부모는 실제 학습 이력이 있는 Go v0.2 모델로 **32,960바이트(약32KiB)**입니다. 새 학습 실행기도 Go의 교차 엔트로피와 AdamW를 사용합니다. Python이나 GPU가 필요하지 않으며, Laya 신경망·LoRA·3진 가중치 학습과는 다른 경로입니다. 기존 모델과 표시 기준을 자동 교체하지 않습니다.
+
+지금 준비된 범위는 다음과 같습니다. 모두 새로 작성한 가상의 개발 사건이며 **학습용 분할만** 있습니다.
+
+| 자료 상태 | 사건 family | 한·영 행 |
+| --- | ---: | ---: |
+| 작성한 원본 전체 | 108 | 216 |
+| AI 검토 후 준비 목록에 남긴 자료 | 95 | 190 |
+| 이견·범위·사건 유사성 때문에 격리한 자료 | 13 | 26 |
+| 전체 계획 | 1,200 | 2,400 |
+
+원본과 이견을 보존하며, 이름이나 군더더기만 바꾸어 사건 수를 늘리지 않습니다. 현재 자료는 클래스 균형이 맞지 않고 **전체1,200사건/2,400행은 미완성**입니다. AI의 합성·검토 자료이지 인간이 확인한 골든셋이나 독립적인 제품 관측이 아닙니다. 새 V4 학습0회, heldout 작성0행, 상태 쓰기0회입니다.
+
+사람과 에이전트가 같은 Go 명령을 사용할 수 있습니다. 먼저 사용자가 제공한 학습 자료 한 파일의 구조를 검사합니다.
+
+```sh
+riidolaya corpus-check --partition train --rubric-sha256 "$RUBRIC_RECEIPT_SHA256" < train.jsonl
+```
+
+이 검사는 한·영 쌍, ID 중복, 선언된 계보와 입력 한도를 확인하고 개수만 출력합니다. 의미·번역의 정답이나 학습 권리를 증명하지 않습니다. 최종 평가 파일을 이 명령에 직접 넣으면 그 파일을 읽으므로, 학습 실행기의 평가 봉인과 구분해야 합니다. [구조 점검 사용법](https://github.com/teamswyg/laya-tools/blob/c0d8b16e7270c2592a55f5b9ee1225e531b271f9/internal/statehintcorpus/README.ko.md)을 참고하세요.
+
+전체 원본·분할·검토 기록과 소스·실행 파일 해시를 담은 **준비 완료 계획은 아직 없습니다**. 아래는 그 계획이 만들어진 뒤 유지보수자가 사용할 검증 예시입니다. 예제 경로에 파일이 이미 만들어졌다는 뜻은 아닙니다.
+
+```sh
+go build -trimpath -o .cache/statehint/v4-fit ./cmd/riido-statehint-tune-v4
+.cache/statehint/v4-fit --plan .cache/statehint/v4/PLAN.ready.json --check
+```
+
+Go1.27.1과 검증된 깨끗한 소스 commit을 사용합니다. `--check`는 부모와 학습·검증·보정 자료를 읽어 확인하지만 추론·학습·최종 평가 본문 읽기는 하지 않습니다. 실제 학습은 별도의 명시적 `--fit` 절차입니다. 계획은 부모 이어 학습 세 후보와 새로 시작하는 한 후보를 비교하고, 검증에서 잘못된 완료 제안 비용을 크게 둡니다. 표시 기준 .9/.05를 유지하며, 별도 보정과 파일 잠금 뒤에만 최종 평가를 열도록 구현했습니다. [실행기 사용법·제한](https://github.com/teamswyg/laya-tools/blob/c6d83093deb4c0d2fea8d667452c38877243d7ca/internal/statehintfit/README.ko.md)은 현재 검토 중인 소스를 가리킵니다.
+
+이 초안 작성 시점에 [PR164](https://github.com/teamswyg/laya-tools/pull/164)는 CI를 통과해 병합됐고, 병합 commit [`c0d8b16`](https://github.com/teamswyg/laya-tools/commit/c0d8b16e7270c2592a55f5b9ee1225e531b271f9)의 tree가 검사 대상과 같음을 확인했습니다. 새 학습 실행기의 [PR165](https://github.com/teamswyg/laya-tools/pull/165)는 CI 대기 중입니다. 코드 검사를 통과하는 것과 실제 새 학습·제품 품질 검증은 별개입니다. 데이터셋의 외부 게시도 별도로 진행 중이며 아직 확정된 링크를 안내하지 않습니다.
+
+이 페이지는 V4 준비 상태를 추가하는 안내입니다. 기존 Wiki의 측정값·실패·당시 상태는 고치거나 덮어쓰지 않습니다. [이전 V3 기록](https://github.com/teamswyg/laya-tools/wiki/State-Hints-V3-KO)과 [시점별 연구 기록](https://github.com/teamswyg/laya-tools/wiki/Research-History-75)을 그대로 보존합니다.
+
+[English](State-Hint-V4-Preparation-EN)
