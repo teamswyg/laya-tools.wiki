@@ -1,7 +1,32 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
-## Latest preparation preview004 — 2026-10-07
+## Latest preparation preview005 — 2026-10-07
+
+The train corpus contains **840 fictional scenario families, 1,680 Korean/English rows
+and 708 declared related-case groups**, with 105 families per intent. Of 931 authored
+families, 91 are held; six further reserve designs have no wording. AI authorship and
+label-visible AI review are not human gold or independent product observations.
+
+[HF preview005](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/5f741b7e0e5a59358da83e4ab2850a9a9083a2bb) is published. All 35 files / 5,260,256 bytes were
+downloaded and matched against original bytes and SHA-256. The downloaded training
+corpus also passed the actual Go structural check. Tag v4-preparation-005 resolves
+to the same commit. Read the [English usage card](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/5f741b7e0e5a59358da83e4ab2850a9a9083a2bb/docs/preview005/README.en.md).
+All previous 001–004 assets and tags remain fixed. Releases are cumulative: do not concatenate them.
+
+Train ancestry is frozen across 937 original, held and reserve designs. Separate
+heldout cases are being checked against that ledger. Authoring, design review and
+exact-prose review with labels hidden initially are separate roles; AI role separation
+does not establish statistical independence or human truth.
+
+The full 1,200-family/2,400-row study still needs 360 validation/calibration/test
+families and 720 wordings. New V4 fitting, prediction and operational mutations
+remain zero. Four fixed learning conditions and the 0.9/0.05 display gates are
+unchanged. See the [review record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6020154513).
+The sections below retain historical snapshots.
+<!-- statehint-wiki-current-end -->
+
+## Historical preparation preview004 — 2026-10-07
 
 The train-only corpus now contains **593 fictional scenarios, 1,186 bilingual rows and 537 declared lineages**.
 Of 684 original candidates, 91 remain held for semantic, scope, technical-coherence or novelty concerns.
@@ -19,7 +44,6 @@ Author self-reconsideration is not a second independent vote. See the [review re
 The full 1,200/2,400 corpus and 840/120/120/120 partitions remain incomplete: 247 more train families and
 360 separately prepared validation/calibration/test families are needed. New V4 fitting/forwards,
 heldout authoring and operational changes remain zero. Sections below preserve historical snapshots.
-<!-- statehint-wiki-current-end -->
 
 ## Latest preparation preview003 — 2026-10-06
 
