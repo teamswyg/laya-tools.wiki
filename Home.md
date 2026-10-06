@@ -1,5 +1,9 @@
 # laya-tools · User Guide / 사용자 안내
 
+현재 목표 / Current target: [라벨·이모지·상태 힌트 KO](State-Hints-KO) · [Content/state hints EN](State-Hints-EN). Go 분류기와 실제 Laya MPS 최종층 파인튜닝을 게시했습니다. Go32KB·약2µs의 짧은 문장 반복 측정과 완료 보고 실패를 함께 기록합니다. 운영 쓰기는 하지 않습니다. / Published a32KB Go classifier and actual MPS final-linear tuning, including failed completion recognition; no production mutation. [HF 연구 모음 / Research collection](https://huggingface.co/collections/JooYoon/riidolaya-public-research-6abcbd5ddb1917912fc5de38).
+
+이전 코드 힌트 실험 / Earlier code-hint experiments:
+
 실제 JWT 캐시 비용 비교 / Actual JWT cache costs: [한국어](JWT-Cache-Cost-Preview-KO) · [English](JWT-Cache-Cost-Preview-EN). 160쌍 동등성·48개 운영 기록 완료. 같은 요청 4개·3회 준비 상태 반복의 합계에서 고정 순서는 약 1.90배 빨라졌고 첫 후보 일치 시 캐시는 약 6.8% 느렸습니다. / 160 paired outcomes match; 48 operations complete. Aggregate fixed-order warm work is about 1.90× faster; a matching predeclared-first candidate is about 6.8% slower with caching. 독립 평가·모델 이득·토큰 절감의 증거는 아닙니다. / No independent evaluation, model benefit or token-savings evidence. [PR152](https://github.com/teamswyg/laya-tools/pull/152) · [CI](https://github.com/teamswyg/laya-tools/actions/runs/37248135320) · [Hub](https://huggingface.co/datasets/JooYoon/riidolaya-shortclaim-next60-development/tree/d18c8a471864a37dfb2846d5482771f3931d64da/followups/jwt-cache-cost152-v1)
 
 
