@@ -1,6 +1,7 @@
 # laya-tools
 
 - [사용자 안내 / User guide](Home)
+- [실제 이어 학습 V3 · 한국어](State-Hints-V3-KO) · [Actual V3 training · English](State-Hints-V3-EN)
 - [진행·완료 보고·질문100건 결과 KO](Pilot100-Results-KO) · [100-case results EN](Pilot100-Results-EN)
 - [라벨·이모지·상태 힌트 KO](State-Hints-KO) · [Content/state hints EN](State-Hints-EN)
 - [개발 진행·완료 보고·질문 pilot KO](Development-Pilot-KO) · [Development pilot EN](Development-Pilot-EN)
