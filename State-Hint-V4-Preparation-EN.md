@@ -1,5 +1,15 @@
 # V4 preparation: development progress, completion-report and question hints
 
+## Latest preparation preview003 — 2026-10-06
+
+The reviewed train-only subset now contains **450 fictional scenarios, 900 bilingual rows and 420 declared lineages**. Of492 authored candidates/984rows,42families/84rows remain held for semantic, scope, technical-coherence or novelty concerns. AI reviewers read exact texts with expected labels visible; anchoring and correlated judgement remain. This is not human gold or product accuracy.
+
+[HF preview003](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/ea40b5a46ffd9342b18927a4be04e3a18be8a02f) is published: all23files/1887186bytes were downloaded and compared against original bytes and SHA-256. Tag v4-preparation-003 resolves to that commit. Read the [English usage card](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/ea40b5a46ffd9342b18927a4be04e3a18be8a02f/docs/preview003/README.en.md). Prior001/002assets and tags remain fixed; do not concatenate these cumulative snapshots.
+
+All192texts in the latest batch were reviewed and90scenarios retained. Six direct same-scope contradictions were included as unclear, while six scenarios remain held, including one describing explicitly different operations. Related functional contract contrasts remain grouped conservatively. See the [latest review](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6018368161).
+
+Complete1200/2400data, grouped840/120/120/120partitions and execution locks remain pending. New V4 fitting/forwards, heldout authoring and operational changes remain0. Existing models and.9/.05gates stay fixed while original authoring continues in parallel. The002/001sections below preserve historical snapshots.
+
 ## Latest preparation preview002 — 2026-10-06
 
 The reviewed train-only subset now contains **275 fictional scenarios,550 bilingual rows and269 declared lineages**. Of300 original candidates/600rows,25families/50rows remain held for semantic, technical-coherence or repeated-template concerns. An AI reviewer read every exact text with expected labels visible; anchoring and correlated AI judgement remain. This is not human gold or product accuracy.
