@@ -1,6 +1,6 @@
 # laya-tools · User Guide / 사용자 안내
 
-현재 목표 / Current target: [라벨·이모지·상태 힌트 KO](State-Hints-KO) · [Content/state hints EN](State-Hints-EN). Go 분류기와 실제 Laya MPS 최종층 파인튜닝을 게시했습니다. Go32KB·약2µs의 짧은 문장 반복 측정과 완료 보고 실패를 함께 기록합니다. 운영 쓰기는 하지 않습니다. / Published a32KB Go classifier and actual MPS final-linear tuning, including failed completion recognition; no production mutation. [HF 연구 모음 / Research collection](https://huggingface.co/collections/JooYoon/riidolaya-public-research-6abcbd5ddb1917912fc5de38).
+현재 목표 / Current target: [진행·완료 보고·질문 힌트 KO](State-Hints-KO) · [Development content hints EN](State-Hints-EN). Go v0.2는 기존32KB 모델의 실제 CE+AdamW 이어 학습이며 새 합성40건에서55%→85%였습니다.17개 수락은 작은 개발 근거이고 실제 서비스 쓰기는0입니다. / Actual32KB warm-start tuning:55%→85% on40 synthetic cases, development only, no service writes. [HF v0.2](https://huggingface.co/JooYoon/riidolaya-statehint-go-v0.2/tree/81335eadd9f2753d3b86c932e9b00c636714e3b4) · [첫 적용 계획 KO](Development-Pilot-KO) / [Pilot EN](Development-Pilot-EN).
 
 이전 코드 힌트 실험 / Earlier code-hint experiments:
 
