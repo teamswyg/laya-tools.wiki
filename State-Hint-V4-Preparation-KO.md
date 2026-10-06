@@ -1,5 +1,26 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
+<!-- statehint-wiki-current-start -->
+## 최신 준비 버전004 — 2026-10-07
+
+현재 자료는 **593개 가상 상황·한영 1,186문장·537선언계보**이며 모두 train입니다.
+원본 684개 중 91개는 의미·범위·기술 일관성·독창성 검토에서 보류했습니다. 모델 점수 없이
+정확한 문장을 읽은 AI 검토이며, 예상 라벨이 보인 판정의 편향과 합성 문체 위험은 남습니다.
+
+[HF preview004](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/6fd2cd9a0e13890e758978837469d7ec4efb8cbe)에 공개했고,
+29파일/3,268,472바이트를 전부 다시 받아 원본 바이트·SHA와 대조했습니다. 고정 태그
+v4-preparation-004도 같은 commit입니다. [한국어 사용법](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/6fd2cd9a0e13890e758978837469d7ec4efb8cbe/docs/preview004/README.ko.md)을 참고하세요.
+이전 세 버전의 자료·태그는 보존했고 모든 버전은 누적 snapshot이므로 합치면 중복됩니다.
+
+학습 전 재판정 3개는 선택한 범위의 리뷰 종료, 입력 준비 종료, 명시적 지금 중단 요청입니다.
+원문·원래 라벨·이견·필드 변경 기록을 보존했고 새 상황을 만든 것으로 세지 않았습니다.
+작성자 재검토는 두 번째 독립 판정이 아닙니다. [검토 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6019329113).
+
+전체 1,200상황/2,400행과 840/120/120/120 분할·실행 계획 잠금은 미완성입니다.
+현재 train 목표까지 247상황, 별도 검증·보정·최종 평가에 360상황이 더 필요합니다.
+새 V4 학습·예측·heldout 작성·운영 변경은 0입니다. 아래 부분은 이전 snapshot 기록입니다.
+<!-- statehint-wiki-current-end -->
+
 ## 최신 준비 버전003 — 2026-10-06
 
 현재 검토 자료는 **450개 가상 상황·한영900문장·420선언계보**이며 모두train입니다. 원본492상황/984행 중42상황/84행은 의미·범위·기술 일관성·독창성 검토에서 보류했습니다. 정확한 문장을 읽은 AI 검토지만 예상 라벨을 볼 수 있어 편향이 남고, 사람 정답이나 실제 제품 정확도가 아닙니다.

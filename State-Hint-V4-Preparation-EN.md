@@ -1,5 +1,26 @@
 # V4 preparation: development progress, completion-report and question hints
 
+<!-- statehint-wiki-current-start -->
+## Latest preparation preview004 — 2026-10-07
+
+The train-only corpus now contains **593 fictional scenarios, 1,186 bilingual rows and 537 declared lineages**.
+Of 684 original candidates, 91 remain held for semantic, scope, technical-coherence or novelty concerns.
+AI reviewers read exact texts model-blind with expected labels visible; anchoring and synthetic-author bias remain.
+
+[HF preview004](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/6fd2cd9a0e13890e758978837469d7ec4efb8cbe) is published:
+all 29 files / 3,268,472 bytes were downloaded and matched against original bytes and SHA-256.
+The fixed tag resolves to that commit. Read the [English usage card](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/blob/6fd2cd9a0e13890e758978837469d7ec4efb8cbe/docs/preview004/README.en.md).
+All prior assets and tags remain unchanged. Releases are cumulative snapshots; do not concatenate them.
+
+Three pre-fit reinterpretations retained selected-range review closure, input-readiness closure and explicit stop-now purpose.
+Original text, labels, disagreements and full field changes remain preserved; relabeling created no new scenarios.
+Author self-reconsideration is not a second independent vote. See the [review record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6019329113).
+
+The full 1,200/2,400 corpus and 840/120/120/120 partitions remain incomplete: 247 more train families and
+360 separately prepared validation/calibration/test families are needed. New V4 fitting/forwards,
+heldout authoring and operational changes remain zero. Sections below preserve historical snapshots.
+<!-- statehint-wiki-current-end -->
+
 ## Latest preparation preview003 — 2026-10-06
 
 The reviewed train-only subset now contains **450 fictional scenarios, 900 bilingual rows and 420 declared lineages**. Of492 authored candidates/984rows,42families/84rows remain held for semantic, scope, technical-coherence or novelty concerns. AI reviewers read exact texts with expected labels visible; anchoring and correlated judgement remain. This is not human gold or product accuracy.
