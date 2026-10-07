@@ -1,7 +1,31 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
-## Latest preparation preview005 — 2026-10-07
+## Current usage and actual research status — 2026-10-07
+
+The target is inexpensive **progress, completion-report and question hints** for development comments. A completion report is a textual claim, not verified work. Current experimental models lack English completion support on exposed external diagnostics; no automatic label, emoji or task-state promotion occurred.
+
+The full original **1,200-family/2,400-row** corpus is complete:840 train and120 each validation/calibration/test,840 declared connected groups. Preserve originals, holds, votes and explicit group-only corrections. Disclose first41 ID-cue risk, later319 opaque IDs, selecting-role authorship of13 non-test cases and correlated AI history. These are not human gold or2,400 independent product observations. Calibration/final test remain sealed to study selection/execution.
+
+| Actual development study | Observation and limit |
+|---|---|
+| Four fixed V4 arms |155–165/240 validation correct, all insufficient support; final test unopened |
+| Two feature arms |176/240 Simple,179/240 Contextual; English completion1/0, unqualified |
+| Two completion-supervision arms |Augmentation183/240 diagnostic, but internal completion precision.96 fails |
+| Two capacity arms |MLP322/354 internal but35/37 completion precision fails; English diagnostic support1 |
+| Two smoothing arms |Internal C14/14 precision, but diagnostic Cproposals0/undefined precision |
+| Four domain arms |Diagnostic linear171→181,MLP178→185/240; English Csupport≤1, all unqualified |
+
+Six studies/16 actual fits preserve confidence.9/margin.05 and all support/precision/cost requirements. Single whole-run observations of seconds/~17–26MiB peak process RSS differ from65,728/131,872-byte artifact sizes. GPU/final-test/operational mutations0. Perfect precision among few proposals does not establish deployment quality. Read preserved failures and PDCA in the [latest results](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6027850566).
+
+Research weights live on HF, not Git: [features](https://huggingface.co/JooYoon/riidolaya-statehint-feature-ablation-v0.1-development/tree/8b67ad8b8cec1e82d66a077163cf45642f0b7217), [completion contrast](https://huggingface.co/JooYoon/riidolaya-statehint-completion-contrast-v0.1-development/tree/5c002f11f0f14faad9f6daaaf2873695c3b7ac30), [capacity](https://huggingface.co/JooYoon/riidolaya-statehint-capacity-v0.1-development/tree/74c58fec8aeb5e18709dff9e3f55f1d16f371bfd) and [smoothing](https://huggingface.co/JooYoon/riidolaya-statehint-label-smoothing-v0.1-development/tree/00be12b7dd90c8a6d26bcb587c5ea858b76d53f5). Every file was redownloaded at immutable commits and byte/SHA/inventory matched, with fixedtags. All remain research-only and unpromoted.
+
+People/agents use Go1.27.1 with explicit local inputs and SHA pins. V2 linear requiresstatehintwide; V3 MLP requiresstatehintmlp and is not automatically selected by the v1 riidolaya CLI/SDK. Follow the bilingual HF examples. [Domain PR171](https://github.com/teamswyg/laya-tools/pull/171) CI is running before its separate research release. No private task prose/auth, sealed evaluation sentences or raw profiles are public.
+
+Go linear/MLP supervised experiments are distinct from Laya/LoRA/ternary tuning. Shout-out to [laya.tools](https://laya.tools/); cached Laya representations, provenance/licenses and resource costs are examined separately. The earlier preparation snapshots below remain historical.
+<!-- statehint-wiki-current-end -->
+
+## Previous preparation preview005 — 2026-10-07
 
 The train corpus contains **840 fictional scenario families, 1,680 Korean/English rows
 and 708 declared related-case groups**, with 105 families per intent. Of 931 authored
@@ -24,7 +48,6 @@ families and 720 wordings. New V4 fitting, prediction and operational mutations
 remain zero. Four fixed learning conditions and the 0.9/0.05 display gates are
 unchanged. See the [review record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6020154513).
 The sections below retain historical snapshots.
-<!-- statehint-wiki-current-end -->
 
 ## Historical preparation preview004 — 2026-10-07
 
