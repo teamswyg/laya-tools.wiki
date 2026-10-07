@@ -3,11 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-> **Current · ② Input editing in progress**
->
-> All 2,400 initial messages from 400 scenarios / 1,200 bilingual families are retained. Input-only editing continues; the full seal, references, meaning QA and training remain ahead.
-
-We are preparing a small Go model for **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
+**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent readback and meaning review come next.
 
 ### Progress map at a glance
 
@@ -15,50 +11,60 @@ We are preparing a small Go model for **❓ response-request · 🛠️ progress
 ---
 config:
   flowchart:
-    wrappingWidth: 420
-    rankSpacing: 30
+    wrappingWidth: 210
+    rankSpacing: 36
+    nodeSpacing: 24
 ---
-flowchart TD
-    A["CURRENT · ② Edit inputs<br/>All 2,400 initial messages retained"]
-    B["NEXT · ③ Validate data<br/>Meaning, length and references for all 2,400"]
-    C["LATER<br/>④ Compare models → ⑤ Check real use"]
-    A -->|After all drafting, editing and input seal| B
-    B --> C
-    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:20px;
-    classDef next fill:#eff6ff,stroke:#2563eb,color:#172554,stroke-width:2px,font-size:18px;
-    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-dasharray:4 3,font-size:16px;
-    class A current;
-    class B next;
+flowchart LR
+    A["DONE · ①②<br/>Design · Edit"]
+    B["CURRENT · ③<br/>Validate data"]
+    C["PLANNED · ④⑤<br/>Compare · Try in use"]
+    A --> B --> C
+    classDef done fill:#ecfdf5,stroke:#047857,color:#064e3b,stroke-width:2px,font-size:20px;
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:4px,font-size:22px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:2px,stroke-dasharray:4 3,font-size:20px;
+    class A done;
+    class B current;
     class C later;
 ```
 
-Follow **CURRENT → NEXT → LATER**. Each stage must pass its review before the next begins.
+Follow **DONE → CURRENT → PLANNED**. Stage names and borders also distinguish status alongside color.
 
-### Counts to check now
+### Current work
 
-| Scope | Current status |
-| --- | --- |
-| Provisional scenario designs | **400 designs and splits checked** · instructions frozen |
-| Retained initial drafts | **2,400 / 2,400** · training not cleared |
-| Sealed new final messages | **0 / 2,400** |
-| New training in this preparation | **0 runs** |
+1. **Input readback:** independently check all 2,400 frozen messages against originals and retained revisions.
+2. **Reference and meaning review:** verify all blinded review material first, then obtain separate Korean/English first judgments and a separate bilingual meaning review.
+3. **Training admission:** meaning, naturalness, evidence and support checks must pass before matched training of two sibling models.
 
-**Checked designs do not mean finished training data.** Actual application changes remain **0**; operational usefulness is unproven.
+### Current counts
+
+| Item | Completed scope | Still required |
+| --- | --- | --- |
+| Design and editing | **400 scenarios · 2,400 messages** | All originals and revision records retained |
+| Frozen inputs | **2,400 / 2,400** · structural seal complete | Independent full readback |
+| First judgments and meaning review | **0** | Review of the entire dataset |
+| New training in this preparation | **0 runs** | Begins after data checks pass |
+
+**Frozen inputs do not establish training-data acceptance.** Actual application changes remain **0**; usefulness in real work is unproven.
+
+### What are we building?
+
+A small Go model that offers **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints for development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
 <details>
-<summary>Authoring and validation conditions, and what counts mean</summary>
+<summary>Validation criteria, study changes and retained failures</summary>
 
-**Checked:** independent readback covers all 400 designs / 1,200 bilingual-family metadata, frozen splits and instructions. Twelve uncertain relationship constraints stay conservatively within one split. Shared themes or writing scaffolds alone do not establish a common event.
+**Input composition:** 400 scenarios × three related expression frames × Korean and English = 2,400 messages. All initial drafts, one editorial pass and one revision remain retained; the sole revisions from all ten tranches form the frozen whole. The earlier 120-message authoring pilot is excluded.
 
-**Before ③ Validate data:** finish all 2,400 drafts, one input-only bilingual editorial pass and at most one retained revision, then seal the complete inputs. Independent readback first verifies every blind payload, mapping and hidden-information boundary; fresh locale-first references and separate meaning review then follow. Training requires all actual meaning, naturalness, length and observed-support gates to pass. AI authorship and QA are not human gold.
+**Structure and meaning:** the join tool checked complete counts, frozen order, splits and zero exact/normalized duplicates. Independent full input readback is underway. Another independent check must verify every blinded payload, mapping and exposure boundary before first judgments or separate meaning review. All naturalness and fidelity concerns remain unresolved. AI authorship and QA still require separate evidence of human gold and usefulness in real work.
 
-**Frozen splits, originals and editorial budgets stay unchanged.** The original style study retains640 initial misses and unresolved post-edit failures. A separate successor using the exact full continuation was registered after length knowledge and before new labels/model outputs. No reauthoring or easier-case selection; meaning, naturalness, input bounds, support and precision stay gated. Reuse is correlated, not independent replication. Length quotas remain separately reported hypotheses. The 87 compact / 306 general / 7 uncertain priorities are not length judgments. The unsupported 300/100 assumption is unused; actual meaning, length and support gates are unchanged. The original study retains and reports its ten SAME accepted general-family pairs with BOTH messages at least65 Unicode codepoints criterion. The successor does not retroactively pass those failures or infer semantic acceptance from length.
+**Original length study:** initial misses640 →578 after the one allowed edit. The original length gate remains **FAIL**. The 87 compact /306 general /7 uncertain priorities are not actual length judgments. Its long-message criterion—ten SAME meaning-accepted general-family pairs with BOTH messages at least65 Unicode codepoints—is also preserved and reported separately.
 
-**The 2,400-message target:** 400 scenarios × three related expression frames × Korean and English. The 400 designs are not trainable-message counts. The earlier 120-message authoring pilot is excluded from the new final dataset.
+**Separate successor study:** registered after length knowledge but before new judgments or model outputs. It retains the exact full inputs, frozen splits and editorial limits; no further rewriting or easier-case selection. Length quotas are observed diagnostics in this study. Meaning, naturalness, input bounds, support, precision and real-use checks stay gated. Existing failures remain failures; this correlated continuation is not an independent replication.
 
 </details>
 
-[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6042497342) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Earlier verification · full initial drafts](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6042497342) · [HF aggregates · 400-design snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
