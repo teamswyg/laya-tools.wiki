@@ -1,9 +1,35 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+## Natural-short comments: Phase A preparation failed
+
+The A0 corpus is not admitted for training. Both versions are complete: 2,400 Korean/English rows, 1,200 families and 400 registered groups; 2,400 role-separated blind first votes and 1,200 whole-family frame audits are sealed. TRAIN has 1,680 rows; DEV/CAL/TEST each have 240. Initial votes/audits are preserved and held families stay in all primary denominators.
+
+Author–AI reviewer head disagreements are TRAIN 60/5,040 and protected 14/2,160. Overall agreement is 7,126/7,200=98.97%; KO 3,566/3,600=99.06%; EN 3,560/3,600=98.89%. All three labels agree across a language pair in author 1,198/1,200=99.83% and reviewer 1,184/1,200=98.67% families. AI workflow correlation can hide shared errors. These are not model accuracy, human gold or meaning preservation; role separation and 400 registered groups do not prove full independence.
+
+| Held families | TRAIN | DEV | CAL | TEST | Total |
+|---|---:|---:|---:|---:|---:|
+| Meaning frame | 236 | 7 | 12 | 15 | 270 |
+| Style | 85 | 96 | 79 | 68 | 328 |
+| Frame or style, deduplicated | 299 | 99 | 84 | 78 | 560 |
+
+Frozen failures: TRAIN ≤16 code points KO 167/168 and EN 126/168; EN 17–32 241/252. All six DEV language×head unknown cells fall below 20 families for each reference source; the full-cohort 10-group minimum passes. English short DEV has ≤16 1/30 families and 17–32 20/30. Source-pin, structure and UTF-8 evidence checks pass, without proving semantic correctness. Label equality cannot release frame/style holds, and clear subsets cannot replace full denominators. No label error or impossibility of short English is inferred.
+
+The next short-first approach is a conceptual proposal only: recruit minimal identifiable development-task situations before wording, bin and hash assignment, preserving general context, negation, ambiguity and quoted scope. Require a fresh whole-group version and prospective blind QA. New authoring/replacements have not started; minimums and labels are unforced.
+
+New Fits 0; existing research total 23; qualification false; application writes 0. Models/profiles and protected raw-root barriers remain. Public source has the existing PR #179 tree; no new source/CI result is claimed. Copied-source checks on owned fake fixtures are private structural verification.
+
+Planned HF repository `JooYoon/riidolaya-development-natural-short-preparation-v0.1`; tag `natural-short-preparation-v0.1`; revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. Only aggregate documents are staged. External verification in [Issue #155](https://github.com/teamswyg/laya-tools/issues/155) remains pending until actual publication.
+
+[Verified immutable HF diagnostic](https://huggingface.co/datasets/JooYoon/riidolaya-development-natural-short-preparation-v0.1/tree/7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d) · [Issue result](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6034757767). All six files (43,809 bytes), full bytes/SHA and resolved tag were verified. No raw rows, per-item votes or models were published.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-training-audit23-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37587560067) [![HF audit](https://img.shields.io/badge/Hugging%20Face-training%20audit-yellow)](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0)
 
-## Latest progress: inspect references before another Fit — 2026-10-07
+## Prior progress: inspect references before another Fit — 2026-10-07
 
 We research tiny Go hints for response/activity/completion reports in development comments. **23 actual research Fits; 0 new Fits this stage; no operationally qualified model.** The preceding MLP failed its frozen conditions, with completion precision 24/32, and was not promoted.
 
@@ -22,7 +48,7 @@ The script downloads our immutable public corpus and compares Go output with the
 The [marking criteria](https://github.com/teamswyg/laya-tools/blob/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-claims/PRODUCT-MARKING.en.md) treats ❓/🛠️/✅ as candidate request/activity/completion-report marks. Subtask completion is not whole-task completion. Attribution, scope, reply context and event version belong to the adapter; current models accept text only. Helpful marks still need human evidence.
 
 A new 2,400-row data-preparation plan was frozen before wording: group split 1,680/240/240/240train/dev/cal/test, fresh dev 180 short-focused plus 60 general rows. The later proposal is one matched WarmFit per sibling from the same parent, old versus new training, with no general-comment CE regression. New wording and future Fits have not started. Preserve exposed-evaluation non-reuse, calibration/test seals, existing .9/.05 precision/support rules, default OFF and zero app writes. Prior experiments and failures remain below as history.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-training-audit23-end -->
 
 ---
 

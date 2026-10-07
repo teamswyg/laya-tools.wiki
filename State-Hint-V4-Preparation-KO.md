@@ -1,9 +1,35 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+## 자연스러운 짧은 댓글: Phase A 준비 실패
+
+A0 자료 검증을 통과하지 못해 학습 투입을 보류한다. v1/v2는 작성 완료이며, 한국어·영어 2,400행/1,200가족/400등록 그룹의 blind 첫 투표 2,400건과 의미 프레임 감사 1,200건을 봉인했다. TRAIN은 1,680행, DEV/CAL/TEST는 각 240행이다. 초기 투표·감사를 보존하고 보류 가족을 전체 분모에 포함한다.
+
+작성–AI 검토 head 불일치는 TRAIN 60/5,040, 보호 영역 14/2,160이다. 전체 일치율 7,126/7,200=98.97%, KO 3,566/3,600=99.06%, EN 3,560/3,600=98.89%. 한 언어 쌍의 세 라벨이 모두 같은 가족은 작성 1,198/1,200=99.83%, AI 검토 1,184/1,200=98.67%이다. AI 상관 오류가 가능하므로 모델 정확도·사람 정답·의미 보존으로 해석하지 않는다. 역할 분리와 400등록 그룹도 완전한 독립성 증명이 아니다.
+
+| 가족 보류 | TRAIN | DEV | CAL | TEST | 전체 |
+|---|---:|---:|---:|---:|---:|
+| 의미 프레임 | 236 | 7 | 12 | 15 | 270 |
+| 스타일 | 85 | 96 | 79 | 68 | 328 |
+| 프레임 또는 스타일(중복 제거) | 299 | 99 | 84 | 78 | 560 |
+
+TRAIN ≤16 코드 포인트 KO 167/168, EN 126/168과 EN 17–32 241/252가 실패했다. DEV의 언어×head unknown 여섯 셀은 작성·검토 각각 20가족 미만이며, 전체 셀의 그룹 최소 10은 통과했다. 영어 짧은 DEV ≤16은 1/30가족, 17–32는 20/30가족이다. 핀·구조·UTF-8 증거 범위 통과는 의미 정답을 증명하지 않는다. 라벨 일치가 프레임·스타일 실패를 해소하지 않으며 명확한 일부 가족으로 분모를 대체하지 않는다.
+
+다음 short-first 접근은 미실행 개념 제안이다. 최소 식별 가능한 개발 작업 상황을 길이 bin·해시·문구 작성 전에 모집하고 일반 문맥·부정·모호성·인용 범위를 보존한다. 새 전체 그룹 버전과 사전 등록된 blind QA를 요구한다. 새 작성·교체는 시작하지 않았고 게이트나 라벨을 강제하지 않는다.
+
+새 Fit 0회, 누계 23회, 모델 적격 false, 앱 변경 0회. 모델·프로파일과 보호 원문 접근 장벽을 유지한다. 공개 소스는 기존 PR #179와 같은 tree이며 새 소스/CI 결과를 주장하지 않는다. 공개 소스 검사기 사본+자체 가짜 fixture 검증은 사적 구조 검증이다.
+
+HF 계획 저장소 `JooYoon/riidolaya-development-natural-short-preparation-v0.1`, 태그 `natural-short-preparation-v0.1`, revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. 집계 문서만 준비했다. [Issue #155](https://github.com/teamswyg/laya-tools/issues/155)의 외부 검증 기록은 실제 게시 후에 완료한다.
+
+[검증된 HF 실패 집계](https://huggingface.co/datasets/JooYoon/riidolaya-development-natural-short-preparation-v0.1/tree/7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d) · [이슈 결과](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6034757767). 파일6개43,809B 전체바이트·SHA·태그 확인 완료. 원문·개별 판정·모델은 게시하지 않았습니다.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-training-audit23-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37587560067) [![HF audit](https://img.shields.io/badge/Hugging%20Face-training%20audit-yellow)](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0)
 
-## 최신 진행: 추가 학습 전에 자료 점검 — 2026-10-07
+## 이전 진행: 추가 학습 전에 자료 점검 — 2026-10-07
 
 현재는 댓글의 응답 요청·진행 보고·완료 보고를 작은 Go 모델로 보조하는 연구입니다. 누적 실제 연구 Fit은 **23회**, 이번 신규 Fit은 **0회**이며 운영 합격 모델은 없습니다. 앞선 MLP는 완료 제안 24/32와 사전 조건 실패로 실사용에 승격하지 않았습니다.
 
@@ -22,7 +48,7 @@ bash scripts/verify-claims-training-audit.sh
 [표시 기준](https://github.com/teamswyg/laya-tools/blob/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-claims/PRODUCT-MARKING.ko.md)에서 ❓는 응답 요청, 🛠️는 활동 보고, ✅는 완료 보고 후보입니다. 하위 작업 완료를 전체 태스크 종료로 확대하지 않습니다. 작성자·범위·reply·event version은 text-only 모델이 아니라 어댑터에서 확인해야 합니다. 사람에게 유용한 표시는 아직 검증되지 않았습니다.
 
 다음 자료 준비 계획은 저술 전에 고정했습니다. 새 2,400행을 그룹 단위train/dev/cal/test1,680/240/240/240행으로 나누고, dev는 짧은180행·일반60행으로 구성합니다. 이후 동일 부모의 형제 모델에 기존/새 자료를 각 1회 WarmFit하는 비교를 제안하며 일반 댓글 CE 비악화도 유지합니다. 아직 새 문장 저술이나 다음 Fit은 시작하지 않았습니다. 기존 평가 비재사용·보정/최종시험 봉인·.9/.05와 정밀도/지지 기준·기본 OFF·앱 쓰기 0을 유지합니다. 아래 이전 실험과 실패는 역사로 보존합니다.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-training-audit23-end -->
 
 ---
 
