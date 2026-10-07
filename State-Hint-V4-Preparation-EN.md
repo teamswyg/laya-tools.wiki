@@ -3,9 +3,9 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Current: ① Design scenarios · IN PROGRESS**
+**Current: ① Review designs · IN PROGRESS**
 
-**Next: independently review the next 40 + examine relationships between scenarios**
+**Next: review composition and splits using constraints for all 1,200 families**
 
 We are preparing a small Go model for ❓ response-request, 🛠️ progress-report and ✅ completion-report hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
@@ -13,7 +13,7 @@ We are preparing a small Go model for ❓ response-request, 🛠️ progress-rep
 
 ```mermaid
 flowchart TD
-    A["① Design scenarios<br/>IN PROGRESS"]
+    A["① Review designs<br/>IN PROGRESS"]
     B["② Write messages<br/>WAITING"]
     C["③ Validate data<br/>WAITING"]
     D["④ Compare models<br/>WAITING"]
@@ -31,25 +31,27 @@ flowchart TD
 
 | Scope | Current / target | Meaning |
 | --- | ---: | --- |
-| Provisional scenario designs | **200 / 400** | Names, references and correction records checked |
+| Provisional scenario designs | **400 / 400** | Tranche meaning/reference checks complete; full composition under review |
 | Final training messages | **0 / 2,400** | Actual messages in the new final dataset |
 | New training in this preparation | **0 runs** | Model comparison follows data validation |
 
-**200 counts scenario designs, not 200 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
+**400 counts scenario designs, not 400 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
 
 ### Checked, needs review and planned
 
 | Status | What has happened, or comes next? |
 | --- | --- |
-| **Checked** | Metadata for the first 200 provisional scenario designs |
-| **Needs review** | Independent review of the next 40, bilingual brevity and scenario relationships |
+| **Checked** | Tranche meaning and metadata checks for all 400 provisional designs |
+| **Needs review** | Revisit300 compact/100 general assumption; review1,200-family constraints and conservative relationship handling |
 | **Planned** | Review all 400 designs → write and validate 2,400 messages → compare models → check real use |
 
 **Before ② Write messages:** review and freeze all 400 designs for meaning, bilingual feasibility, common ancestry and splits. Different IDs and names can still represent variants of the same event, so relationships need review too.
 
+Whole-registry review **HOLDS wording and split freeze**. Priorities87 compact/306 general/7 uncertain are not actual length judgments. The300/100 assumption is unsupported; review family constraints without reducing any gate.
+
 Actual application changes remain **0**; operational usefulness is unproven.
 
-[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6038008486) · [HF aggregates · 160-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/add624c18902c5c431b05c4ee589db54d9f13822/followups/recruitment160-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6039957760) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
