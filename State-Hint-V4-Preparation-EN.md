@@ -31,17 +31,17 @@ flowchart TD
 
 | Scope | Current / target | Meaning |
 | --- | ---: | --- |
-| Provisional scenario designs | **120 / 400** | Names, references and correction records checked |
+| Provisional scenario designs | **160 / 400** | Names, references and correction records checked |
 | Final training messages | **0 / 2,400** | Actual messages in the new final dataset |
 | New training in this preparation | **0 runs** | Model comparison follows data validation |
 
-**120 counts scenario designs, not 120 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
+**160 counts scenario designs, not 160 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
 
 ### Checked, needs review and planned
 
 | Status | What has happened, or comes next? |
 | --- | --- |
-| **Checked** | Metadata for the first 120 provisional scenario designs |
+| **Checked** | Metadata for the first 160 provisional scenario designs |
 | **Needs review** | Independent review of the next 40, bilingual brevity and scenario relationships |
 | **Planned** | Review all 400 designs → write and validate 2,400 messages → compare models → check real use |
 
@@ -49,7 +49,7 @@ flowchart TD
 
 Actual application changes remain **0**; operational usefulness is unproven.
 
-[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037895940) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/add624c18902c5c431b05c4ee589db54d9f13822/followups/recruitment160-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
