@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent readback and meaning review come next.
+**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent full input/export readback is complete; separate locale-first judgments and bilingual meaning review are underway.
 
 ### Progress map at a glance
 
@@ -32,8 +32,8 @@ Follow **DONE → CURRENT → PLANNED**. Stage names and borders also distinguis
 
 ### Current work
 
-1. **Input readback:** independently check all 2,400 frozen messages against originals and retained revisions.
-2. **Reference and meaning review:** verify all blinded review material first, then obtain separate Korean/English first judgments and a separate bilingual meaning review.
+1. **Input readback complete:** independently checked all2,400 inputs, originals/revisions, exports and necessary constraints.
+2. **Reference and meaning review underway:** all1,200 Korean first judgments are locked. English1,200 and a separate bilingual1,200-pair review continue.
 3. **Training admission:** meaning, naturalness, evidence and support checks must pass before matched training of two sibling models.
 
 ### Current counts
@@ -41,8 +41,9 @@ Follow **DONE → CURRENT → PLANNED**. Stage names and borders also distinguis
 | Item | Completed scope | Still required |
 | --- | --- | --- |
 | Design and editing | **400 scenarios · 2,400 messages** | All originals and revision records retained |
-| Frozen inputs | **2,400 / 2,400** · structural seal complete | Independent full readback |
-| First judgments and meaning review | **0** | Review of the entire dataset |
+| Frozen inputs and readback | **2,400 / 2,400** · full export validation complete | Meaning and reference review |
+| Korean first judgments | **1,200 / 1,200** · first outputs locked | Compare after English/pair reviews finish |
+| English and bilingual meaning review | **In progress** · full1,200 messages/pairs each | Evidence, support and hold reconciliation |
 | New training in this preparation | **0 runs** | Begins after data checks pass |
 
 **Frozen inputs do not establish training-data acceptance.** Actual application changes remain **0**; usefulness in real work is unproven.
@@ -56,7 +57,7 @@ A small Go model that offers **❓ response-request · 🛠️ progress-report �
 
 **Input composition:** 400 scenarios × three related expression frames × Korean and English = 2,400 messages. All initial drafts, one editorial pass and one revision remain retained; the sole revisions from all ten tranches form the frozen whole. The earlier 120-message authoring pilot is excluded.
 
-**Structure and meaning:** the join tool checked complete counts, frozen order, splits and zero exact/normalized duplicates. Independent full input readback is underway. Another independent check must verify every blinded payload, mapping and exposure boundary before first judgments or separate meaning review. All naturalness and fidelity concerns remain unresolved. AI authorship and QA still require separate evidence of human gold and usefulness in real work.
+**Structure and meaning:** the join tool checked complete counts, frozen order, splits and zero exact/normalized duplicates. Independent full readback verified every wording, mapping, necessary constraint, split and exposure boundary. Only then did three separate roles begin first judgments and bilingual meaning review. All naturalness and fidelity concerns remain unresolved. AI authorship and QA still require separate evidence of human gold and usefulness in real work.
 
 **Original length study:** initial misses640 →578 after the one allowed edit. The original length gate remains **FAIL**. The 87 compact /306 general /7 uncertain priorities are not actual length judgments. Its long-message criterion—ten SAME meaning-accepted general-family pairs with BOTH messages at least65 Unicode codepoints—is also preserved and reported separately.
 
@@ -64,7 +65,7 @@ A small Go model that offers **❓ response-request · 🛠️ progress-report �
 
 </details>
 
-[Earlier verification · full initial drafts](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6042497342) · [HF aggregates · 400-design snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Review preparation record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6044472927) · [HF aggregates · 400-design snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
