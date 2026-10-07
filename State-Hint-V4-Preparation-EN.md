@@ -9,11 +9,11 @@
 
 ```mermaid
 flowchart TD
-    A["CURRENT · Design scenarios<br/>40 / 400 · Provisional"]
-    B["PLANNED · Write messages<br/>2,400 Korean/English messages"]
-    C["PLANNED · Validate data<br/>Meaning · Length · References"]
-    D["AFTER DATA PASSES · Train models<br/>Compare under the same conditions"]
-    E["NOT COMPLETE · Check real use<br/>Do the hints actually help?"]
+    A["Design scenarios<br/>CURRENT · 40 / 400"]
+    B["Write messages<br/>PLANNED · 2,400"]
+    C["Validate data<br/>PLANNED"]
+    D["Train models<br/>After data passes"]
+    E["Check real use<br/>PLANNED"]
     A --> B --> C --> D --> E
     classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
     classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;

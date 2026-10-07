@@ -9,11 +9,11 @@
 
 ```mermaid
 flowchart TD
-    A["현재 · 상황 설계<br/>40 / 400개 · 임시 설계"]
-    B["예정 · 문장 작성<br/>한국어·영어 2,400개"]
-    C["예정 · 자료 검증<br/>의미 · 길이 · 판정 확인"]
-    D["검증 통과 후 · 모델 학습<br/>같은 조건으로 비교"]
-    E["미완료 · 실제 사용 확인<br/>표시가 도움이 되는지 검증"]
+    A["상황 설계<br/>현재 · 40 / 400개"]
+    B["문장 작성<br/>예정 · 2,400개"]
+    C["자료 검증<br/>예정 · 의미·길이"]
+    D["모델 학습<br/>자료 통과 후"]
+    E["실사용 검증<br/>예정 · 효용 확인"]
     A --> B --> C --> D --> E
     classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
     classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;
