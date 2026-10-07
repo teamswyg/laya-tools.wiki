@@ -12,6 +12,12 @@ We are preparing a small Go model for **❓ response-request · 🛠️ progress
 ### Progress map at a glance
 
 ```mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 420
+    rankSpacing: 30
+---
 flowchart TD
     A["CURRENT · ① Review designs<br/>Review composition and data splits"]
     B["NEXT · ② Write messages<br/>2,400 final Korean and English messages"]

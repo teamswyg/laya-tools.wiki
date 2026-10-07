@@ -12,6 +12,12 @@
 ### 한눈에 보는 진행 지도
 
 ```mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 420
+    rankSpacing: 30
+---
 flowchart TD
     A["현재 · ① 설계 검토<br/>전체 구성과 자료 분할 검토 중"]
     B["바로 다음 · ② 문장 작성<br/>한국어·영어 최종 문장 2,400개"]
