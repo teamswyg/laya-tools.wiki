@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent full input/export readback is complete; separate locale-first judgments and bilingual meaning review are underway.
+**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent full input/export readback is complete; Korean and English first judgments are locked; separate bilingual meaning review is underway.
 
 ### Progress map at a glance
 
@@ -11,29 +11,33 @@
 ---
 config:
   flowchart:
-    wrappingWidth: 210
-    rankSpacing: 36
+    wrappingWidth: 300
+    rankSpacing: 42
     nodeSpacing: 24
 ---
-flowchart LR
-    A["DONE · ①②<br/>Design · Edit"]
+flowchart TB
+    A["DONE · ①②<br/>Design · Edit messages"]
     B["CURRENT · ③<br/>Validate data"]
-    C["PLANNED · ④⑤<br/>Compare · Try in use"]
+    C["PLANNED · ④⑤<br/>Compare models · Test in use"]
     A --> B --> C
-    classDef done fill:#ecfdf5,stroke:#047857,color:#064e3b,stroke-width:2px,font-size:20px;
-    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:4px,font-size:22px;
-    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:2px,stroke-dasharray:4 3,font-size:20px;
+    classDef done fill:#ecfdf5,stroke:#047857,color:#064e3b,stroke-width:2px,font-size:24px;
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:4px,font-size:26px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-width:2px,stroke-dasharray:4 3,font-size:24px;
     class A done;
     class B current;
     class C later;
 ```
 
-Follow **DONE → CURRENT → PLANNED**. Stage names and borders also distinguish status alongside color.
+Read from top to bottom. **The thick-bordered ③ Validate data** is our current position.
+
+- **Done:** ① Design → ② Edit messages
+- **Current:** ③ Validate data
+- **Planned:** ④ Compare models → ⑤ Test in use
 
 ### Current work
 
-1. **Input readback complete:** independently checked all2,400 inputs, originals/revisions, exports and necessary constraints.
-2. **Reference and meaning review underway:** all1,200 Korean first judgments are locked. English1,200 and a separate bilingual1,200-pair review continue.
+1. **Input readback complete:** independently checked all 2,400 inputs, originals/revisions, exports and necessary constraints.
+2. **Reference and meaning review underway:** all 1,200 first judgments in each of Korean and English are locked. The separate 1,200-pair bilingual meaning review continues.
 3. **Training admission:** meaning, naturalness, evidence and support checks must pass before matched training of two sibling models.
 
 ### Current counts
@@ -42,8 +46,8 @@ Follow **DONE → CURRENT → PLANNED**. Stage names and borders also distinguis
 | --- | --- | --- |
 | Design and editing | **400 scenarios · 2,400 messages** | All originals and revision records retained |
 | Frozen inputs and readback | **2,400 / 2,400** · full export validation complete | Meaning and reference review |
-| Korean first judgments | **1,200 / 1,200** · first outputs locked | Compare after English/pair reviews finish |
-| English and bilingual meaning review | **In progress** · full1,200 messages/pairs each | Evidence, support and hold reconciliation |
+| Korean and English first judgments | **1,200 / 1,200 each** · first outputs locked | Compare after bilingual meaning review finishes |
+| Bilingual meaning review | **In progress** · all 1,200 pairs | Evidence, support and hold reconciliation |
 | New training in this preparation | **0 runs** | Begins after data checks pass |
 
 **Frozen inputs do not establish training-data acceptance.** Actual application changes remain **0**; usefulness in real work is unproven.
