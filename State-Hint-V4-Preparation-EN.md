@@ -43,7 +43,7 @@ Read from top to bottom. **The thick-bordered ③ Validate data** is our current
 | Separate bilingual meaning references | **1,200 pairs · 9,600 review axes complete · locked** | AI review accepted 1,149 pairs and **held 51**; this is not human accuracy or a gold set |
 | Full data QA | **FAIL · three blockers** | 51 fresh-frame holds · 158 unresolved nonstyle concerns · 7 support cells below minimum |
 | DEV support | **11 of 18 cells pass · 7 fail** | At least 20 distinct families and 10 groups per cell; one cell fails the group minimum |
-| New training in this preparation | **0 runs · not ready for training** | Diagnose causes and review the next independent study design |
+| New training in this preparation | **0 runs · not ready for training** | Diagnose causes and review the next separate study design |
 
 **Frozen inputs and completed reference review do not establish training-data acceptance.** Full scope was retained; model creation, new Fits, model serialization and actual application writes remain **0**. Human accuracy and operational usefulness remain unproven.
 
@@ -51,7 +51,7 @@ Read from top to bottom. **The thick-bordered ③ Validate data** is our current
 
 1. **Retain the current failure.** The pinned Go QA tools checked the whole scope once. The comparer recorded exit code 2 and `BLOCKED_BEFORE_ALL_FITS`. We remain at data validation.
 2. **Diagnose the causes.** Review source and creation-trace evidence, and definitions that separate absent assertions from unclear context in bilingual judgments. Do not decide which rater is wrong or relabel first outputs.
-3. **Prepare the next independent study.** Source/provenance, bilingual context definitions and relevant primary research are under review. No new protocol is selected. There is no budget reset, further wording edit, easier subset or lowered gate.
+3. **Prepare the next separate study.** Source/provenance, bilingual context definitions and relevant primary research are under review. No new protocol is selected. There is no budget reset, further wording edit, easier subset or lowered gate.
 
 ### What are we building?
 
