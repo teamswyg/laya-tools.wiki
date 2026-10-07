@@ -1,9 +1,46 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37581357569) [![HF research](https://img.shields.io/badge/Hugging%20Face-MLP16%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56)
+
+## 최신 연구: MLP16은 의미 품질 개선에 실패 — 2026-10-07
+
+목표는 개발 댓글에서 **질문·진행·완료 보고의 주장**을 적은 비용으로 찾아 사람과 에이전트에게 힌트를 주는 것입니다. 완료 보고는 실제 완료 증명이 아닙니다. 운영 기본값은 OFF, 실제 앱 상태 쓰기는 0회이며 운영 합격 모델은 없습니다.
+
+누적 실제 연구 Fit은 **23회**입니다. 이번에는 같은 원본 합성 학습 1,680행과 2,048개 문맥 특징으로 새 선형 모델과 은닉층 16개의 새 MLP를 각각 1회 학습했습니다. 자료 순서·40 epochs·batch 32·AdamW·seed 1729·2,120 업데이트를 같게 유지했습니다. 별도 역할이 작성·라벨 숨김 검토·이견 판정한 한영 360행·180개 대응 사례·서로 관련된 문장 60묶음을 두 모델 저장 후 평가했습니다. 의미 대조 240행과 일반 댓글 120행이며 **사람 골든셋은 아닙니다.**
+
+| 새 AI 참고 평가 | 새 선형 | 새 MLP16 |
+| --- | ---: | ---: |
+| 세 항목 평균 CE, 작을수록 좋음 | 0.895682 | 1.086637 |
+| 한국어 unknown 대상 CE | 2.001345 | 2.871491 |
+| 영어 unknown 대상 CE | 2.133387 | 2.617800 |
+| 한국어 완료 정답/제안 | 제안 0건, 정밀도 미정의 | 9/11 |
+| 영어 완료 정답/제안 | 제안 0건, 정밀도 미정의 | 15/21 |
+| 전체 완료 정답/제안 | 제안 0건, 정밀도 미정의 | 24/32 = 75% |
+
+평균 CE 차이 MLP − 선형은 **+0.190955**, 그룹 paired bootstrap 95% 구간은 **[+0.125168, +0.258100]**입니다. 일반 댓글 층도 +0.051024 악화했고, 긍정 오탐은 질문/진행/완료 순으로 한국어 0→1/2/2, 영어 0→1/2/6이었습니다. 사전 연구 조건인 평균 CE 개선·양 언어 unknown 개선·항목별 오탐 비증가·일반 층 비악화는 **모두 실패**했습니다. 제안하지 않는 선형 모델의 완료 정밀도를 0%나 안전성 100%라고 해석하지 않습니다. 이전 이어 학습 모델 CE 0.878159는 4,240 업데이트 이력의 설명용 수치이고 동등 예산 대조군이 아닙니다.
+
+전체 명령 단일 측정은 **2.22초**, 최대 프로세스 RSS **18,169,856B**, 보고 시점 Go heap **7,385,360B**였습니다. GPU/MPS 없이 Go 1.27.1로 실행했습니다. MLP 파일은 **131,972B**, 모델 구조 **131,776B**, 별도 호출자 작업 공간 **31,000B**입니다. 파일·구조·Go heap·전체 프로세스 메모리는 서로 다릅니다. 같은 원본 합성 16입력·20,000회 warm 단일 관측은 MLP **6.923µs/회**, 선형 **7.265µs/회**로, 통계적 속도 개선이나 앱 지연 보장을 뜻하지 않습니다. 양쪽의 16B/1회 프로세스 할당 증가도 Predict에 귀속할 수 없습니다.
+
+[PR178](https://github.com/teamswyg/laya-tools/pull/178)은 전체 CI를 통과하고 검토한 소스 트리로 봇 병합됐습니다. 모델 본체는 GitHub 대신 [HF 불변 연구 버전](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56)에서 관리합니다. [한국어 사용법](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/blob/31705b576851edba30f10c0e26fd22793ffc6f56/README.md) · [집계 결과](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/blob/31705b576851edba30f10c0e26fd22793ffc6f56/study.aggregate.json) · [절차와 검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6032760499).
+
+사람과 에이전트는 `riidolaya claims --model ./claims.rcm --jsonl`로 모델을 명시적으로 지정해 연구용 JSONL 출력을 볼 수 있습니다. 결과는 힌트이며 앱 표시·라벨·업무 상태를 자동 변경하지 않습니다. 기존 모델이나 정책도 자동 교체하지 않습니다.
+
+절차 이탈도 보존했습니다. 주작업 에이전트가 중단된 240행 부분 검토 파일을 행 수 확인 목적으로 열었으므로 사전 무열람을 주장하지 않습니다. 본문·라벨을 출력·파싱하지 않았고 부분 판정을 재사용하지 않은 새 독립 360행 검토를 완료했습니다. 첫 구조 검사는 ID 형식 때문에 실패했고 실제 Fit은 0회였습니다. 식별자만 호환 형식으로 바꾼 수정본은 그 외 모든 바이트를 보존했습니다.
+
+합성 문장 틀과 AI 판단의 상관, 선언 그룹의 의미상 독립성 한계가 남습니다. 이번 float Go 분류기는 Laya 사전학습 모델의 파인튜닝이나 BitNet/1.58-bit LLM이 아닙니다. 선행 저비용 의미 도구인 [laya.tools](https://laya.tools/)에 감사드립니다. 사람 골든셋·실제 제품 효용·비용 절감은 아직 입증하지 않았습니다.
+
+다음 PDCA는 사람의 표시 기준과 독립 참고 판정을 확인하고, 학습 자료만으로 주석·분포·빠진 문맥을 점검한 뒤 새로운 가설과 별도 새 평가를 고정하는 순서입니다. 이번 노출 평가를 다음 학습·선택·개별 오류 튜닝에 재사용하지 않고 추가 grid·세 번째 Fit·자동 양자화를 하지 않습니다. 기존 0.9/0.05·정밀도·지지 수와 보정·최종시험 봉인을 유지합니다. 공개 자료는 자체 합성 학습·자체 가중치·집계뿐이며 실제 업무 원문·ID·행별 점수·원시 프로파일은 공개하지 않습니다. 이전 부모·3진 모델·실패 기록과 아래 과거 기록은 보존합니다.
+
+HF의 자체 파일 11개(1,747,361B), 불변 revision·태그 해석과 공개 예문 Go 출력의 전체 일치를 검증했습니다. 이 결과는 모델의 운영 자격과 별개입니다.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-through-21-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37575092999) [![HF research](https://img.shields.io/badge/Hugging%20Face-semantic%20contrast%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba)
 
-## 현재: 의미 품질 첫 연구 개선 — 2026-10-07
+## 이전 연구: 누적21 Fit의 의미 품질 개선 — 2026-10-07
 
 개발 댓글의 **진행·완료 보고·질문 힌트**를 작은 Go 분류기로 보조합니다. 완료 보고는 식별 가능한 개발 작업에 대한 주장이고 실제 작업 완료의 증명이 아닙니다. 일반 프로그램·런타임 상태 자체도 작업 보고와 구분합니다. 앱 상태 쓰기는 0회이며 운영 기본값은 OFF입니다.
 
@@ -50,7 +87,7 @@
 아래 과거 준비·실험 수치는 당시 목표와 분할에 대한 기록입니다. 현재 3개 주장 항목의 개발 작업 자료는 기존 8-intent 자료와 별도로 관리합니다.
 
 
-## 현재 사용 관점과 실제 연구 상태 — 2026-10-07
+## 이전 관측과 연구 상태 보존 — 2026-10-07
 
 목표는 개발 댓글의 **진행·완료 보고·질문 힌트**를 낮은 비용으로 돕는 것입니다. 완료 보고는 문장 속 주장이지 실제 완료 증명이 아닙니다. **운영 기본값은 OFF이며 실제 애플리케이션 쓰기는 모두0회입니다.** 학습 후보 중 사전 품질 기준을 통과해 현재 보정·최종시험 선택이나 승격에 들어간 모델은 없습니다.
 
@@ -99,7 +136,7 @@
 
 [HF 연구 모델](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-v0.1/tree/4a8c0efaa06f3873061c7a2aa4494964e6e2b7c1)은 태그 `development-claims-v0.1`로 게시했습니다. 업로드 15개 파일의 원격 바이트·SHA와 SDK 결과를 대조했고, HF 표준 `.gitattributes`는 별도 확인했습니다. 학습용 원본 합성 문장만 포함하고 평가 원문·실제 업무·프로파일은 게시하지 않았습니다. 이전 17개 학습과 별도 목표의 이번 1개로 총 18개 실제 Fit이며 운영 적격은 여전히 없습니다. [실제 결과와 진행 체크](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6030081649)를 참고하세요.
 
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-through-21-end -->
 
 ## 이전 준비 버전 005 — 2026-10-07
 

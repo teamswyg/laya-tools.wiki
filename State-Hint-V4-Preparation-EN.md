@@ -1,9 +1,46 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37581357569) [![HF research](https://img.shields.io/badge/Hugging%20Face-MLP16%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56)
+
+## Latest research: MLP16 failed to improve semantic quality — 2026-10-07
+
+We aim to provide inexpensive hints about **question, progress and completion-report claims** in development comments for humans and agents. A completion report is not proof of completed work. Production defaults remain OFF, application writes remain zero, and no model is operationally qualified.
+
+Cumulative actual research Fits are **23**. We fitted fresh linear and 16-hidden-unit MLP arms once each, using the same unchanged 1,680 original synthetic training rows and 2,048 contextual features. Sample order, 40 epochs, batch 32, AdamW, seed 1729 and 2,120 updates were fixed for both. Separate roles authored, blindly reviewed and adjudicated 360 bilingual evaluation rows, 180 paired families and 60 declared related groups. Both fitted models were saved before evaluation was read. The 240 contrast and 120 general-comment rows are **AI references, not human gold**.
+
+| Fresh AI-reference evaluation | Cold linear | Cold MLP16 |
+| --- | ---: | ---: |
+| Mean three-head CE, lower is better | 0.895682 | 1.086637 |
+| Korean unknown-target CE | 2.001345 | 2.871491 |
+| English unknown-target CE | 2.133387 | 2.617800 |
+| Korean completion correct/proposed | No proposals; precision undefined | 9/11 |
+| English completion correct/proposed | No proposals; precision undefined | 15/21 |
+| Pooled completion correct/proposed | No proposals; precision undefined | 24/32 = 75% |
+
+Mean CE delta, MLP minus linear, was **+0.190955**, with a declared-group paired-bootstrap 95% interval of **[+0.125168, +0.258100]**. General-comment CE worsened by 0.051024. Request/activity/completion gated-true false positives rose from zero to 1/2/2 in Korean and 1/2/6 in English. **Every frozen research-progress condition failed:** better mean CE, lower unknown CE in both languages, no per-head false-positive increase, and no general-stratum regression. Zero linear completion proposals establish neither 0% precision nor 100% safety. The prior continuation model's CE of 0.878159 is descriptive only: its 4,240-update history is not an equal-budget control.
+
+The whole command took **2.22 seconds** in a single run, with peak process RSS **18,169,856B** and Go heap at reporting **7,385,360B**. Go 1.27.1 required no GPU/MPS. MLP artifact/model structure/caller workspace sizes are **131,972/131,776/31,000B**. File size, static structures, Go heap and whole-process memory are distinct. Single warm observations over the same 16 original synthetic inputs and 20,000 calls measured MLP **6.923µs** and linear **7.265µs** per call. They establish no statistical speedup or application SLA. Both process allocation counters increased by 16B/one allocation; that cannot be attributed to Predict.
+
+[PR178](https://github.com/teamswyg/laya-tools/pull/178) passed all CI gates and bot-merged with the reviewed source tree. Model bodies remain on the [immutable HF research version](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56), not GitHub. [Usage](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/blob/31705b576851edba30f10c0e26fd22793ffc6f56/README.en.md) · [aggregate results](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/blob/31705b576851edba30f10c0e26fd22793ffc6f56/study.aggregate.json) · [protocol and verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6032760499).
+
+Humans and agents can explicitly select the model with `riidolaya claims --model ./claims.rcm --jsonl` to inspect research JSONL output. Hints do not automatically change application labels, emoji or task states. Existing models and policies are not automatically replaced.
+
+Protocol deviations remain recorded. Root opened an interrupted 240-row partial-review file to count lines, so we do not claim zero pre-fit file IO. Text and labels were neither displayed nor parsed; a fresh independent full 360-row review did not reuse partial votes. Initial admission failed on ID syntax with zero actual Fits. A compatibility mapping then changed identifiers only and preserved every other byte.
+
+Repeated synthetic scaffolds and correlated AI judgement remain; declared groups are not proven semantically or statistically independent. This original float Go classifier is not a pretrained Laya fine-tune or a BitNet/1.58-bit LLM. Shout-out to [laya.tools](https://laya.tools/) for prior low-cost semantic tools. Human gold, product usefulness and cost savings remain unproven.
+
+Next PDCA clarifies human/product marking criteria and independent references, then audits annotations, class distributions and missing context using training material only. A separate next hypothesis and fresh evaluation must be frozen before further Fits. This exposed evaluation will not become training, selection or per-case tuning material: no grid, third Fit or automatic quantization on it. Existing .9/.05, precision/support rules and calibration/final-test seals persist. Public assets contain own synthetic training, own weights and aggregates only, with no real-work text, private IDs, per-row scores or raw profiles. Prior parent/ternary models, failures and the historical records below remain preserved.
+
+All 11 owned HF files (1,747,361 bytes), immutable revision, resolved tag and exact Go output on original public examples were verified. Publication verification is separate from operational qualification.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-through-21-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37575092999) [![HF research](https://img.shields.io/badge/Hugging%20Face-semantic%20contrast%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba)
 
-## Current: first semantic-quality research improvement — 2026-10-07
+## Historical research at21 Fits: semantic-quality improvement — 2026-10-07
 
 A tiny Go classifier assists with **development progress, completion-report and question hints**. Completion is a claim about identifiable development work, not proof that real work is complete. Ordinary program/runtime state alone is distinct from a work report. Application writes remain zero and production defaults remain OFF.
 
@@ -99,7 +136,7 @@ One actual fresh Fit made 2,120 updates over 40 epochs. Fit/evaluation/save/relo
 
 The [HF research model](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-v0.1/tree/4a8c0efaa06f3873061c7a2aa4494964e6e2b7c1), tag `development-claims-v0.1`, was published with all 15 uploaded files byte/SHA-verified after redownload and SDK output parity. Standard Hub `.gitattributes` was reviewed separately. Only original training prose is packaged, with no evaluation/private prose or profiles. This is one separate-target Fit after the prior 17 studies, bringing actual Fits to 18; no operational qualification is claimed. See the [actual result and checklist](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6030081649).
 
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-through-21-end -->
 
 ## Previous preparation preview005 — 2026-10-07
 
