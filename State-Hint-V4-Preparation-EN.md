@@ -3,9 +3,9 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-> **Current · ② Message authoring in progress**
+> **Current · ② Input editing in progress**
 >
-> Composition, splits and all 2,400 authoring instructions are checked and frozen. Input-only bilingual drafting has started for the first 40 scenarios; whole-data validation and training remain ahead.
+> All 2,400 initial messages from 400 scenarios / 1,200 bilingual families are retained. Input-only editing continues; the full seal, references, meaning QA and training remain ahead.
 
 We are preparing a small Go model for **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
@@ -19,7 +19,7 @@ config:
     rankSpacing: 30
 ---
 flowchart TD
-    A["CURRENT · ② Write messages<br/>Draft Korean and English for first 40 groups"]
+    A["CURRENT · ② Edit inputs<br/>All 2,400 initial messages retained"]
     B["NEXT · ③ Validate data<br/>Meaning, length and references for all 2,400"]
     C["LATER<br/>④ Compare models → ⑤ Check real use"]
     A -->|After all drafting, editing and input seal| B
@@ -39,6 +39,7 @@ Follow **CURRENT → NEXT → LATER**. Each stage must pass its review before th
 | Scope | Current status |
 | --- | --- |
 | Provisional scenario designs | **400 designs and splits checked** · instructions frozen |
+| Retained initial drafts | **2,400 / 2,400** · training not cleared |
 | Sealed new final messages | **0 / 2,400** |
 | New training in this preparation | **0 runs** |
 
@@ -49,15 +50,15 @@ Follow **CURRENT → NEXT → LATER**. Each stage must pass its review before th
 
 **Checked:** independent readback covers all 400 designs / 1,200 bilingual-family metadata, frozen splits and instructions. Twelve uncertain relationship constraints stay conservatively within one split. Shared themes or writing scaffolds alone do not establish a common event.
 
-**Before ③ Validate data:** finish all 2,400 drafts, one input-only bilingual editorial pass and at most one retained revision, then seal the complete inputs. Fresh locale-first references and separate meaning review follow. Training requires all actual meaning, naturalness, length and observed-support gates to pass. AI authorship and QA are not human gold.
+**Before ③ Validate data:** finish all 2,400 drafts, one input-only bilingual editorial pass and at most one retained revision, then seal the complete inputs. Independent readback first verifies every blind payload, mapping and hidden-information boundary; fresh locale-first references and separate meaning review then follow. Training requires all actual meaning, naturalness, length and observed-support gates to pass. AI authorship and QA are not human gold.
 
-**Do not change the frozen splits or length requests after seeing wording or labels.** The 87 compact / 306 general / 7 uncertain priorities are not length judgments. The unsupported 300/100 assumption is unused; actual meaning, length and support gates are unchanged. Ten SAME accepted bilingual general families must have BOTH messages at least 65 Unicode codepoints.
+**Frozen splits, originals and editorial budgets stay unchanged.** The original style study retains640 initial misses and unresolved post-edit failures. A separate successor using the exact full continuation was registered after length knowledge and before new labels/model outputs. No reauthoring or easier-case selection; meaning, naturalness, input bounds, support and precision stay gated. Reuse is correlated, not independent replication. Length quotas remain separately reported hypotheses. The 87 compact / 306 general / 7 uncertain priorities are not length judgments. The unsupported 300/100 assumption is unused; actual meaning, length and support gates are unchanged. The original study retains and reports its ten SAME accepted general-family pairs with BOTH messages at least65 Unicode codepoints criterion. The successor does not retroactively pass those failures or infer semantic acceptance from length.
 
 **The 2,400-message target:** 400 scenarios × three related expression frames × Korean and English. The 400 designs are not trainable-message counts. The earlier 120-message authoring pilot is excluded from the new final dataset.
 
 </details>
 
-[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6041006655) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6042497342) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
