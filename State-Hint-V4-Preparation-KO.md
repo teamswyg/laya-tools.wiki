@@ -3,38 +3,56 @@
 <!-- statehint-wiki-current-start -->
 ## 지금 어디까지 왔나요?
 
-**지금은 학습 자료를 설계하는 단계입니다.** 최종 목표는 개발 상황 400개, 한국어·영어 문장 2,400개입니다. 120개 상황의 임시 설계를 준비했고, 이름·참조·수정 기록을 Go로 확인했습니다. 실제 짧은 문장의 품질과 공통 계보는 아직 검토가 필요합니다.
+**현재: ① 상황 설계 · 진행 중**
+
+**바로 다음: 다음 40개 독립 검토 + 사례 사이의 관계 점검**
+
+개발 댓글에 ❓ 답변 요청 · 🛠️ 진행 보고 · ✅ 완료 보고 힌트를 붙이는 작은 Go 모델을 준비하고 있습니다. 완료 보고는 댓글의 뜻이며, 실제 업무 완료를 증명하지 않습니다.
 
 ### 한눈에 보는 진행 지도
 
 ```mermaid
 flowchart TD
-    A["상황 설계<br/>현재 · 120 / 400개"]
-    B["문장 작성<br/>예정 · 2,400개"]
-    C["자료 검증<br/>예정 · 의미·길이"]
-    D["모델 학습<br/>자료 통과 후"]
-    E["실사용 검증<br/>예정 · 효용 확인"]
+    A["① 상황 설계<br/>진행 중"]
+    B["② 문장 작성<br/>대기"]
+    C["③ 자료 검증<br/>대기"]
+    D["④ 학습 비교<br/>대기"]
+    E["⑤ 실사용 확인<br/>대기"]
     A --> B --> C --> D --> E
-    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
-    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:18px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-dasharray:4 3,font-size:18px;
     class A current;
     class B,C,D,E later;
 ```
 
-**읽는 방법:** 화살표는 앞으로 진행할 순서입니다. `현재`라고 표시한 단계만 진행 중이며, 아래 단계가 완료됐다는 뜻은 아닙니다. 색을 보지 않아도 글자로 상태를 구분할 수 있습니다.
+**노란 실선 = 진행 중 · 회색 점선 = 대기.** 번호는 순서이며, 앞 단계의 검토를 통과해야 다음으로 넘어갑니다.
 
-### 핵심 상태
+### 숫자는 따로 읽어 주세요
 
-| 알고 싶은 것 | 현재 상태 |
+| 구분 | 현재 / 목표 | 뜻 |
+| --- | ---: | --- |
+| 임시 상황 설계 | **120 / 400개** | 설계의 이름·참조·수정 기록 점검까지 완료 |
+| 최종 학습 문장 | **0 / 2,400개** | 새 최종 자료의 실제 문장 수 |
+| 이번 준비의 새 학습 | **0회** | 자료 검증을 통과한 뒤 학습 비교 예정 |
+
+**120개는 상황 설계 수이며, 학습 가능한 문장 120개라는 뜻이 아닙니다.** 최종 설계는 상황마다 관련 표현 틀 3개를 준비하고, 각 틀을 한국어·영어로 작성합니다: 400 × 3 × 2 = 2,400개. 이전의 120문장 작성 시험은 이 수에 넣지 않습니다.
+
+### 완료·검토 필요·예정 구분
+
+| 상태 | 무엇을 했거나 할까요? |
 | --- | --- |
-| 무엇을 만들까요? | 개발 댓글의 ❓ 답변 요청 · 🛠️ 진행 보고 · ✅ 완료 보고 힌트 |
-| 상황 설계는 얼마나 됐나요? | 400개 중 120개 임시 설계. Go 메타데이터 점검 완료, 전체 등록·검증은 미완료 |
-| 새 학습 문장은 있나요? | 0개. 기존 120개 작성 시험은 최종 2,400개에 합산하지 않음 |
-| 120개 시험은 어땠나요? | 사전에 정한 짧은 길이 조건 충족, 의미 검토는 60쌍 중 56쌍 통과·4쌍 보류. 시험 실패로 보존 |
-| 이번에 모델을 학습했나요? | 추가 학습 0회. 세 가지 주장 모델 연구의 기존 누계 23회 |
-| 실제 뤼이도 상태를 바꾸나요? | 실제 앱 변경 0회. 실사용 품질은 아직 미확인 |
+| **확인 완료** | 첫 120개 임시 설계의 메타데이터 점검 |
+| **검토 필요** | 다음 40개 독립 검토, 짧은 한영 표현 가능성, 사례 사이 관계 |
+| **예정** | 전체 400개 설계 검토 → 2,400문장 작성·검증 → 모델 비교 → 실사용 확인 |
 
-여기서 **상황**은 같은 개발 사건을 다루는 묶음, **한영 쌍**은 뜻을 맞춘 한국어·영어 문장 두 개입니다. `완료 보고`는 문장에 담긴 주장입니다. 실제 작업이 끝났다는 판정은 아닙니다.
+**② 문장 작성으로 넘어가는 조건:** 전체 400개 설계의 의미·한영 표현 가능성·공통 계보·분할을 검토하고 고정합니다. 번호와 이름이 달라도 같은 사건에서 파생됐을 수 있으므로 관계도 함께 확인합니다.
+
+현재 실제 앱 변경은 **0회**이며 실사용 품질은 미확인입니다.
+
+[최신 검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [공개 집계 자료](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1) · [English](State-Hint-V4-Preparation-EN)
+<!-- statehint-wiki-current-end -->
+<details>
+<summary>120개 설계의 상세 검증 기록</summary>
 
 ### 최근 확인한 것
 
@@ -49,17 +67,11 @@ flowchart TD
 
 [120개 결합 검사·수정 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [보존 검증된 HF 120개 집계](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1)
 
-### 다음에 할 일
+</details>
 
-1. 120개 상황의 짧은 한영 표현 가능성과 실제 공통 계보를 검토합니다.
-2. 나머지 280개 상황을 설계하고 전체 모집 기준을 고정합니다.
-3. 그 뒤에 문장 작성·검토·자료 검증으로 넘어갑니다. 기준을 충족한 자료만 학습에 사용합니다.
-
-[실험 결과와 실패 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [첫 40개 설계 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035521871) · [공개 집계 자료](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014) · [English](State-Hint-V4-Preparation-EN)
-<!-- statehint-wiki-current-end -->
 
 <details>
-<summary>상세 수치·검증 기록 보기</summary>
+<summary>이전 120문장 작성 시험의 상세 기록</summary>
 
 <!-- statehint-detail-snapshot-start -->
 ## 현재: 짧은 작성 방식 시험 120개 실패, 새 전체 모집 설계 진행

@@ -3,38 +3,56 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**We are designing the training data.** The full target is 400 development scenarios and 2,400 Korean/English messages. 120 scenarios have provisional designs. Go checks verified names, references and correction records; actual brief-message quality and common ancestry still need review.
+**Current: ① Design scenarios · IN PROGRESS**
+
+**Next: independently review the next 40 + examine relationships between scenarios**
+
+We are preparing a small Go model for ❓ response-request, 🛠️ progress-report and ✅ completion-report hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
 ### Progress map at a glance
 
 ```mermaid
 flowchart TD
-    A["Design scenarios<br/>CURRENT · 120 / 400"]
-    B["Write messages<br/>PLANNED · 2,400"]
-    C["Validate data<br/>PLANNED"]
-    D["Train models<br/>After data passes"]
-    E["Check real use<br/>PLANNED"]
+    A["① Design scenarios<br/>IN PROGRESS"]
+    B["② Write messages<br/>WAITING"]
+    C["③ Validate data<br/>WAITING"]
+    D["④ Compare models<br/>WAITING"]
+    E["⑤ Check real use<br/>WAITING"]
     A --> B --> C --> D --> E
-    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
-    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:18px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-dasharray:4 3,font-size:18px;
     class A current;
     class B,C,D,E later;
 ```
 
-**How to read it:** Arrows show the next steps. Only `CURRENT` is in progress; later boxes are not completed work. Written status labels make the map readable without relying on color.
+**Yellow solid border = in progress · gray dashed border = waiting.** Numbers show sequence. Each stage requires the preceding review to pass.
 
-### Key status
+### Read the counts separately
 
-| What do you want to know? | Current status |
+| Scope | Current / target | Meaning |
+| --- | ---: | --- |
+| Provisional scenario designs | **120 / 400** | Names, references and correction records checked |
+| Final training messages | **0 / 2,400** | Actual messages in the new final dataset |
+| New training in this preparation | **0 runs** | Model comparison follows data validation |
+
+**120 counts scenario designs, not 120 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
+
+### Checked, needs review and planned
+
+| Status | What has happened, or comes next? |
 | --- | --- |
-| What are we building? | ❓ Response-request · 🛠️ Progress-report · ✅ Completion-report hints for development comments |
-| How much scenario design is done? | 120 of 400 provisional designs; Go metadata checks complete, full registration and review unfinished |
-| Are there new training messages? | 0. The 120-row authoring pilot is excluded from the final 2,400 |
-| How did the pilot go? | Predeclared short-length criteria passed; 56 of 60 pairs passed frame review, with 4 held. The failed pilot is preserved |
-| Did we train a model this round? | 0 new training runs; 23 earlier training runs in the three-claim study |
-| Does this change Riido task state? | 0 actual application changes; operational usefulness is still unproven |
+| **Checked** | Metadata for the first 120 provisional scenario designs |
+| **Needs review** | Independent review of the next 40, bilingual brevity and scenario relationships |
+| **Planned** | Review all 400 designs → write and validate 2,400 messages → compare models → check real use |
 
-A **scenario** groups related messages about a development event. A **bilingual pair** contains one Korean and one English message with matching meaning. A completion report is a textual claim, not verification that the work is finished.
+**Before ② Write messages:** review and freeze all 400 designs for meaning, bilingual feasibility, common ancestry and splits. Different IDs and names can still represent variants of the same event, so relationships need review too.
+
+Actual application changes remain **0**; operational usefulness is unproven.
+
+[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+<!-- statehint-wiki-current-end -->
+<details>
+<summary>Detailed verification of the 120 scenario designs</summary>
 
 ### Recently verified
 
@@ -49,17 +67,11 @@ A **scenario** groups related messages about a development event. A **bilingual 
 
 [120-concept join and repairs](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [Preservation-verified HF 120 followup](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1)
 
-### Next steps
+</details>
 
-1. Check the 120 scenarios for bilingual brevity and actual common ancestry.
-2. Design the remaining 280 and freeze the complete recruitment plan.
-3. Then write and review messages. Train only after the full data criteria pass.
-
-[Pilot results and failures](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [First-40 design record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035521871) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014) · [한국어](State-Hint-V4-Preparation-KO)
-<!-- statehint-wiki-current-end -->
 
 <details>
-<summary>Expand detailed counts and verification record</summary>
+<summary>Details of the earlier 120-message authoring pilot</summary>
 
 <!-- statehint-detail-snapshot-start -->
 ## Current: 120-row short-core authoring pilot failed; full recruitment design underway
