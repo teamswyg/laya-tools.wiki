@@ -1,7 +1,28 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
-## Current usage and actual research status — 2026-10-07
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37570232457) [![HF research](https://img.shields.io/badge/Hugging%20Face-ternary%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb)
+
+## Current: ternary research for a tiny Go claim classifier — 2026-10-07
+
+The target is inexpensive **development progress, completion-report and question hints**. Completion is a textual claim, not proof that real work is complete. No application state is written and production defaults remain OFF. This experiment uses the project's Go classifier trained on original synthetic data; pretrained Laya encoder comparisons remain separate history.
+
+One matched float continuation and one QAT continuation bring the prior 18 research Fits to **20**. PTQ adds zero Fits. Float artifacts are 73,988B versus ternary 4,023B; per-model storage is 73,784B versus 3,880B. Count the separate 1,215B shared decoder and 30,744B caller workspace. Whole-process peak RSS was about 10.0–10.7MiB, distinct from a roughly 19-fold model-storage reduction.
+
+Single before/after runs over 16 fixed original synthetic inputs, 20,000 iterations, measured QAT at 17.70→7.21µs and PTQ at 17.64→7.12µs; original float took 7.19µs in the latter round. Fixed artifacts and exact output checksums stayed unchanged, with no extra refit. This shows decoder improvement, not superior speed to float, GPU/MPS acceleration or an application latency guarantee.
+
+**No operationally qualified model.** Exposed 240-row diagnostic mean CE was original float 0.416372, matched float 0.352619, PTQ 0.558685 and QAT 0.428378. QAT underperforms matched float; Korean completion has zero proposals and English completion4/4 lacks minimum support. All four models abstained on all six head decisions in two private comment observations. Abstention is not semantic correctness or demonstrated usefulness.
+
+[PR176](https://github.com/teamswyg/laya-tools/pull/176) passed every CI gate and bot-merged with the reviewed tree. The [immutable HF version](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb), tag `ternary-claims-v0.1`, has14owned files/150,732B, all read back with exact bytes/SHA and Go example output parity. The standard Hub .gitattributes was inspected separately. Parent assets, failures, .9/.05 gates and old/new calibration/test seals persist. Weights are only on HF; no real-work text, per-row scores or raw profiles are public.
+
+After optional download, use Go1.27.1 and `riidolaya claims --model model/qat.rqt --jsonl`. Humans and agents receive unqualified research JSON; CPU inference requires no Python/GPU or remote model call. [Model usage](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/blob/66c9a81222bd9895b6976de464abcb67c0c8ebcb/README.md) · [public aggregates/scopes](https://github.com/teamswyg/laya-tools/blob/9846f1b63972cccacb605a7a1982939f5f75b2b2/experiments/state-hints-claims-ternary/RESULTS.development.json) · [verified record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6031062084).
+
+The next semantic experiment is separate from compression. Its [Plan was fixed before wording/model outputs](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6030919673); independent roles prepare240training and360fresh evaluation rows. Training and26wording repairs passed label-hidden AI review, evaluation review is underway, and new Fits remain0. Independent human gold and real product usefulness remain unproven.
+
+The following historical figures belong to their original targets and splits. The current three-claim development-work corpus is managed separately from the older eight-intent corpus.
+
+
+## Previous research history — 2026-10-07
 
 The target is inexpensive **progress, completion-report and question hints** for development comments. A completion report is a textual claim, not verified work. **Production defaults remain OFF and all actual application writes remain 0.** No learned candidate has passed the prospective quality gates or entered current calibration/final-test selection or promotion.
 

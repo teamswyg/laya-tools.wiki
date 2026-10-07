@@ -1,6 +1,27 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37570232457) [![HF research](https://img.shields.io/badge/Hugging%20Face-ternary%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb)
+
+## 현재: 작은 Go 주장 분류기의 3진 연구 — 2026-10-07
+
+개발 댓글의 **진행·완료 보고·질문 힌트**가 목표입니다. 완료 보고는 글쓴이의 주장이고 실제 작업 완료의 증거가 아닙니다. 모델은 앱 상태를 쓰지 않으며 운영 기본값은 OFF입니다. 자체 합성 자료로 학습한 Go 분류기를 사용하고, Laya 사전학습 인코더 실험은 별도 이력으로 유지합니다.
+
+원래 18개 연구 Fit에 같은 조건의 실수 추가 학습과 3진 QAT를 각각 한 번 더해 **누적 20개**입니다. PTQ 추가 Fit은 0회입니다. 파일은 실수 73,988B → 3진 4,023B, 모델별 저장은 73,784B → 3,880B입니다. 별도 공유 디코더 1,215B와 호출자별 작업 공간 30,744B가 필요합니다. 전체 프로세스 최대 RSS는 약 10.0–10.7MiB로 모델 자체의 19배 저장 감소와 구분합니다.
+
+고정 합성 16입력을 20,000회 처리한 단일 전후 측정에서 QAT는 17.70→7.21µs, PTQ는 17.64→7.12µs였습니다. 같은 회차 실수 모델은 7.19µs입니다. 디코더의 정확한 출력 일치로 속도를 개선했으며 추가 재학습은 없습니다. 실수보다 빠르다는 증거나 GPU/MPS 가속·전체 앱 지연 보장은 아닙니다.
+
+**운영 적격은 여전히 없습니다.** 노출된 240행 진단 평균 CE는 원래 실수 0.416372, 실수 추가 학습 0.352619, PTQ 0.558685, QAT 0.428378입니다. QAT는 같은 학습량의 실수 대조군보다 품질이 낮고 한국어 완료 제안은 0건입니다. 영어 완료 4/4도 사전 최소 지지 수에 부족합니다. 실제 비공개 두 댓글은 네 모델 모두 여섯 판단을 확신 부족으로 보류했습니다. 보류를 의미 정답이나 사용성 성공으로 부르지 않습니다.
+
+[PR176](https://github.com/teamswyg/laya-tools/pull/176)의 모든 CI가 통과했고 봇 병합 트리가 검토 head와 같습니다. [HF 불변 버전](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb), 태그 `ternary-claims-v0.1`의 14개 파일/150,732B 전체 원격 바이트·SHA와 Go 예제 출력을 확인했습니다. 표준 HF .gitattributes는 별도 확인했습니다. 부모 모델·기존 실패·0.9/0.05 기준과 원래/새 보정·시험 봉인은 보존합니다. 모델 본체는 HF에만 있고 실제 업무 원문·개별 점수·원시 프로파일은 공개하지 않습니다.
+
+선택적인 파일 다운로드 뒤 Go 1.27.1 소스에서 `riidolaya claims --model model/qat.rqt --jsonl`로 사용합니다. 사람과 에이전트 모두 연구 미리보기 JSON을 받으며, GPU·Python·외부 추론 호출 없이 CPU에서 실행합니다. [한국어 모델 사용법](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/blob/66c9a81222bd9895b6976de464abcb67c0c8ebcb/README.ko.md) · [공개 집계와 범위](https://github.com/teamswyg/laya-tools/blob/9846f1b63972cccacb605a7a1982939f5f75b2b2/experiments/state-hints-claims-ternary/RESULTS.development.json) · [검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6031062084).
+
+다음 단계는 압축과 분리한 의미 품질 실험입니다. 문장 작성·모델 출력 전에 [계획을 고정](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6030919673)했고 학습용 240행·별도 평가 360행을 독립 역할로 준비합니다. 학습 초안과 26행 표현 보완을 정답 숨김 AI 검토했으며 평가 검토는 진행 중입니다. 새 Fit은 아직 0회이고 독립 사람 골든셋·실제 제품 효용도 미확인입니다.
+
+아래 과거 준비·실험 수치는 당시 목표와 분할에 대한 기록입니다. 현재 3개 주장 항목의 개발 작업 자료는 기존 8-intent 자료와 별도로 관리합니다.
+
+
 ## 현재 사용 관점과 실제 연구 상태 — 2026-10-07
 
 목표는 개발 댓글의 **진행·완료 보고·질문 힌트**를 낮은 비용으로 돕는 것입니다. 완료 보고는 문장 속 주장이지 실제 완료 증명이 아닙니다. **운영 기본값은 OFF이며 실제 애플리케이션 쓰기는 모두0회입니다.** 학습 후보 중 사전 품질 기준을 통과해 현재 보정·최종시험 선택이나 승격에 들어간 모델은 없습니다.
