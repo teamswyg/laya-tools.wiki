@@ -35,9 +35,17 @@ The historical zero-comment snapshot did not mean zero body observations: 54 bod
 | Shadow whole 0.01 s; peak RSS 5,898,240 bytes |Whole shadow command |
 | Parent whole 0.41 s; peak RSS 12,517,376 bytes |Whole parent command, including startup |
 
-These are one-run observations, not steady inference SLAs or a guaranteed speedup. [PR174](https://github.com/teamswyg/laya-tools/pull/174) is still in CI: Linux passed and macOS race testing is in progress; no overall pass or merge is claimed. It is a source-only unlearned assertion shadow, with no model, Fit or probabilities. It remains distinct from learned semantic hints. No labels, emoji, annotations or task states were actually written. Real names, texts, IDs, URLs, private paths and raw profiles are absent from this public record.
+These are one-run observations, not steady inference SLAs or a guaranteed speedup. [PR174](https://github.com/teamswyg/laya-tools/pull/174) passed Linux, macOS, secrets and quality checks and was automatically merged. It is a source-only unlearned assertion shadow, with no model, Fit or probabilities. It remains distinct from learned semantic hints. No labels, emoji, annotations or task states were actually written. Real names, texts, IDs, URLs, private paths and raw profiles are absent from this public record.
 
 Most prior fits are standalone Go linear/MLP supervision; the shared probe trains a Go head on frozen Laya representations. No LoRA, ternary or backbone tuning is claimed. Shout-out to [laya.tools](https://laya.tools/); model licenses, provenance and limitations remain explicit. The previous preparation records below are unchanged.
+### Next study: three development-work claims
+
+[PR175](https://github.com/teamswyg/laya-tools/pull/175) adds the Go SDK, explicit `riidolaya claims` JSONL preview and fixed study runner. Response requests, current development work and completed work are separate true/false/unknown heads, with learned unknown distinguished from confidence abstention. The 73,988-byte RSC format is neither process memory nor 1.58-bit weights. Full local race/vet/format/secret checks passed; GitHub CI is running.
+
+Preserve 1,520 initial broad-code-domain annotations without fitting. One 840-row packet lacked response-unknown cases, and some annotations confused program events with work reports. The clarified target is **presence of development-work reports**. Runtime behavior and conflicting facts do not themselves establish completed work or unclear current-work claims.
+
+New original data target **1,200 bilingual families / 2,400 rows / 400 related story groups**, split before authoring into 280 training and 40 each validation, calibration and test groups. Three distinct comment situations in a story share its partition. The 840 training families / 1,680 rows are authored; label-hidden independent review and remaining evaluation authoring are ongoing. New actual Fit remains 0. AI references are not human gold; prior data, seals, models and gates are unchanged. See the [issue checklist](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6029826936).
+
 <!-- statehint-wiki-current-end -->
 
 ## Previous preparation preview005 — 2026-10-07
