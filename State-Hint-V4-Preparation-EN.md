@@ -1,6 +1,24 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+## Current: 120-row short-core authoring pilot failed; full recruitment design underway
+
+All 120 inputs/60 bilingual families/20 groups, separate-locale first votes and frame verdicts are sealed. The Go join validates pins, structure, ordering, all 360 evidence records and zero normalized duplicates. **The fixed protocol fails at 56/60 accepted frames**: 1 assertion and 3 naturalness holds. All inputs, holds and disagreements remain; no result-driven rewrites occurred.
+
+Designated≤16/17–32-codepoint coverage is KO 18/18, 17/18 and EN 15/18, 18/18. Both general groups meet the same accepted pair with both locales ≥65 rule. Eleven style-flagged and four frame-held families do not overlap, affecting 15/60 families. Locale label agreement and AI frame QA are neither model accuracy nor human gold. Unknown counts are KO R1/A2/C2 and EN R2/A0/C0.
+
+**The 120 rows are excluded from training, model evaluation, gold and final 2400 counts.** The full target remains 400 groups / 1,200 bilingual families / 2,400 rows, with DEV 20-family/10-group support per locale, attribute and state, original style and 0.9/0.05/T1 gates. A fresh provisional 40-group concept tranche is underway; all 400 concepts, lineage, bilingual brevity, bands and splits require review/freeze before new wording.
+
+The next proposed procedure allows one label-blind input editorial pass and at most one retained revision, then a single all 2,400 input seal, fresh locale first votes and separate frame/QA. Editing is planned as AI review, not native-human validation. Human criteria and operational usefulness still need separate evidence. New Fits 0, total 23, model queries/application writes 0; qualification unproven. Source/publicCI remain at #179.
+
+Only verified owned reproducible Go build caches released 274.23 MiB. Original data, votes, models, profiles and proofs remain; owned cache is now about 227 MiB. This is disk cleanup, not inference-memory measurement.
+
+[Issue result](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [Verified bilingual HF aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014). All 6 files / 28,269 bytes, full bytes/SHA and tag `short-core-pilot-v0.1` verified. No raw rows, per-item votes or models published.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-natural-short2400-failure-history-start -->
 ## Natural-short comments: Phase A preparation failed
 
 The A0 corpus is not admitted for training. Both versions are complete: 2,400 Korean/English rows, 1,200 families and 400 registered groups; 2,400 role-separated blind first votes and 1,200 whole-family frame audits are sealed. TRAIN has 1,680 rows; DEV/CAL/TEST each have 240. Initial votes/audits are preserved and held families stay in all primary denominators.
@@ -19,10 +37,10 @@ The next short-first approach is a conceptual proposal only: recruit minimal ide
 
 New Fits 0; existing research total 23; qualification false; application writes 0. Models/profiles and protected raw-root barriers remain. Public source has the existing PR #179 tree; no new source/CI result is claimed. Copied-source checks on owned fake fixtures are private structural verification.
 
-Planned HF repository `JooYoon/riidolaya-development-natural-short-preparation-v0.1`; tag `natural-short-preparation-v0.1`; revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. Only aggregate documents are staged. External verification in [Issue #155](https://github.com/teamswyg/laya-tools/issues/155) remains pending until actual publication.
+The HF failure diagnostic is published and verified in `JooYoon/riidolaya-development-natural-short-preparation-v0.1`; tag `natural-short-preparation-v0.1`; revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. The result below records complete remote byte/SHA and tag verification.
 
 [Verified immutable HF diagnostic](https://huggingface.co/datasets/JooYoon/riidolaya-development-natural-short-preparation-v0.1/tree/7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d) · [Issue result](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6034757767). All six files (43,809 bytes), full bytes/SHA and resolved tag were verified. No raw rows, per-item votes or models were published.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-natural-short2400-failure-history-end -->
 
 ---
 

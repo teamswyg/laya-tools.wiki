@@ -1,6 +1,24 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+## 현재: 짧은 작성 방식 시험 120개 실패, 새 전체 모집 설계 진행
+
+120개/60한영가족/20그룹 입력·언어별 첫 판정·프레임 검증을 봉인했다. Go 결합 검증은 핀·구조·순서·근거360/360·정규화 중복0을 확인했다. **의미 프레임56/60 통과·4쌍 보류이므로 사전 전체 통과 조건 실패**이다(주장 의미1·자연스러움3). 모든 입력·보류·불일치를 보존했고 결과에 맞춰 수정하지 않았다.
+
+짧은 배정 길이 충족은 ≤16/17–32 코드 포인트 KO18/18·17/18, EN15/18·18/18이며 두 일반 그룹의 같은 의미 통과 쌍 양쪽≥65 조건도2/2통과했다. 길이 표식11가족과 프레임 보류4가족은 겹치지 않아15/60가족이 영향을 받았다. 언어별 라벨 일치·AI 의미 검증은 모델 정확도나 사람 정답이 아니다. 불명확 참고 판정은 KO R1/A2/C2, EN R2/A0/C0으로 적다.
+
+**120개는 학습·모델 평가·골든셋·최종2,400개에 쓰지 않는다.** 다음 전체 목표400그룹/1,200한영가족/2,400개와 DEV지원20가족·10그룹(언어×속성×상태), 원래 스타일·0.9/0.05/T1 기준을 유지한다. 첫40그룹의 새 임시 개념 설계를 진행하며, 전체 개념·혈통·짧은 한영 표현 가능성·길이 배정·분할 검증/고정 전에는 새 문장을 작성하지 않는다.
+
+후보 절차는 라벨을 보지 않는 입력 편집 검토1회와 보존 수정최대1회, 전체2,400개 입력 봉인, 새 언어별 첫 판정, 별도 프레임/QA이다. 편집은 AI 검토로 계획하며 원어민 사람 검증으로 부르지 않는다. 사람 기준·실사용 효용은 별도 증거가 필요하다. 새Fit0·누계23, 모델질의·실제앱변경0, 운영적격성미확인. 소스/공개CI는기존#179상태이다.
+
+재생성 가능한 소유Go빌드캐시274.23MiB만 정리했다. 원문·판정·모델·프로파일·증거 보존; 현재 소유캐시약227MiB이며 추론메모리측정과 다르다.
+
+[이슈 결과](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [검증된 한영 HF 집계](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014). 파일6개28,269바이트 전체바이트·SHA·태그`short-core-pilot-v0.1`검증 완료. 원문·개별판정·모델은 게시하지 않았다.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-natural-short2400-failure-history-start -->
 ## 자연스러운 짧은 댓글: Phase A 준비 실패
 
 A0 자료 검증을 통과하지 못해 학습 투입을 보류한다. v1/v2는 작성 완료이며, 한국어·영어 2,400행/1,200가족/400등록 그룹의 blind 첫 투표 2,400건과 의미 프레임 감사 1,200건을 봉인했다. TRAIN은 1,680행, DEV/CAL/TEST는 각 240행이다. 초기 투표·감사를 보존하고 보류 가족을 전체 분모에 포함한다.
@@ -19,10 +37,10 @@ TRAIN ≤16 코드 포인트 KO 167/168, EN 126/168과 EN 17–32 241/252가 실
 
 새 Fit 0회, 누계 23회, 모델 적격 false, 앱 변경 0회. 모델·프로파일과 보호 원문 접근 장벽을 유지한다. 공개 소스는 기존 PR #179와 같은 tree이며 새 소스/CI 결과를 주장하지 않는다. 공개 소스 검사기 사본+자체 가짜 fixture 검증은 사적 구조 검증이다.
 
-HF 계획 저장소 `JooYoon/riidolaya-development-natural-short-preparation-v0.1`, 태그 `natural-short-preparation-v0.1`, revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. 집계 문서만 준비했다. [Issue #155](https://github.com/teamswyg/laya-tools/issues/155)의 외부 검증 기록은 실제 게시 후에 완료한다.
+HF 실패 집계는 `JooYoon/riidolaya-development-natural-short-preparation-v0.1`에 게시하고 검증했다. 태그 `natural-short-preparation-v0.1`, revision `7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d`. 아래 이슈 결과에 원격 전체 바이트·SHA·태그 검증 기록이 있다.
 
 [검증된 HF 실패 집계](https://huggingface.co/datasets/JooYoon/riidolaya-development-natural-short-preparation-v0.1/tree/7d27ff32c4fdc00e102a265b993ea3d67c6ccd9d) · [이슈 결과](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6034757767). 파일6개43,809B 전체바이트·SHA·태그 확인 완료. 원문·개별 판정·모델은 게시하지 않았습니다.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-natural-short2400-failure-history-end -->
 
 ---
 
