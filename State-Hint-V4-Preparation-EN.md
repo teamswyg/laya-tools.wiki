@@ -3,53 +3,53 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Current: ① Review designs · IN PROGRESS**
+> **Current · ① Design review in progress**
+>
+> Individual checks cover all 400 scenarios. Overall composition and data splits remain under review; final message authoring has not started.
 
-**Next: review composition and splits using constraints for all 1,200 families**
-
-We are preparing a small Go model for ❓ response-request, 🛠️ progress-report and ✅ completion-report hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
+We are preparing a small Go model for **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
 ### Progress map at a glance
 
 ```mermaid
 flowchart TD
-    A["① Review designs<br/>IN PROGRESS"]
-    B["② Write messages<br/>WAITING"]
-    C["③ Validate data<br/>WAITING"]
-    D["④ Compare models<br/>WAITING"]
-    E["⑤ Check real use<br/>WAITING"]
-    A --> B --> C --> D --> E
-    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:18px;
-    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-dasharray:4 3,font-size:18px;
+    A["CURRENT · ① Review designs<br/>Review composition and data splits"]
+    B["NEXT · ② Write messages<br/>2,400 final Korean and English messages"]
+    C["LATER<br/>③ Validate data → ④ Compare models<br/>→ ⑤ Check real use"]
+    A -->|After design and split review passes| B
+    B --> C
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:20px;
+    classDef next fill:#eff6ff,stroke:#2563eb,color:#172554,stroke-width:2px,font-size:18px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a,stroke-dasharray:4 3,font-size:16px;
     class A current;
-    class B,C,D,E later;
+    class B next;
+    class C later;
 ```
 
-**Yellow solid border = in progress · gray dashed border = waiting.** Numbers show sequence. Each stage requires the preceding review to pass.
+Follow **CURRENT → NEXT → LATER**. Each stage must pass its review before the next begins.
 
-### Read the counts separately
+### Counts to check now
 
-| Scope | Current / target | Meaning |
-| --- | ---: | --- |
-| Provisional scenario designs | **400 / 400** | Tranche meaning/reference checks complete; full composition under review |
-| Final training messages | **0 / 2,400** | Actual messages in the new final dataset |
-| New training in this preparation | **0 runs** | Model comparison follows data validation |
-
-**400 counts scenario designs, not 400 trainable messages.** Each scenario has three related expression frames, each written in Korean and English: 400 × 3 × 2 = 2,400 messages. The earlier 120-message authoring pilot is excluded.
-
-### Checked, needs review and planned
-
-| Status | What has happened, or comes next? |
+| Scope | Current status |
 | --- | --- |
-| **Checked** | Tranche meaning and metadata checks for all 400 provisional designs |
-| **Needs review** | Revisit300 compact/100 general assumption; review1,200-family constraints and conservative relationship handling |
-| **Planned** | Review all 400 designs → write and validate 2,400 messages → compare models → check real use |
+| Provisional scenario designs | **400 individually checked** · full composition under review |
+| New final training messages | **0 / 2,400** |
+| New training in this preparation | **0 runs** |
+
+**Checked designs do not mean finished training data.** Actual application changes remain **0**; operational usefulness is unproven.
+
+<details>
+<summary>Conditions before authoring, and what the counts mean</summary>
+
+**Next review:** check composition and splits against meaning constraints for all 1,200 bilingual concept families. Handle uncertain relationships conservatively.
 
 **Before ② Write messages:** review and freeze all 400 designs for meaning, bilingual feasibility, common ancestry and splits. Different IDs and names can still represent variants of the same event, so relationships need review too.
 
-Whole-registry review **HOLDS wording and split freeze**. Priorities87 compact/306 general/7 uncertain are not actual length judgments. The300/100 assumption is unsupported; review family constraints without reducing any gate.
+Whole-registry review **HOLDS wording and split freeze**. Priorities of 87 compact / 306 general / 7 uncertain are not actual length judgments. The 300 compact / 100 general assumption is unsupported; review family constraints without reducing any gate.
 
-Actual application changes remain **0**; operational usefulness is unproven.
+**The 2,400-message target:** 400 scenarios × three related expression frames × Korean and English. The 400 designs are not trainable-message counts. The earlier 120-message authoring pilot is excluded from the new final dataset.
+
+</details>
 
 [Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6039957760) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->

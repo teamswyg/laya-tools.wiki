@@ -6,9 +6,15 @@
 - [Progress map · English](State-Hint-V4-Preparation-EN)
 - [처음 시작 · 한국어](Getting-Started-KO) · [Getting started · English](Getting-Started-EN)
 
-## 상세 안내와 이전 연구 / Guides and earlier research
+## 사용 안내 / Guides
 
 - [사용자 안내 / User guide](Home)
+- [전체 사용법 KO](https://github.com/teamswyg/laya-tools/blob/main/README.md) · [Full usage EN](https://github.com/teamswyg/laya-tools/blob/main/README.en.md)
+- [전체 연구 링크 / Research index](Research-Index-75)
+
+<details>
+<summary>이전 연구 안내 펼치기 / Earlier research</summary>
+
 - [실제 이어 학습 V3 · 한국어](State-Hints-V3-KO) · [Actual V3 training · English](State-Hints-V3-EN)
 - [진행·완료 보고·질문100건 결과 KO](Pilot100-Results-KO) · [100-case results EN](Pilot100-Results-EN)
 - [라벨·이모지·상태 힌트 KO](State-Hints-KO) · [Content/state hints EN](State-Hints-EN)
@@ -30,3 +36,5 @@
 - [시점별 기록 원문 / Chronological history](Research-History-75)
 - [전체 연구 링크 / Full research index](Research-Index-75)
 - [문서 목록 / Documentation](https://github.com/teamswyg/laya-tools/blob/main/docs/README.md)
+
+</details>

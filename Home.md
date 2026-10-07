@@ -2,7 +2,7 @@
 
 ## 진행 지도 / Progress map
 
-현재 위치와 다음 작업을 보려면 [한눈에 보는 지도 · 한국어](State-Hint-V4-Preparation-KO#한눈에-보는-진행-지도) 또는 [Progress map · English](State-Hint-V4-Preparation-EN#progress-map-at-a-glance)를 먼저 보세요.
+현재 위치와 다음 작업을 보려면 [진행 상황과 지도 · 한국어](State-Hint-V4-Preparation-KO#지금-어디까지-왔나요) 또는 [Status and map · English](State-Hint-V4-Preparation-EN#where-are-we-now)를 먼저 보세요.
 
 | 목적 / Goal | 한국어 | English |
 | --- | --- | --- |
