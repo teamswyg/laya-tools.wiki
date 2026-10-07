@@ -31,17 +31,17 @@ flowchart TD
 
 | 구분 | 현재 / 목표 | 뜻 |
 | --- | ---: | --- |
-| 임시 상황 설계 | **160 / 400개** | 설계의 이름·참조·수정 기록 점검까지 완료 |
+| 임시 상황 설계 | **200 / 400개** | 설계의 이름·참조·수정 기록 점검까지 완료 |
 | 최종 학습 문장 | **0 / 2,400개** | 새 최종 자료의 실제 문장 수 |
 | 이번 준비의 새 학습 | **0회** | 자료 검증을 통과한 뒤 학습 비교 예정 |
 
-**160개는 상황 설계 수이며, 학습 가능한 문장 160개라는 뜻이 아닙니다.** 최종 설계는 상황마다 관련 표현 틀 3개를 준비하고, 각 틀을 한국어·영어로 작성합니다: 400 × 3 × 2 = 2,400개. 이전의 120문장 작성 시험은 이 수에 넣지 않습니다.
+**200개는 상황 설계 수이며, 학습 가능한 문장 200개라는 뜻이 아닙니다.** 최종 설계는 상황마다 관련 표현 틀 3개를 준비하고, 각 틀을 한국어·영어로 작성합니다: 400 × 3 × 2 = 2,400개. 이전의 120문장 작성 시험은 이 수에 넣지 않습니다.
 
 ### 완료·검토 필요·예정 구분
 
 | 상태 | 무엇을 했거나 할까요? |
 | --- | --- |
-| **확인 완료** | 첫 160개 임시 설계의 메타데이터 점검 |
+| **확인 완료** | 첫 200개 임시 설계의 메타데이터 점검 |
 | **검토 필요** | 다음 40개 독립 검토, 짧은 한영 표현 가능성, 사례 사이 관계 |
 | **예정** | 전체 400개 설계 검토 → 2,400문장 작성·검증 → 모델 비교 → 실사용 확인 |
 
@@ -49,7 +49,7 @@ flowchart TD
 
 현재 실제 앱 변경은 **0회**이며 실사용 품질은 미확인입니다.
 
-[최신 검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037895940) · [공개 집계 자료](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/add624c18902c5c431b05c4ee589db54d9f13822/followups/recruitment160-v0.1) · [English](State-Hint-V4-Preparation-EN)
+[최신 검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6038008486) · [HF 집계 · 160개 시점](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/add624c18902c5c431b05c4ee589db54d9f13822/followups/recruitment160-v0.1) · [English](State-Hint-V4-Preparation-EN)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>120개 설계의 상세 검증 기록</summary>
