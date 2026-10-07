@@ -3,9 +3,9 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-> **Current · ① Design review in progress**
+> **Current · ② Message authoring in progress**
 >
-> Individual checks cover all 400 scenarios. Overall composition and data splits remain under review; final message authoring has not started.
+> Composition, splits and all 2,400 authoring instructions are checked and frozen. Input-only bilingual drafting has started for the first 40 scenarios; whole-data validation and training remain ahead.
 
 We are preparing a small Go model for **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints in development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
 
@@ -19,10 +19,10 @@ config:
     rankSpacing: 30
 ---
 flowchart TD
-    A["CURRENT · ① Review designs<br/>Review composition and data splits"]
-    B["NEXT · ② Write messages<br/>2,400 final Korean and English messages"]
-    C["LATER<br/>③ Validate data → ④ Compare models<br/>→ ⑤ Check real use"]
-    A -->|After design and split review passes| B
+    A["CURRENT · ② Write messages<br/>Draft Korean and English for first 40 groups"]
+    B["NEXT · ③ Validate data<br/>Meaning, length and references for all 2,400"]
+    C["LATER<br/>④ Compare models → ⑤ Check real use"]
+    A -->|After all drafting, editing and input seal| B
     B --> C
     classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:3px,font-size:20px;
     classDef next fill:#eff6ff,stroke:#2563eb,color:#172554,stroke-width:2px,font-size:18px;
@@ -38,26 +38,26 @@ Follow **CURRENT → NEXT → LATER**. Each stage must pass its review before th
 
 | Scope | Current status |
 | --- | --- |
-| Provisional scenario designs | **400 individually checked** · full composition under review |
-| New final training messages | **0 / 2,400** |
+| Provisional scenario designs | **400 designs and splits checked** · instructions frozen |
+| Sealed new final messages | **0 / 2,400** |
 | New training in this preparation | **0 runs** |
 
 **Checked designs do not mean finished training data.** Actual application changes remain **0**; operational usefulness is unproven.
 
 <details>
-<summary>Conditions before authoring, and what the counts mean</summary>
+<summary>Authoring and validation conditions, and what counts mean</summary>
 
-**Next review:** check composition and splits against meaning constraints for all 1,200 bilingual concept families. Handle uncertain relationships conservatively.
+**Checked:** independent readback covers all 400 designs / 1,200 bilingual-family metadata, frozen splits and instructions. Twelve uncertain relationship constraints stay conservatively within one split. Shared themes or writing scaffolds alone do not establish a common event.
 
-**Before ② Write messages:** review and freeze all 400 designs for meaning, bilingual feasibility, common ancestry and splits. Different IDs and names can still represent variants of the same event, so relationships need review too.
+**Before ③ Validate data:** finish all 2,400 drafts, one input-only bilingual editorial pass and at most one retained revision, then seal the complete inputs. Fresh locale-first references and separate meaning review follow. Training requires all actual meaning, naturalness, length and observed-support gates to pass. AI authorship and QA are not human gold.
 
-Whole-registry review **HOLDS wording and split freeze**. Priorities of 87 compact / 306 general / 7 uncertain are not actual length judgments. The 300 compact / 100 general assumption is unsupported; review family constraints without reducing any gate.
+**Do not change the frozen splits or length requests after seeing wording or labels.** The 87 compact / 306 general / 7 uncertain priorities are not length judgments. The unsupported 300/100 assumption is unused; actual meaning, length and support gates are unchanged. Ten SAME accepted bilingual general families must have BOTH messages at least 65 Unicode codepoints.
 
 **The 2,400-message target:** 400 scenarios × three related expression frames × Korean and English. The 400 designs are not trainable-message counts. The earlier 120-message authoring pilot is excluded from the new final dataset.
 
 </details>
 
-[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6039957760) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Latest verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6041006655) · [HF aggregates · 400-stage snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
