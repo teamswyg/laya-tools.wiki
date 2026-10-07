@@ -3,26 +3,41 @@
 <!-- statehint-wiki-current-start -->
 ## 현재 사용 관점과 실제 연구 상태 — 2026-10-07
 
-이 도구는 개발 댓글의 **진행·완료 보고·질문 힌트**를 낮은 비용으로 돕기 위한 연구입니다. 완료 보고는 문장 속 주장이고 실제 완료 증명이 아닙니다. 현재 실험 모델은 외부 개발 진단에서 영어 완료 지원이 부족하므로 자동 라벨·이모지·업무 상태 변경에 승격하지 않았습니다.
+목표는 개발 댓글의 **진행·완료 보고·질문 힌트**를 낮은 비용으로 돕는 것입니다. 완료 보고는 문장 속 주장이지 실제 완료 증명이 아닙니다. **운영 기본값은 OFF이며 실제 애플리케이션 쓰기는 모두0회입니다.** 학습 후보 중 사전 품질 기준을 통과해 현재 보정·최종시험 선택이나 승격에 들어간 모델은 없습니다.
 
-원본 **1,200개 사례·한영2,400행**을 완성했습니다. 학습840개·검증/보정/시험 각120개, 선언 관련그룹840개입니다. 연결된 그룹은 같은 분할에 유지하고 보류·판정·그룹 정정 이력을 보존합니다. 최초41개 평가의 ID 단서 가능성, 이후319개 임의 ID, 선택 담당의13개 비시험 작성과 AI 역할의 이력/상관 한계를 공개합니다. 사람 정답이나2,400개 독립 업무 관측은 아닙니다. 보정·최종시험은 선택/실험 실행기에 봉인돼 있습니다.
+원본 **1,200개 사례·한영2,400행**을 완성했습니다. 학습840개·검증/보정/시험 각120개, 선언 관련그룹840개입니다. 원본·보류·판정·그룹 정정 이력을 보존합니다. 최초41개 ID 단서 위험, 이후319개 임의 ID, 선택 담당의13개 비시험 작성과 AI 이력/상관 한계를 공개합니다. 사람 정답이나2,400개 독립 업무 관측은 아닙니다. 현재 보정·최종시험은 봉인돼 있습니다.
 
-| 실제 개발 비교 | 관측 결과와 한계 |
+| 실제 Go 학습 비교 |관측 결과와 한계 |
 |---|---|
-| V4 고정4조건 | 검증155–165/240,모두 지원 기준 미달; 최종시험 열지 않음 |
-| 특징확장2조건 | 기본176/240·확장179/240, 영어완료1개·0개로 미달 |
-| 완료대비2조건 | 증강 진단183/240이나 내부 완료정밀도96% 실패 |
-| 작은신경망2조건 | 내부322/354이나 완료35/37(94.59%) 실패; 영어진단완료1개 |
-| 스무딩2조건 | 내부14/14완료 정밀도지만 진단완료0개; 정밀도는 미정 |
-| 개발댓글도메인4조건 | 선형171→181,MLP178→185/240 진단개선; 영어완료 최대1개로 전부 미달 |
+| V4 고정4조건 |검증155–165/240, 모두 지원 기준 미달 |
+| 특징확장2조건 |기본176/240·확장179/240, 영어 완료1개·0개로 미달 |
+| 완료대비2조건 |증강 진단183/240이나 내부 완료정밀도96% 실패 |
+| 작은 신경망2조건 |내부322/354이나 완료35/37 실패; 영어 진단 완료1개 |
+| 스무딩2조건 |내부 완료14/14지만 진단 완료 제안0개, 정밀도 미정 |
+| 개발 댓글 도메인4조건 |선형171→181,MLP178→185/240 진단; 영어 완료 지지 최대1개로 전부 미달 |
+| Laya 동결 특징의 공유 Go head1조건 |내부118/354·진단92/240, 두 자료 gated 제안0개로 정밀도 미정 |
 
-총16개 실제 학습이며0.9/0.05와 지원·정밀도·비용 기준은 낮추지 않았습니다. 수초·약17–26MiB의 한 번 전체 프로세스 RSS 관측과65,728/131,872B 모델 파일 크기를 구분합니다. GPU·최종시험·운영변경은0회입니다. 표시 몇 건의100%는 운영정밀도나 개선성공을 뜻하지 않습니다. 원문 없는 [최신 결과](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6027850566)에서 실패와 PDCA를 읽을 수 있습니다.
+**학습 연구7개·실제 fit 조건17개**이며 confidence.9/margin.05와 지원·정밀도·비용 기준을 낮추지 않았습니다. 이전 내부 연구 선택도 사전 품질 실패를 덮지 않습니다. 공유 probe는 teacher 예측이 아닌 원본 AI 검토 라벨을 쓰며 사람 정답이나 backbone 학습은 아닙니다. 소스 [PR171](https://github.com/teamswyg/laya-tools/pull/171)·[PR172](https://github.com/teamswyg/laya-tools/pull/172)·[PR173](https://github.com/teamswyg/laya-tools/pull/173)은 모두 CI 통과 후 봇 병합됐습니다. 코드 CI와 모델 적격성은 별개입니다. [최신 안전 집계 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6029182397)을 참고하세요.
 
-연구 모델은 Git에 두지 않고 HF에 게시했습니다. [특징비교](https://huggingface.co/JooYoon/riidolaya-statehint-feature-ablation-v0.1-development/tree/8b67ad8b8cec1e82d66a077163cf45642f0b7217)·[완료대비](https://huggingface.co/JooYoon/riidolaya-statehint-completion-contrast-v0.1-development/tree/5c002f11f0f14faad9f6daaaf2873695c3b7ac30)·[신경망](https://huggingface.co/JooYoon/riidolaya-statehint-capacity-v0.1-development/tree/74c58fec8aeb5e18709dff9e3f55f1d16f371bfd)·[스무딩](https://huggingface.co/JooYoon/riidolaya-statehint-label-smoothing-v0.1-development/tree/00be12b7dd90c8a6d26bcb587c5ea858b76d53f5)의 모든 파일을 불변 커밋에서 다시 받아 바이트·SHA·목록을 대조하고 태그를 고정했습니다. 모두 연구용이며 승격되지 않았습니다.
+게시된 [공유 probe](https://huggingface.co/JooYoon/riidolaya-statehint-laya-shared-probe-v0.1-development/tree/9bf5aa8de6d238883a2704a95d27a68709b60878)의 태그는 `laya-shared-probe-v0.1`이며4,320바이트 RSP 특징 head입니다. Go 캐시 특징 fit/평가 단계는1.72초·최대 RSS24,182,784바이트였습니다. 새로운 문장은 큰 동결 Laya encoder가 여전히 필요합니다. 특징 추출은 MPS1,680회·전체 명령128.79초·최대 RSS2,976,038,912바이트였습니다. 작은 파일이나 Go 단계 메모리가 새로운 문장의 저메모리 추론 또는 serving SLA를 입증하지 않습니다.
 
-사람/에이전트의 사용 인터페이스는 Go1.27.1과 명시적인 파일/해시입니다. v2 선형은statehintwide, v3 신경망은statehintmlp 전용 로더를 쓰며 기존v1 riidolaya CLI에 자동 선택하지 않습니다. 각각 HF 한영 카드의 예제를 참고하세요. [개발댓글 실행기 PR171](https://github.com/teamswyg/laya-tools/pull/171)의 CI는 진행 중이며 이후 연구 패키지를 별도 게시합니다. 실제 업무 원문·인증정보·봉인 평가 문장·raw프로파일은 공개 기록에 없습니다.
+별도 [동결 Laya 참고 보고서 dataset](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-laya-reference-v0.1-development/tree/d39d47f14c54e9b2a13f1ffde8cb50c3a6029551)의 태그는 `laya-reference-v0.1`입니다. 실제 MPS240회·전체 명령24.24초·최대 RSS2,887,172,096바이트, base89/240·게시 delta88/240이며 한글 gated 제안이 없었습니다. 적격 teacher를 확보하지 못했고 공식 적격성은 미평가였습니다. 이전 temperature/instruction도 다릅니다. 자원 관측의 범위가 달라 조건을 맞춘 속도·메모리 비교가 아니며, 표본 MPS 할당은 RSS와 겹치고 더할 수 있는 순간 peak가 아닙니다.
 
-이 연구는 Go 선형/작은MLP의 지도학습이며 Laya·LoRA·3진학습 결과와 분리합니다. [laya.tools](https://laya.tools/)의 선행 프로젝트에 감사를 표하고, 로컬 Laya 비교와 라이선스·자원 분석은 별도 근거로 다룹니다. 아래는 이전 준비 상태의 보존 기록입니다.
+이전 불변 연구 릴리스도 보존합니다. [개발 댓글 도메인](https://huggingface.co/JooYoon/riidolaya-statehint-dev-comment-domain-v0.1-development/tree/3089e05d2066ec61c548e7b205573f9e9c372369)·[특징비교](https://huggingface.co/JooYoon/riidolaya-statehint-feature-ablation-v0.1-development/tree/8b67ad8b8cec1e82d66a077163cf45642f0b7217)·[완료대비](https://huggingface.co/JooYoon/riidolaya-statehint-completion-contrast-v0.1-development/tree/5c002f11f0f14faad9f6daaaf2873695c3b7ac30)·[신경망](https://huggingface.co/JooYoon/riidolaya-statehint-capacity-v0.1-development/tree/74c58fec8aeb5e18709dff9e3f55f1d16f371bfd)·[스무딩](https://huggingface.co/JooYoon/riidolaya-statehint-label-smoothing-v0.1-development/tree/00be12b7dd90c8a6d26bcb587c5ea858b76d53f5)의 한영 Go1.27.1 예제와 전용 로더를 사용합니다. 기존 v1 CLI/SDK가 모델을 자동 선택하지 않습니다. 공유 RSP 로더는 문장이 아닌 동결 특징 벡터를 받습니다. 모델·보고서 자료는 HF에 두며 Git에 바이너리를 넣지 않습니다.
+
+### 새로 허용된 비공개 실제 관측: 댓글 두 개
+
+이전의 댓글0개 기록은 본문 관측도0개였다는 뜻이 아닙니다. 당시 본문 관측54개가 있었습니다. 새로 허용된 실행에서는 **실제 댓글2개**를 처리했고 개인 자료로 학습하지 않았습니다. AI 참고 판정은 검토자가 모델 출력을 보기 전에 완료했습니다. 명시적인 질문은 없었으며 하나는 답변 요청 여부가 불명확한 리마인더, 다른 하나는 출처가 붙고 완료를 조심스럽게 표현한 배포·확인 보고였습니다. 어느 것도 실제 태스크 완료를 검증하지 않았습니다. 고정 부모 v0.2는 리마인더 성격의 댓글을 confidence 0.9091의 `completion_report`, 조심스러운 보고를 0.5282의 `progress`로 분류했습니다. 주된 의도 판정2개 모두 AI 참고와 달랐습니다. 비학습 literal/event assertion 필터는 후보0개였습니다. 사람 정답은 없으며 표본2개로 정확도·정밀도를 추정하거나 필터 안전성을 증명하지 않습니다.
+
+| 시간·자원 관측 |범위 |
+|---|---|
+| Literal/event shadow 내부.330042ms |댓글2개 처리 관측 |
+| Shadow 전체.01초·최대 RSS5,898,240바이트 |Shadow 명령 전체 |
+| 부모 전체.41초·최대 RSS12,517,376바이트 |시작 비용을 포함한 부모 명령 전체 |
+
+단일 실행 관측으로 정상상태 추론 SLA나 속도 향상을 보장하지 않습니다. [PR174](https://github.com/teamswyg/laya-tools/pull/174)는 Linux 통과·macOS race 검사 진행 중으로 전체 CI 통과나 병합을 주장하지 않습니다. 모델·Fit·확률이 없는 소스 전용 비학습 assertion shadow입니다. 학습된 의미 힌트와 구분합니다. 실제 라벨·이모지·주석·업무 상태 쓰기는0회입니다. 실제 이름·원문·ID·URL·개인 경로·raw profile은 공개 기록에 없습니다.
+
+이전 대부분의 fit은 standalone Go 선형/MLP 지도학습이며 공유 probe는 동결 Laya 표현 위의 Go head를 학습합니다. LoRA·3진·backbone tuning을 주장하지 않습니다. [laya.tools](https://laya.tools/)의 선행 프로젝트에 감사하며 라이선스·출처·한계를 명시합니다. 아래 이전 준비 기록은 그대로입니다.
 <!-- statehint-wiki-current-end -->
 
 ## 이전 준비 버전 005 — 2026-10-07

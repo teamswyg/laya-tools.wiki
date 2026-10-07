@@ -3,26 +3,41 @@
 <!-- statehint-wiki-current-start -->
 ## Current usage and actual research status — 2026-10-07
 
-The target is inexpensive **progress, completion-report and question hints** for development comments. A completion report is a textual claim, not verified work. Current experimental models lack English completion support on exposed external diagnostics; no automatic label, emoji or task-state promotion occurred.
+The target is inexpensive **progress, completion-report and question hints** for development comments. A completion report is a textual claim, not verified work. **Production defaults remain OFF and all actual application writes remain 0.** No learned candidate has passed the prospective quality gates or entered current calibration/final-test selection or promotion.
 
-The full original **1,200-family/2,400-row** corpus is complete:840 train and120 each validation/calibration/test,840 declared connected groups. Preserve originals, holds, votes and explicit group-only corrections. Disclose first41 ID-cue risk, later319 opaque IDs, selecting-role authorship of13 non-test cases and correlated AI history. These are not human gold or2,400 independent product observations. Calibration/final test remain sealed to study selection/execution.
+The full original **1,200-family/2,400-row** corpus is complete: 840 train and 120 each validation/calibration/test, 840 declared connected groups. Originals, holds, votes and group-only corrections remain preserved. Disclose the first 41 ID-cue risk, later 319 opaque IDs, selecting-role authorship of 13 non-test cases and correlated AI history. These are not human gold or 2,400 independent product observations. Current calibration/final test remain sealed.
 
-| Actual development study | Observation and limit |
+| Actual learned Go study | Observation and limit |
 |---|---|
-| Four fixed V4 arms |155–165/240 validation correct, all insufficient support; final test unopened |
-| Two feature arms |176/240 Simple,179/240 Contextual; English completion1/0, unqualified |
-| Two completion-supervision arms |Augmentation183/240 diagnostic, but internal completion precision.96 fails |
-| Two capacity arms |MLP322/354 internal but35/37 completion precision fails; English diagnostic support1 |
-| Two smoothing arms |Internal C14/14 precision, but diagnostic Cproposals0/undefined precision |
-| Four domain arms |Diagnostic linear171→181,MLP178→185/240; English Csupport≤1, all unqualified |
+| Four fixed V4 arms | 155–165/240 validation correct; all insufficient support |
+| Two feature arms | 176/240 Simple, 179/240 Contextual; English completion 1/0, unqualified |
+| Two completion-supervision arms |Augmentation 183/240 diagnostic; internal completion precision .96 fails |
+| Two capacity arms |MLP 322/354 internal; 35/37 completion precision fails; English diagnostic support 1 |
+| Two smoothing arms |Internal C 14/14; diagnostic completion proposals 0 and undefined precision |
+| Four domain arms |Linear 171→181,MLP 178→185/240 diagnostic; English completion support≤1, all unqualified |
+| One supervised shared Laya-feature Go head |118/354 internal, 92/240 diagnostic; gated proposals 0 in both, precision undefined |
 
-Six studies/16 actual fits preserve confidence.9/margin.05 and all support/precision/cost requirements. Single whole-run observations of seconds/~17–26MiB peak process RSS differ from65,728/131,872-byte artifact sizes. GPU/final-test/operational mutations0. Perfect precision among few proposals does not establish deployment quality. Read preserved failures and PDCA in the [latest results](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6027850566).
+**Seven learned Go studies / 17 actual fit arms** retain confidence .9 / margin .05 and all support/precision/cost requirements. Earlier internal research choices do not override prospective quality failures. The shared probe uses original AI-reviewed labels, not teacher pseudo-labels or human gold; it performs no backbone fit. Source [PR171](https://github.com/teamswyg/laya-tools/pull/171), [PR172](https://github.com/teamswyg/laya-tools/pull/172) and [PR173](https://github.com/teamswyg/laya-tools/pull/173) all passed CI and were bot-merged. Code CI is separate from model qualification. Read the [latest safe aggregate record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6029182397).
 
-Research weights live on HF, not Git: [features](https://huggingface.co/JooYoon/riidolaya-statehint-feature-ablation-v0.1-development/tree/8b67ad8b8cec1e82d66a077163cf45642f0b7217), [completion contrast](https://huggingface.co/JooYoon/riidolaya-statehint-completion-contrast-v0.1-development/tree/5c002f11f0f14faad9f6daaaf2873695c3b7ac30), [capacity](https://huggingface.co/JooYoon/riidolaya-statehint-capacity-v0.1-development/tree/74c58fec8aeb5e18709dff9e3f55f1d16f371bfd) and [smoothing](https://huggingface.co/JooYoon/riidolaya-statehint-label-smoothing-v0.1-development/tree/00be12b7dd90c8a6d26bcb587c5ea858b76d53f5). Every file was redownloaded at immutable commits and byte/SHA/inventory matched, with fixedtags. All remain research-only and unpromoted.
+The published [shared probe](https://huggingface.co/JooYoon/riidolaya-statehint-laya-shared-probe-v0.1-development/tree/9bf5aa8de6d238883a2704a95d27a68709b60878), tag `laya-shared-probe-v0.1`, contains a 4,320-byte RSP feature head. Its Go cached-feature fit/evaluation phase took 1.72 s with peak RSS 24,182,784 bytes. Fresh prose still requires the large frozen Laya encoder; extraction made 1,680 MPS calls, with whole-command 128.79 s and peak RSS 2,976,038,912 bytes. Small head size/Go-phase RSS do not establish low-memory novel-text inference or a serving SLA.
 
-People/agents use Go1.27.1 with explicit local inputs and SHA pins. V2 linear requiresstatehintwide; V3 MLP requiresstatehintmlp and is not automatically selected by the v1 riidolaya CLI/SDK. Follow the bilingual HF examples. [Domain PR171](https://github.com/teamswyg/laya-tools/pull/171) CI is running before its separate research release. No private task prose/auth, sealed evaluation sentences or raw profiles are public.
+The separate [frozen Laya reference report dataset](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-laya-reference-v0.1-development/tree/d39d47f14c54e9b2a13f1ffde8cb50c3a6029551), tag `laya-reference-v0.1`, preserves 240 actual MPS calls: whole-command 24.24 s, peak RSS 2,887,172,096 bytes. Base 89/240 and published delta 88/240 had no Korean gated proposals; no qualified teacher was established and formal eligibility was unassessed. Historical temperatures/instructions differ. These resource scopes are not a matched speed/memory comparison; sampled MPS allocation overlaps RSS and is not an additive transient peak.
 
-Go linear/MLP supervised experiments are distinct from Laya/LoRA/ternary tuning. Shout-out to [laya.tools](https://laya.tools/); cached Laya representations, provenance/licenses and resource costs are examined separately. The earlier preparation snapshots below remain historical.
+Earlier immutable research releases remain available: [dev-comment domain](https://huggingface.co/JooYoon/riidolaya-statehint-dev-comment-domain-v0.1-development/tree/3089e05d2066ec61c548e7b205573f9e9c372369), [features](https://huggingface.co/JooYoon/riidolaya-statehint-feature-ablation-v0.1-development/tree/8b67ad8b8cec1e82d66a077163cf45642f0b7217), [completion contrast](https://huggingface.co/JooYoon/riidolaya-statehint-completion-contrast-v0.1-development/tree/5c002f11f0f14faad9f6daaaf2873695c3b7ac30), [capacity](https://huggingface.co/JooYoon/riidolaya-statehint-capacity-v0.1-development/tree/74c58fec8aeb5e18709dff9e3f55f1d16f371bfd) and [smoothing](https://huggingface.co/JooYoon/riidolaya-statehint-label-smoothing-v0.1-development/tree/00be12b7dd90c8a6d26bcb587c5ea858b76d53f5). Follow their bilingual Go 1.27.1 examples and typed loaders; no model is automatically selected by the v1 CLI/SDK. The shared RSP loader consumes frozen feature vectors, not text. Models and report assets live on HF, not as binaries in Git.
+
+### New authorized private live observation: two comments
+
+The historical zero-comment snapshot did not mean zero body observations: 54 body observations already existed. A new authorized trial processed **two real comments** without training on private data. AI reference judgments were completed before the reviewer saw model outputs: neither comment contained an explicit question; one was a reminder with an unresolved response-request intent, and the other an attributed deployment/verification report with hedged completion. Neither verified task completion. The pinned parent v0.2 output `completion_report` at confidence 0.9091 for the reminder-like comment and `progress` at 0.5282 for the hedged report. Both primary-intent predictions disagreed with the AI reference. The unlearned literal/event assertion filter produced 0 candidates. There is no human gold, and a sample of 2 is not an accuracy/precision estimate or proof of filter safety.
+
+| Timing/resource observation |Scope |
+|---|---|
+| Literal/event shadow internal 0.330042 ms |Two-comment processing observation |
+| Shadow whole 0.01 s; peak RSS 5,898,240 bytes |Whole shadow command |
+| Parent whole 0.41 s; peak RSS 12,517,376 bytes |Whole parent command, including startup |
+
+These are one-run observations, not steady inference SLAs or a guaranteed speedup. [PR174](https://github.com/teamswyg/laya-tools/pull/174) is still in CI: Linux passed and macOS race testing is in progress; no overall pass or merge is claimed. It is a source-only unlearned assertion shadow, with no model, Fit or probabilities. It remains distinct from learned semantic hints. No labels, emoji, annotations or task states were actually written. Real names, texts, IDs, URLs, private paths and raw profiles are absent from this public record.
+
+Most prior fits are standalone Go linear/MLP supervision; the shared probe trains a Go head on frozen Laya representations. No LoRA, ternary or backbone tuning is claimed. Shout-out to [laya.tools](https://laya.tools/); model licenses, provenance and limitations remain explicit. The previous preparation records below are unchanged.
 <!-- statehint-wiki-current-end -->
 
 ## Previous preparation preview005 — 2026-10-07
