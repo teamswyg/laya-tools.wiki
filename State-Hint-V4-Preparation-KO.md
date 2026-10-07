@@ -1,6 +1,54 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+## 지금 어디까지 왔나요?
+
+**지금은 학습 자료를 설계하는 단계입니다.** 최종 목표는 개발 상황 400개, 한국어·영어 문장 2,400개입니다. 첫 40개 상황은 임시 설계와 예비 검토를 마쳤고, 짧게 표현할 수 있는지와 상황 사이의 중복을 확인하고 있습니다.
+
+### 한눈에 보는 진행 지도
+
+```mermaid
+flowchart TD
+    A["현재 · 상황 설계<br/>40 / 400개 · 임시 설계"]
+    B["예정 · 문장 작성<br/>한국어·영어 2,400개"]
+    C["예정 · 자료 검증<br/>의미 · 길이 · 판정 확인"]
+    D["검증 통과 후 · 모델 학습<br/>같은 조건으로 비교"]
+    E["미완료 · 실제 사용 확인<br/>표시가 도움이 되는지 검증"]
+    A --> B --> C --> D --> E
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    class A current;
+    class B,C,D,E later;
+```
+
+**읽는 방법:** 화살표는 앞으로 진행할 순서입니다. `현재`라고 표시한 단계만 진행 중이며, 아래 단계가 완료됐다는 뜻은 아닙니다. 색을 보지 않아도 글자로 상태를 구분할 수 있습니다.
+
+### 핵심 상태
+
+| 알고 싶은 것 | 현재 상태 |
+| --- | --- |
+| 무엇을 만들까요? | 개발 댓글의 ❓ 답변 요청 · 🛠️ 진행 보고 · ✅ 완료 보고 힌트 |
+| 상황 설계는 얼마나 됐나요? | 400개 중 첫 40개 임시 설계. 전체 등록·검증은 미완료 |
+| 새 학습 문장은 있나요? | 0개. 기존 120개 작성 시험은 최종 2,400개에 합산하지 않음 |
+| 120개 시험은 어땠나요? | 사전에 정한 짧은 길이 조건 충족, 의미 검토는 60쌍 중 56쌍 통과·4쌍 보류. 시험 실패로 보존 |
+| 이번에 모델을 학습했나요? | 추가 학습 0회. 세 가지 주장 모델 연구의 기존 누계 23회 |
+| 실제 뤼이도 상태를 바꾸나요? | 실제 앱 변경 0회. 실사용 품질은 아직 미확인 |
+
+여기서 **상황**은 같은 개발 사건을 다루는 묶음, **한영 쌍**은 뜻을 맞춘 한국어·영어 문장 두 개입니다. `완료 보고`는 문장에 담긴 주장입니다. 실제 작업이 끝났다는 판정은 아닙니다.
+
+### 다음에 할 일
+
+1. 첫 40개 상황의 짧은 한영 표현 가능성과 중복을 검토합니다.
+2. 나머지 360개 상황을 설계하고 전체 모집 기준을 고정합니다.
+3. 그 뒤에 문장 작성·검토·자료 검증으로 넘어갑니다. 기준을 충족한 자료만 학습에 사용합니다.
+
+[실험 결과와 실패 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [첫 40개 설계 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035521871) · [공개 집계 자료](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014) · [English](State-Hint-V4-Preparation-EN)
+<!-- statehint-wiki-current-end -->
+
+<details>
+<summary>상세 수치·검증 기록 보기</summary>
+
+<!-- statehint-detail-snapshot-start -->
 ## 현재: 짧은 작성 방식 시험 120개 실패, 새 전체 모집 설계 진행
 
 120개/60한영가족/20그룹 입력·언어별 첫 판정·프레임 검증을 봉인했다. Go 결합 검증은 핀·구조·순서·근거360/360·정규화 중복0을 확인했다. **의미 프레임56/60 통과·4쌍 보류이므로 사전 전체 통과 조건 실패**이다(주장 의미1·자연스러움3). 모든 입력·보류·불일치를 보존했고 결과에 맞춰 수정하지 않았다.
@@ -14,7 +62,13 @@
 재생성 가능한 소유Go빌드캐시274.23MiB만 정리했다. 원문·판정·모델·프로파일·증거 보존; 현재 소유캐시약227MiB이며 추론메모리측정과 다르다.
 
 [이슈 결과](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [검증된 한영 HF 집계](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014). 파일6개28,269바이트 전체바이트·SHA·태그`short-core-pilot-v0.1`검증 완료. 원문·개별판정·모델은 게시하지 않았다.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-detail-snapshot-end -->
+
+</details>
+
+<details>
+<summary>이전 연구 기록 보기</summary>
+
 
 ---
 
@@ -306,3 +360,5 @@ Go1.27.1과 검증된 깨끗한 소스 commit을 사용합니다. `--check`는 �
 이 페이지는 V4 준비 상태를 추가하는 안내입니다. 기존 Wiki의 측정값·실패·당시 상태는 고치거나 덮어쓰지 않습니다. [이전 V3 기록](https://github.com/teamswyg/laya-tools/wiki/State-Hints-V3-KO)과 [시점별 연구 기록](https://github.com/teamswyg/laya-tools/wiki/Research-History-75)을 그대로 보존합니다.
 
 [English](State-Hint-V4-Preparation-EN)
+
+</details>

@@ -1,5 +1,13 @@
 # laya-tools
 
+## 먼저 보기 / Start here
+
+- [진행 지도 · 한국어](State-Hint-V4-Preparation-KO)
+- [Progress map · English](State-Hint-V4-Preparation-EN)
+- [처음 시작 · 한국어](Getting-Started-KO) · [Getting started · English](Getting-Started-EN)
+
+## 상세 안내와 이전 연구 / Guides and earlier research
+
 - [사용자 안내 / User guide](Home)
 - [실제 이어 학습 V3 · 한국어](State-Hints-V3-KO) · [Actual V3 training · English](State-Hints-V3-EN)
 - [진행·완료 보고·질문100건 결과 KO](Pilot100-Results-KO) · [100-case results EN](Pilot100-Results-EN)

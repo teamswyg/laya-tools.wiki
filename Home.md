@@ -1,5 +1,21 @@
 # laya-tools · User Guide / 사용자 안내
 
+## 진행 지도 / Progress map
+
+현재 위치와 다음 작업을 보려면 [한눈에 보는 지도 · 한국어](State-Hint-V4-Preparation-KO#한눈에-보는-진행-지도) 또는 [Progress map · English](State-Hint-V4-Preparation-EN#progress-map-at-a-glance)를 먼저 보세요.
+
+| 목적 / Goal | 한국어 | English |
+| --- | --- | --- |
+| 현재 단계와 다음 작업 / Current stage and next steps | [진행 지도](State-Hint-V4-Preparation-KO) | [Progress map](State-Hint-V4-Preparation-EN) |
+| 도구를 직접 시험하기 / Try the tool | [처음 시작하기](Getting-Started-KO) | [Getting started](Getting-Started-EN) |
+| 이전 측정과 연구 / Earlier measurements and research | [전체 기록](Research-Index-75) | [Research index](Research-Index-75) |
+
+아래는 이전 시점의 안내 원문입니다. 당시의 “현재”와 숫자를 최신 진행 상태로 읽지 않도록 접어 두었습니다. / The original guide below preserves earlier snapshots; its “current” labels and counts refer to those stages.
+
+<details>
+<summary>이전 사용자 안내 전체 / Full earlier user guide</summary>
+
+
 **현재 목표: 개발 진행·완료 보고·질문 힌트 / Current target: development progress, completion-report and question hints.**
 
 [V4 준비·사용 안내 한국어](State-Hint-V4-Preparation-KO) · [V4 preparation and usage English](State-Hint-V4-Preparation-EN): 작은 Go 모델과 별도 학습 실행기를 준비합니다. 원본 후보108사건/216행 중 AI 검토 후95사건/190행을 남겼으며 전체1200사건/2400행과 실제 새 학습은 아직 미완성입니다. 아래 이전 연구 기록은 당시 상태로 보존합니다. / Original108scenarios/216rows yielded95AI-reviewed families/190train rows; full1200/2400 data and actual new fitting remain pending. Historical research entries below are retained at their original scope.
@@ -157,3 +173,5 @@ This pilot used the existing 32,792-byte FP32 feature scorer, without a Laya enc
 [준비 비용 해석 정정·다음 실험 / Interpretation correction and next experiment](https://github.com/teamswyg/laya-tools/blob/0964da7354ff3434abbdeaaac0afd479b0661588/experiments/short-claim/next-cohort-chi-audit/cost-pilot/INTERPRETATION.ko-en.md): 초기 SUMMARY의 준비 비용 감소 표현을 미측정으로 정정했습니다. 수치·원본 관측·봉인 계획은 그대로입니다. [PR145](https://github.com/teamswyg/laya-tools/pull/145)의 [전체 CI](https://github.com/teamswyg/laya-tools/actions/runs/37195066147)가 통과했고 봇이 동일 트리3ba8eb6f로 병합했습니다. / The initial setup-reuse sentence is corrected to unmeasured; all numeric fields, observations and sealed protocol remain unchanged. PR145 passed required CI and was bot-merged with identical trees at3ba8eb6f.
 
 [HF 최종 공개 기록11파일](https://huggingface.co/JooYoon/riidolaya-shortclaim-data-effect-failed-79/tree/e2708a9c2ea3c7fa8e8535d4b6d6b80d72bff5e6/followups/chi-cost144-899fb15)에 정정·CI·계보 증거3파일을 추가하고 완전 읽기 대조했습니다. 앞선47파일·가중치는 불변입니다. Chi 초기와 두 Armon 버전의 보조 함수 본문4개가 일치하지만 실제 복사 predecessor와 전체 범위는 미해결입니다. 학습 편입은 없습니다. / Three additive clarification, CI and lineage files were read back completely; all47 prior files and weights are unchanged. Four helper bodies match ChiInit and two Armon versions, leaving the unique copying predecessor and full extent unresolved. No training admission.
+
+</details>

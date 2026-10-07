@@ -1,6 +1,54 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+## Where are we now?
+
+**We are designing the training data.** The full target is 400 development scenarios and 2,400 Korean/English messages. The first 40 scenarios have provisional designs and preliminary review. We are checking whether they can be expressed briefly and whether scenarios overlap.
+
+### Progress map at a glance
+
+```mermaid
+flowchart TD
+    A["CURRENT · Design scenarios<br/>40 / 400 · Provisional"]
+    B["PLANNED · Write messages<br/>2,400 Korean/English messages"]
+    C["PLANNED · Validate data<br/>Meaning · Length · References"]
+    D["AFTER DATA PASSES · Train models<br/>Compare under the same conditions"]
+    E["NOT COMPLETE · Check real use<br/>Do the hints actually help?"]
+    A --> B --> C --> D --> E
+    classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:2px;
+    classDef later fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    class A current;
+    class B,C,D,E later;
+```
+
+**How to read it:** Arrows show the next steps. Only `CURRENT` is in progress; later boxes are not completed work. Written status labels make the map readable without relying on color.
+
+### Key status
+
+| What do you want to know? | Current status |
+| --- | --- |
+| What are we building? | ❓ Response-request · 🛠️ Progress-report · ✅ Completion-report hints for development comments |
+| How much scenario design is done? | First 40 of 400 provisional designs; full registration and review remain unfinished |
+| Are there new training messages? | 0. The 120-row authoring pilot is excluded from the final 2,400 |
+| How did the pilot go? | Predeclared short-length criteria passed; 56 of 60 pairs passed frame review, with 4 held. The failed pilot is preserved |
+| Did we train a model this round? | 0 new training runs; 23 earlier training runs in the three-claim study |
+| Does this change Riido task state? | 0 actual application changes; operational usefulness is still unproven |
+
+A **scenario** groups related messages about a development event. A **bilingual pair** contains one Korean and one English message with matching meaning. A completion report is a textual claim, not verification that the work is finished.
+
+### Next steps
+
+1. Check the first 40 scenarios for bilingual brevity and overlap.
+2. Design the remaining 360 and freeze the complete recruitment plan.
+3. Then write and review messages. Train only after the full data criteria pass.
+
+[Pilot results and failures](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [First-40 design record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035521871) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014) · [한국어](State-Hint-V4-Preparation-KO)
+<!-- statehint-wiki-current-end -->
+
+<details>
+<summary>Expand detailed counts and verification record</summary>
+
+<!-- statehint-detail-snapshot-start -->
 ## Current: 120-row short-core authoring pilot failed; full recruitment design underway
 
 All 120 inputs/60 bilingual families/20 groups, separate-locale first votes and frame verdicts are sealed. The Go join validates pins, structure, ordering, all 360 evidence records and zero normalized duplicates. **The fixed protocol fails at 56/60 accepted frames**: 1 assertion and 3 naturalness holds. All inputs, holds and disagreements remain; no result-driven rewrites occurred.
@@ -14,7 +62,13 @@ The next proposed procedure allows one label-blind input editorial pass and at m
 Only verified owned reproducible Go build caches released 274.23 MiB. Original data, votes, models, profiles and proofs remain; owned cache is now about 227 MiB. This is disk cleanup, not inference-memory measurement.
 
 [Issue result](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [Verified bilingual HF aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014). All 6 files / 28,269 bytes, full bytes/SHA and tag `short-core-pilot-v0.1` verified. No raw rows, per-item votes or models published.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-detail-snapshot-end -->
+
+</details>
+
+<details>
+<summary>Expand earlier research history</summary>
+
 
 ---
 
@@ -310,3 +364,5 @@ This page adds V4 preparation status while preserving existing Wiki context. Ear
 [한국어](State-Hint-V4-Preparation-KO)
 
 The public preparation dataset [preview001](https://huggingface.co/datasets/JooYoon/riidolaya-statehint-v4-preparation/tree/9afc5f509938094b4f258fcc77eb0f664a2dee3a) contains 190 train rows. All 11 files / 233373 bytes were reread at the pinned commit; all 10 explicit assets matched their original bytes and SHA-256. Tag v4-preparation-001 resolves to that same commit. This is not a model or a completed 2400-row training result.
+
+</details>
