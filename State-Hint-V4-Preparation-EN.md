@@ -1,9 +1,37 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37575092999) [![HF research](https://img.shields.io/badge/Hugging%20Face-semantic%20contrast%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba)
+
+## Current: first semantic-quality research improvement — 2026-10-07
+
+A tiny Go classifier assists with **development progress, completion-report and question hints**. Completion is a claim about identifiable development work, not proof that real work is complete. Ordinary program/runtime state alone is distinct from a work report. Application writes remain zero and production defaults remain OFF.
+
+There are **21 actual research Fits**. This study ran one fixed 40-epoch continuation, adding 2,120 updates from the original float parent, and compared it with the previously frozen equal-update float control. It retained 1,440 original synthetic training rows and substituted 240 new original contrasts. Independent roles authored, blindly reviewed and adjudicated 360 fresh evaluation rows; their body remained sealed until the candidate Fit completed.
+
+| Fresh AI-reference evaluation | Fixed control | Candidate |
+| --- | ---: | ---: |
+| Mean three-head CE, lower is better | 0.996490 | 0.860646 |
+| Korean unknown-target CE | 2.832803 | 2.279912 |
+| English unknown-target CE | 2.769224 | 2.111350 |
+| Gated-true false positives | 2 | 2 |
+| Korean completion correct/proposed | 19/20 | 13/14 |
+| English completion correct/proposed | 5/6 | 5/6 |
+
+The predeclared research-progress conditions passed. CE delta was −0.135844, with a 95% paired lineage-bootstrap interval of [−0.154294, −0.117779]. **General-stratum CE worsened by 0.023867.** Candidate pooled completion precision of 18/20, 90%, still fails operational requirements; English completion coverage is 5/55, about 9.09%. Both models still abstained on all six head decisions in two private snapshot comments. Human gold, product usefulness and cost savings remain unproven.
+
+This is a 73,988-byte float RSC artifact, not ternary, LoRA or converted pretrained Laya weights. The whole fit/evaluation/save/bootstrap command took 1.07 seconds with about 14.39 MiB peak RSS. Single warm runs on 16 fixed original inputs measured 6.58µs for the candidate and 6.18µs for the control. Both retain 73,784-byte model storage and a separate 30,744-byte caller workspace. These observations establish no speedup or application SLA.
+
+[PR177](https://github.com/teamswyg/laya-tools/pull/177) passed every CI gate and bot-merged with the reviewed tree. All 13 files, 1,622,281 bytes, of the [immutable HF release](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba), tag `semantic-contrast-v0.1`, were read back with exact bytes/SHA, tag resolution and Go example output parity. Parent/control/ternary assets and failure history remain preserved.
+
+Humans and agents can explicitly use Go1.27.1 and `riidolaya claims --model model/claims.rsc --jsonl`. [Usage](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba/README.md) · [aggregates](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba/RESULTS.development.json) · [verified record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6031853003).
+
+Fixed .9/.05, precision/support requirements and original/existing calibration/test seals persist. The newly exposed 360-row evaluation cannot become later training, selection or per-case tuning material. Only original synthetic fit data, own weights and aggregates are public; no real-work text, private IDs, per-row scores or raw profiles. This is research progress, not operational qualification.
+
+
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37570232457) [![HF research](https://img.shields.io/badge/Hugging%20Face-ternary%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb)
 
-## Current: ternary research for a tiny Go claim classifier — 2026-10-07
+## Previous ternary research record — 2026-10-07
 
 The target is inexpensive **development progress, completion-report and question hints**. Completion is a textual claim, not proof that real work is complete. No application state is written and production defaults remain OFF. This experiment uses the project's Go classifier trained on original synthetic data; pretrained Laya encoder comparisons remain separate history.
 

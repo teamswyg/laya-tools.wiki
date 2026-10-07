@@ -1,9 +1,37 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37575092999) [![HF research](https://img.shields.io/badge/Hugging%20Face-semantic%20contrast%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba)
+
+## 현재: 의미 품질 첫 연구 개선 — 2026-10-07
+
+개발 댓글의 **진행·완료 보고·질문 힌트**를 작은 Go 분류기로 보조합니다. 완료 보고는 식별 가능한 개발 작업에 대한 주장이고 실제 작업 완료의 증명이 아닙니다. 일반 프로그램·런타임 상태 자체도 작업 보고와 구분합니다. 앱 상태 쓰기는 0회이며 운영 기본값은 OFF입니다.
+
+누적 실제 연구 Fit은 **21회**입니다. 이번에는 원래 실수 부모에서 고정된 40epoch·2,120업데이트를 한 번 추가해, 같은 업데이트 수의 이전 실수 대조군과 비교했습니다. 기존 합성 학습 1,440행을 유지하고 새 원본 대조 240행을 넣었습니다. 새 평가 360행은 별도 역할로 작성·정답 숨김 검토·이견 판정을 완료한 뒤 봉인했으며, 후보 학습 후에만 읽었습니다.
+
+| 새 AI 기준 평가 | 고정 대조군 | 후보 |
+| --- | ---: | ---: |
+| 세 항목 평균 CE, 작을수록 좋음 | 0.996490 | 0.860646 |
+| 한국어 unknown-target CE | 2.832803 | 2.279912 |
+| 영어 unknown-target CE | 2.769224 | 2.111350 |
+| 긍정 오탐 | 2 | 2 |
+| 한국어 완료 정답/제안 | 19/20 | 13/14 |
+| 영어 완료 정답/제안 | 5/6 | 5/6 |
+
+사전 연구 진행 조건은 충족했습니다. 평균 CE 차이는 −0.135844, 95% paired 그룹 bootstrap 구간은 [−0.154294, −0.117779]입니다. 다만 **일반 댓글 층 CE는 +0.023867 악화**했고, 완료 정밀도는 후보 전체 18/20=90%로 운영 기준 미달입니다. 영어 완료 정답 범위도 5/55≈9.09%입니다. 이전 실제 댓글 두 건은 후보·대조군 모두 여섯 판단을 확신 부족으로 보류했습니다. 사람 골든셋·실제 제품 효용·비용 절감은 아직 입증하지 않았습니다.
+
+모델은 실수 RSC 73,988B이며 이번 실험은 3진화·LoRA·Laya 사전학습 가중치 변환이 아닙니다. 전체 학습/평가/저장/bootstrap 명령은 1.07초, 최대 RSS 약 14.39MiB였습니다. 고정 합성 16입력의 단일 warm 측정은 후보 6.58µs, 대조군 6.18µs입니다. 모델 구조 73,784B와 호출자 작업 공간 30,744B는 같고, 속도 개선이나 앱 전체 지연 보장은 아닙니다.
+
+[PR177](https://github.com/teamswyg/laya-tools/pull/177)의 모든 CI가 통과하고 같은 소스 트리로 봇 병합됐습니다. [HF 불변 연구 버전](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba), 태그 `semantic-contrast-v0.1`의 13개 파일/1,622,281B 전체 원격 바이트·SHA·태그·Go 예제 출력 일치를 확인했습니다. 이전 부모·대조군·3진 모델과 실패 기록은 보존합니다.
+
+사람과 에이전트는 Go1.27.1의 `riidolaya claims --model model/claims.rsc --jsonl`로 명시적으로 사용합니다. [한국어 사용법](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba/README.ko.md) · [집계 결과](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/a94997978f4cd4a7dfbf2cbd4c0c22dee143d7ba/RESULTS.development.json) · [실제 검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6031853003).
+
+기존 0.9/0.05·정밀도·지지 수 기준과 원래/기존 보정·시험 봉인을 유지합니다. 새 평가 360행은 이제 노출됐으므로 다음 학습·선택·개별 오류 튜닝에 재사용하지 않습니다. 공개된 것은 자체 원본 합성 학습·가중치·집계뿐이며 실제 업무 원문·ID·행별 점수·원시 프로파일은 공개하지 않습니다. 이번 개선은 연구 진전이고 아직 실사용 합격은 아닙니다.
+
+
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37570232457) [![HF research](https://img.shields.io/badge/Hugging%20Face-ternary%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-ternary-v0.1/tree/66c9a81222bd9895b6976de464abcb67c0c8ebcb)
 
-## 현재: 작은 Go 주장 분류기의 3진 연구 — 2026-10-07
+## 이전 3진 연구 기록 — 2026-10-07
 
 개발 댓글의 **진행·완료 보고·질문 힌트**가 목표입니다. 완료 보고는 글쓴이의 주장이고 실제 작업 완료의 증거가 아닙니다. 모델은 앱 상태를 쓰지 않으며 운영 기본값은 OFF입니다. 자체 합성 자료로 학습한 Go 분류기를 사용하고, Laya 사전학습 인코더 실험은 별도 이력으로 유지합니다.
 
