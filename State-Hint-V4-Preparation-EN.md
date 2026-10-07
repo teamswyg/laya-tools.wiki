@@ -3,13 +3,13 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**We are designing the training data.** The full target is 400 development scenarios and 2,400 Korean/English messages. 80 scenarios have provisional designs. Go checks verified names, references and correction records; actual brief-message quality and common ancestry still need review.
+**We are designing the training data.** The full target is 400 development scenarios and 2,400 Korean/English messages. 120 scenarios have provisional designs. Go checks verified names, references and correction records; actual brief-message quality and common ancestry still need review.
 
 ### Progress map at a glance
 
 ```mermaid
 flowchart TD
-    A["Design scenarios<br/>CURRENT · 80 / 400"]
+    A["Design scenarios<br/>CURRENT · 120 / 400"]
     B["Write messages<br/>PLANNED · 2,400"]
     C["Validate data<br/>PLANNED"]
     D["Train models<br/>After data passes"]
@@ -28,7 +28,7 @@ flowchart TD
 | What do you want to know? | Current status |
 | --- | --- |
 | What are we building? | ❓ Response-request · 🛠️ Progress-report · ✅ Completion-report hints for development comments |
-| How much scenario design is done? | 80 of 400 provisional designs; Go metadata checks complete, full registration and review unfinished |
+| How much scenario design is done? | 120 of 400 provisional designs; Go metadata checks complete, full registration and review unfinished |
 | Are there new training messages? | 0. The 120-row authoring pilot is excluded from the final 2,400 |
 | How did the pilot go? | Predeclared short-length criteria passed; 56 of 60 pairs passed frame review, with 4 held. The failed pilot is preserved |
 | Did we train a model this round? | 0 new training runs; 23 earlier training runs in the three-claim study |
@@ -38,16 +38,21 @@ A **scenario** groups related messages about a development event. A **bilingual 
 
 ### Recently verified
 
-- Go checked references and correction records for 80 scenarios / 240 bilingual concept families. Actual training messages: 0.
-- The 46 relation hypotheses form 17 candidate review components; the largest contains 35 scenarios. These are not confirmed lineages or independent sample counts.
+- Go checked references and correction records for 120 scenarios / 360 bilingual concept families. Actual training messages: 0.
+- The 71 pending hypotheses, including scaffold links, form four candidate review components; the largest contains 117 scenarios. These are not confirmed lineages or independent sample counts.
 - A prospective plan reviews 300 compact and 100 general candidates before wording and allocation. Actual assignments: 0; all existing criteria remain unchanged.
 
 [80-concept design and audit](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6036325132) · [Preservation-verified HF followup](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/d0f754c20a539555e434047f7341e6ff5c2b1a53/followups/recruitment80-v0.1)
 
+- The third 40-group tranche resolves six scope/attribution/link findings with one retained 26-field correction; independent semantic readback passed.
+- Go prior-only reference and array-preservation bugs were fixed before actual input access. A closed format-mismatch attempt is preserved; the same pinned inputs then passed. No model/training qualification is claimed.
+
+[120-concept join and repairs](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6037313901) · [Preservation-verified HF 120 followup](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/7650033e5188ba1d50cd975aa01e58260bea7560/followups/recruitment120-v0.1)
+
 ### Next steps
 
-1. Check the 80 scenarios for bilingual brevity and actual common ancestry.
-2. Design the remaining 320 and freeze the complete recruitment plan.
+1. Check the 120 scenarios for bilingual brevity and actual common ancestry.
+2. Design the remaining 280 and freeze the complete recruitment plan.
 3. Then write and review messages. Train only after the full data criteria pass.
 
 [Pilot results and failures](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035417753) · [First-40 design record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6035521871) · [Public aggregates](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/fe811bb65df6b501742de7304152dae758755014) · [한국어](State-Hint-V4-Preparation-KO)
