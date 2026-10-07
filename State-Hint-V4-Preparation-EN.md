@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Current stage: ③ Validate data.** All 2,400 Korean/English messages have been edited and their input version frozen. Independent full input/export readback is complete; Korean and English first judgments are locked; separate bilingual meaning review is underway.
+**Full data QA found gaps; current ③ Validate data / diagnose.** All 400 scenarios · 1,200 bilingual expression families · 2,400 messages remain frozen. One full-scope QA run stopped before any new training. This study's result remains **FAIL**.
 
 ### Progress map at a glance
 
@@ -28,48 +28,64 @@ flowchart TB
     class C later;
 ```
 
-Read from top to bottom. **The thick-bordered ③ Validate data** is our current position.
+Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; diagnosis continues.
 
 - **Done:** ① Design → ② Edit messages
-- **Current:** ③ Validate data
+- **Current:** ③ Validate data · Diagnose
 - **Planned:** ④ Compare models → ⑤ Test in use
-
-### Current work
-
-1. **Input readback complete:** independently checked all 2,400 inputs, originals/revisions, exports and necessary constraints.
-2. **Reference and meaning review underway:** all 1,200 first judgments in each of Korean and English are locked. The separate 1,200-pair bilingual meaning review continues.
-3. **Training admission:** meaning, naturalness, evidence and support checks must pass before matched training of two sibling models.
 
 ### Current counts
 
-| Item | Completed scope | Still required |
+| Item | Current result | Next check |
 | --- | --- | --- |
-| Design and editing | **400 scenarios · 2,400 messages** | All originals and revision records retained |
-| Frozen inputs and readback | **2,400 / 2,400** · full export validation complete | Meaning and reference review |
-| Korean and English first judgments | **1,200 / 1,200 each** · first outputs locked | Compare after bilingual meaning review finishes |
-| Bilingual meaning review | **In progress** · all 1,200 pairs | Evidence, support and hold reconciliation |
-| New training in this preparation | **0 runs** | Begins after data checks pass |
+| Frozen whole | **400 scenarios · 1,200 bilingual families · 2,400 messages** | Retain the full scope, originals, one editorial pass and one revision |
+| Korean and English first references | **1,200 / 1,200 each complete · locked** | Diagnose differences without changing first labels |
+| Separate bilingual meaning references | **1,200 pairs · 9,600 review axes complete · locked** | AI review accepted 1,149 pairs and **held 51**; this is not human accuracy or a gold set |
+| Full data QA | **FAIL · three blockers** | 51 fresh-frame holds · 158 unresolved nonstyle concerns · 7 support cells below minimum |
+| DEV support | **11 of 18 cells pass · 7 fail** | At least 20 distinct families and 10 groups per cell; one cell fails the group minimum |
+| New training in this preparation | **0 runs · not ready for training** | Diagnose causes and review the next independent study design |
 
-**Frozen inputs do not establish training-data acceptance.** Actual application changes remain **0**; usefulness in real work is unproven.
+**Frozen inputs and completed reference review do not establish training-data acceptance.** Full scope was retained; model creation, new Fits, model serialization and actual application writes remain **0**. Human accuracy and operational usefulness remain unproven.
+
+### Current work
+
+1. **Retain the current failure.** The pinned Go QA tools checked the whole scope once. The comparer recorded exit code 2 and `BLOCKED_BEFORE_ALL_FITS`. We remain at data validation.
+2. **Diagnose the causes.** Review source and creation-trace evidence, and definitions that separate absent assertions from unclear context in bilingual judgments. Do not decide which rater is wrong or relabel first outputs.
+3. **Prepare the next independent study.** Source/provenance, bilingual context definitions and relevant primary research are under review. No new protocol is selected. There is no budget reset, further wording edit, easier subset or lowered gate.
 
 ### What are we building?
 
-A small Go model that offers **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints for development comments. A completion report describes a comment's meaning; it does not verify that the work is finished.
+We are preparing a small Go model that offers **❓ response-request · 🛠️ progress-report · ✅ completion-report** hints for Riido development comments. Hints describe a comment's meaning; they do not verify factual task completion. The default remains **OFF**, with no actual application writes.
+
+<details>
+<summary>Source diagnostics, reference differences and retained review history</summary>
+
+**Retained review history:** all 1,395 entries remain: 1,218 style diagnostics + 19 individual substantive resolutions + 158 unresolved nonstyle concerns. Style diagnostics do not resolve meaning or source concerns. The separate 51 fresh-frame holds also remain.
+
+**Conditional source concerns:** the 120 `SourceLineage` concerns are not proven leakage events. Current diagnostics identify 42 explicitly incomplete per-frame source mappings and 78 partial creation traces with no specified authenticated criterion. Known source occurrence, factual ancestry and independence are not established. The frozen conditional map conservatively groups possible coupling into 374 components: 365 single-group components and 9 multigroup components containing 35 groups in total, with at most 10 groups in one component. This precautionary map is not proof of factual source ancestry or independence.
+
+**Bilingual first-reference differences:** 317 of 1,200 pairs disagree across three judgment heads (107 · 178 · 214 by head). These are not model-accuracy figures. Of 499 differing head comparisons, 477 are Korean `False` → English `Unknown`; the main diagnosis concerns absent-versus-unclear assertion/context distinctions. These counts do not adjudicate which rater is wrong or authorize relabeling.
+
+**Difference and hold overlap:** 9 pairs have both disagreement and a hold; 308 disagreement only; 42 hold only; 841 neither. Of 21 fidelity holds, 3 disagree and 18 agree. Reference agreement alone does not establish a meaning-validation pass.
+
+</details>
 
 <details>
 <summary>Validation criteria, study changes and retained failures</summary>
 
-**Input composition:** 400 scenarios × three related expression frames × Korean and English = 2,400 messages. All initial drafts, one editorial pass and one revision remain retained; the sole revisions from all ten tranches form the frozen whole. The earlier 120-message authoring pilot is excluded.
+**Whole inputs and first records:** 400 scenarios × three related expression frames × Korean and English = 2,400 messages. Originals, one editorial pass, one revision, Korean/English first references and the separate first bilingual review remain locked and retained. The earlier 120-message authoring pilot is excluded.
 
-**Structure and meaning:** the join tool checked complete counts, frozen order, splits and zero exact/normalized duplicates. Independent full readback verified every wording, mapping, necessary constraint, split and exposure boundary. Only then did three separate roles begin first judgments and bilingual meaning review. All naturalness and fidelity concerns remain unresolved. AI authorship and QA still require separate evidence of human gold and usefulness in real work.
+**Original v4 length study:** initial misses 640 → 578 after the one allowed edit. The original length gate remains **FAIL**. The 87 compact / 306 general / 7 uncertain priorities are not actual length judgments. The original long-message criterion remains ten SAME meaning-accepted general-family pairs with BOTH messages at least 65 Unicode codepoints.
 
-**Original length study:** initial misses640 →578 after the one allowed edit. The original length gate remains **FAIL**. The 87 compact /306 general /7 uncertain priorities are not actual length judgments. Its long-message criterion—ten SAME meaning-accepted general-family pairs with BOTH messages at least65 Unicode codepoints—is also preserved and reported separately.
+**Separate B2 successor study:** this correlated study followed length knowledge using the same full scope. Length quotas are observed diagnostics, and style remains a diagnostic only. Original failures do not become passes, and this is not an independent replication. Meaning, source, naturalness, input bounds, support, precision and operational usefulness remain hard gates. The input limit is **4,096 UTF-8 bytes**, not characters or codepoints. This full data QA failure is also retained; there is no Fit readiness.
 
-**Separate successor study:** registered after length knowledge but before new judgments or model outputs. It retains the exact full inputs, frozen splits and editorial limits; no further rewriting or easier-case selection. Length quotas are observed diagnostics in this study. Meaning, naturalness, input bounds, support, precision and real-use checks stay gated. Existing failures remain failures; this correlated continuation is not an independent replication.
+**Earlier source-only checks:** typed payload sizes are 73,784 + 30,744 = 104,528 bytes (about 102 KiB). These are not heap or RSS measurements. Zero allocation in 11 cases and a race-check pass cover the Go arrays, exclusive buffer and own nonsemantic extractor only; actual model-performance benchmarks remain 0. This is not a current ML benchmark or proof of inference performance.
 
 </details>
 
-[Review preparation record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6044472927) · [HF aggregates · 400-design snapshot](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/84c96b0f4f7ca70c56fd8a3dbfa032d4507eb881/followups/recruitment400-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+[Current full-QA record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6046180651) · [HF preparation snapshot · before whole QA](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/eedbc2175a92298652b77a11e16c026b5ecb2b6b/followups/full2400-first-reference-preparation-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
+
+The HF link is an immutable preparation snapshot from before whole QA. At that draft stage, all 1,200 first references in each locale were locked, while separate bilingual review covered 780 / 1,200 pairs with 420 remaining. Bilingual review is now complete, and subsequent whole QA recorded **FAIL**; the table above shows the current status. This is not a raw-data or new-model release.
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
