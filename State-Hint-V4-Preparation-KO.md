@@ -1,9 +1,35 @@
 # V4 준비: 개발 진행·완료 보고·질문 힌트
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37587560067) [![HF audit](https://img.shields.io/badge/Hugging%20Face-training%20audit-yellow)](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0)
+
+## 최신 진행: 추가 학습 전에 자료 점검 — 2026-10-07
+
+현재는 댓글의 응답 요청·진행 보고·완료 보고를 작은 Go 모델로 보조하는 연구입니다. 누적 실제 연구 Fit은 **23회**, 이번 신규 Fit은 **0회**이며 운영 합격 모델은 없습니다. 앞선 MLP는 완료 제안 24/32와 사전 조건 실패로 실사용에 승격하지 않았습니다.
+
+공개 학습 자료 1,680행 전체를 Go로 점검했습니다. 각 언어 840행 중 진행 unknown은 57개(6.8%), 완료 unknown은 66개(7.9%)입니다. Unicode 코드 포인트 16개 이하 문장은 없고 17–32개는 한국어 24행·영어 0행입니다. 바이트·코드 포인트·토큰·의미 복잡도는 다르며, 실제 업무 분포나 모델 실패 원인을 이 숫자만으로 확정하지 않습니다.
+
+고정 해시 순서로 고른 40묶음·240행에서 새 AI 역할이 원판정을 숨기고 첫 판정을 모두 봉인한 뒤 비교했습니다. 716/720 속성(99.44%), 전체 세 속성이 같은 행 236/240(98.33%)이었습니다. **참조 일관성이지 모델 정확도나 사람 골든셋이 아닙니다.** 4개 이견과 원판정을 보존했고 라벨을 바꾸지 않았습니다. 정확한 문장 중복 0건도 의미 독립성을 보증하지 않습니다.
+
+[PR179](https://github.com/teamswyg/laya-tools/pull/179)은 Linux/macOS 전체 CI와 공개 자료 재현을 통과해 같은 트리로 봇 병합됐습니다. [HF 집계 8파일 40,854B](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0)의 전체 바이트·SHA·고정 태그를 검증했습니다. [사용법과 집계](https://github.com/teamswyg/laya-tools/tree/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-training-audit) · [검증 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6033544151).
+
+```sh
+bash scripts/verify-claims-training-audit.sh
+```
+
+이 명령은 자체 공개 자료를 불변 버전에서 받아 Go 집계와 저장된 결과를 비교합니다. 학습·모델 추론·앱 상태 변경은 없습니다. 단일 전체 점검은 wall 0.61초·CPU user 0.04초·최대 RSS 13,205,504B였습니다. 원시 프로파일과 실제 업무 원문·ID·개별 판정은 공개하지 않습니다.
+
+[표시 기준](https://github.com/teamswyg/laya-tools/blob/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-claims/PRODUCT-MARKING.ko.md)에서 ❓는 응답 요청, 🛠️는 활동 보고, ✅는 완료 보고 후보입니다. 하위 작업 완료를 전체 태스크 종료로 확대하지 않습니다. 작성자·범위·reply·event version은 text-only 모델이 아니라 어댑터에서 확인해야 합니다. 사람에게 유용한 표시는 아직 검증되지 않았습니다.
+
+다음 자료 준비 계획은 저술 전에 고정했습니다. 새 2,400행을 그룹 단위train/dev/cal/test1,680/240/240/240행으로 나누고, dev는 짧은180행·일반60행으로 구성합니다. 이후 동일 부모의 형제 모델에 기존/새 자료를 각 1회 WarmFit하는 비교를 제안하며 일반 댓글 CE 비악화도 유지합니다. 아직 새 문장 저술이나 다음 Fit은 시작하지 않았습니다. 기존 평가 비재사용·보정/최종시험 봉인·.9/.05와 정밀도/지지 기준·기본 OFF·앱 쓰기 0을 유지합니다. 아래 이전 실험과 실패는 역사로 보존합니다.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-mlp23-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37581357569) [![HF research](https://img.shields.io/badge/Hugging%20Face-MLP16%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56)
 
-## 최신 연구: MLP16은 의미 품질 개선에 실패 — 2026-10-07
+## 이전 연구: MLP16은 의미 품질 개선에 실패 — 2026-10-07
 
 목표는 개발 댓글에서 **질문·진행·완료 보고의 주장**을 적은 비용으로 찾아 사람과 에이전트에게 힌트를 주는 것입니다. 완료 보고는 실제 완료 증명이 아닙니다. 운영 기본값은 OFF, 실제 앱 상태 쓰기는 0회이며 운영 합격 모델은 없습니다.
 
@@ -33,7 +59,7 @@
 다음 PDCA는 사람의 표시 기준과 독립 참고 판정을 확인하고, 학습 자료만으로 주석·분포·빠진 문맥을 점검한 뒤 새로운 가설과 별도 새 평가를 고정하는 순서입니다. 이번 노출 평가를 다음 학습·선택·개별 오류 튜닝에 재사용하지 않고 추가 grid·세 번째 Fit·자동 양자화를 하지 않습니다. 기존 0.9/0.05·정밀도·지지 수와 보정·최종시험 봉인을 유지합니다. 공개 자료는 자체 합성 학습·자체 가중치·집계뿐이며 실제 업무 원문·ID·행별 점수·원시 프로파일은 공개하지 않습니다. 이전 부모·3진 모델·실패 기록과 아래 과거 기록은 보존합니다.
 
 HF의 자체 파일 11개(1,747,361B), 불변 revision·태그 해석과 공개 예문 Go 출력의 전체 일치를 검증했습니다. 이 결과는 모델의 운영 자격과 별개입니다.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-mlp23-end -->
 
 ---
 

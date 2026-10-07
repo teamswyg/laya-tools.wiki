@@ -1,9 +1,35 @@
 # V4 preparation: development progress, completion-report and question hints
 
 <!-- statehint-wiki-current-start -->
+[![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37587560067) [![HF audit](https://img.shields.io/badge/Hugging%20Face-training%20audit-yellow)](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0)
+
+## Latest progress: inspect references before another Fit — 2026-10-07
+
+We research tiny Go hints for response/activity/completion reports in development comments. **23 actual research Fits; 0 new Fits this stage; no operationally qualified model.** The preceding MLP failed its frozen conditions, with completion precision 24/32, and was not promoted.
+
+The Go audit inspected all 1,680 public training rows. Per locale, activity unknown is 57/840(6.8%) and completion unknown 66/840(7.9%). No text has at most 16 Unicode code points; 17–32 counts are 24 Korean / 0 English. Bytes, code points, tokens and semantic complexity differ. Operational priors and causes of model failure remain unproven.
+
+A frozen hash order selected 40 whole groups / 240 rows without labels or model outputs. A fresh AI role sealed all original-target-blinded first judgments before comparison: 716/720 head agreement (99.44%),236/240 exact three-head row agreement (98.33%). **This measures AI reference consistency, not model accuracy or human gold.** Four discrepancies and both vote sets remain unchanged. Zero exact normalized duplicates do not prove semantic independence.
+
+[PR179](https://github.com/teamswyg/laya-tools/pull/179) passed full Linux/macOS CI and public-data reproduction, then bot-merged with the same tree. All 8 owned [HF aggregate files (40,854 bytes)](https://huggingface.co/datasets/JooYoon/riidolaya-development-training-audit-v0.1/tree/e5d84eb3747d8163dd4369c909962db94ceb36f0), full bytes/SHA and resolved release tag were verified. [Usage and aggregates](https://github.com/teamswyg/laya-tools/tree/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-training-audit) · [Verification record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6033544151).
+
+```sh
+bash scripts/verify-claims-training-audit.sh
+```
+
+The script downloads our immutable public corpus and compares Go output with the frozen record. It performs no model inference, training or app writes. One whole audit observed 0.61s wall/0.04s user CPU/13,205,504B peak RSS. Raw profiles, real-work text/IDs and per-item references stay private.
+
+The [marking criteria](https://github.com/teamswyg/laya-tools/blob/45c01ab5ddf04902cd85fb03fc6751071d14fd12/experiments/state-hints-claims/PRODUCT-MARKING.en.md) treats ❓/🛠️/✅ as candidate request/activity/completion-report marks. Subtask completion is not whole-task completion. Attribution, scope, reply context and event version belong to the adapter; current models accept text only. Helpful marks still need human evidence.
+
+A new 2,400-row data-preparation plan was frozen before wording: group split 1,680/240/240/240train/dev/cal/test, fresh dev 180 short-focused plus 60 general rows. The later proposal is one matched WarmFit per sibling from the same parent, old versus new training, with no general-comment CE regression. New wording and future Fits have not started. Preserve exposed-evaluation non-reuse, calibration/test seals, existing .9/.05 precision/support rules, default OFF and zero app writes. Prior experiments and failures remain below as history.
+<!-- statehint-wiki-current-end -->
+
+---
+
+<!-- statehint-wiki-history-mlp23-start -->
 [![CI](https://github.com/teamswyg/laya-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/teamswyg/laya-tools/actions/runs/37581357569) [![HF research](https://img.shields.io/badge/Hugging%20Face-MLP16%20v0.1-yellow)](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-mlp16-v0.1/tree/31705b576851edba30f10c0e26fd22793ffc6f56)
 
-## Latest research: MLP16 failed to improve semantic quality — 2026-10-07
+## Prior research: MLP16 failed to improve semantic quality — 2026-10-07
 
 We aim to provide inexpensive hints about **question, progress and completion-report claims** in development comments for humans and agents. A completion report is not proof of completed work. Production defaults remain OFF, application writes remain zero, and no model is operationally qualified.
 
@@ -33,7 +59,7 @@ Repeated synthetic scaffolds and correlated AI judgement remain; declared groups
 Next PDCA clarifies human/product marking criteria and independent references, then audits annotations, class distributions and missing context using training material only. A separate next hypothesis and fresh evaluation must be frozen before further Fits. This exposed evaluation will not become training, selection or per-case tuning material: no grid, third Fit or automatic quantization on it. Existing .9/.05, precision/support rules and calibration/final-test seals persist. Public assets contain own synthetic training, own weights and aggregates only, with no real-work text, private IDs, per-row scores or raw profiles. Prior parent/ternary models, failures and the historical records below remain preserved.
 
 All 11 owned HF files (1,747,361 bytes), immutable revision, resolved tag and exact Go output on original public examples were verified. Publication verification is separate from operational qualification.
-<!-- statehint-wiki-current-end -->
+<!-- statehint-wiki-history-mlp23-end -->
 
 ---
 
