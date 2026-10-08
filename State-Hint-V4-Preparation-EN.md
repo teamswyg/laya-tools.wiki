@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**The web demo is running; current stage is ③ Validate data and definitions and prepare the next collection procedure.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages and the separate definition pilot’s **FAIL** remain preserved. The later source-coverage attempt also records **L1 FAIL**: five of 48 observations were held, and the review-start timestamp was missing. Semantic quality and usefulness in actual use remain unproved.
+**The web demo is running; current stage is ③ Collect new source situations, record observations and prepare independent meaning review.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages and the separate definition pilot’s **FAIL** remain preserved. The later source-coverage attempt also records **L1 FAIL**: five of 48 observations were held, and the review-start timestamp was missing. Semantic quality and usefulness in actual use remain unproved.
 
 ### Progress map at a glance
 
@@ -28,10 +28,10 @@ flowchart TB
     class C later;
 ```
 
-Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; failure diagnosis and preparation of a separate prospective procedure continue.
+Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; old failures remain preserved while collection and review of a new whole cohort continue.
 
 - **Done:** ① Design → ② Edit messages
-- **Current:** ③ Validate data · Diagnose · Prepare the next collection procedure
+- **Current:** ③ Validate data · Collect new sources · Record observations
 - **Planned:** ④ Compare models → ⑤ Test in use
 
 ### What can I try now?
@@ -78,17 +78,19 @@ The small public procedure created eight original units totaling 2,419 bytes onc
 
 The follow-up Go transfer verified a saved key, recovered eight original units and created **eight development-review bundles**. A separate examiner actually read all eight, verified every source/observation byte-count and hash binding, and found no separate unresolved source-meaning defect. Examination nevertheless stopped on one shared metadata defect: **the prior stop record was actually 2,504 bytes, but its reference declared zero**. This does not establish changed file content; the producer exported Go's unset value instead of the verified size.
 
-Go V2 now exports the verified read's size and hash. Omitted/null/zero/actual-size tests and the actual 2,504-byte metadata regression passed. An actual test exporting the verified size/hash reference to a new file also recorded exit code 0. Unknown size is null; zero with a nonempty-content hash is rejected. **Independent concern closure is still pending.** Original bundles, examination results and STOPs remain unchanged. Neither the repair nor development review establishes an original procedure PASS, formal-data qualification or model quality. [Public results](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6053728964)
+Go V2 now exports the verified read's size and hash. Omitted/null/zero/actual-size tests and the actual 2,504-byte metadata regression passed. An actual test exporting the verified size/hash reference to a new file also recorded exit code 0. Unknown size is null; zero with a nonempty-content hash is rejected. **The verified metadata export and independent narrow concern closure are complete.** Original bundles, examination results and STOPs remain unchanged. Neither the repair nor development review establishes an original procedure PASS, formal-data qualification or model quality. [Public results](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6053728964)
 
 ### Storage savings and execution costs are separate
 
 The SoA storage experiment reduced representation size by **approximately 28.9%**, but decoding was **approximately 1.35× slower with 2.25× allocated bytes**. It was therefore not integrated into the current decoding path. This small development measurement does not establish total-memory/GPU-memory savings or faster inference.
 
-### Next work: prepare a new whole cohort
+### Current work: collect and review a new whole cohort
 
-Instead of repeating the same eight/48 units, a SOURCE document proposes **direct preparation of 400 new situations, 1,200 bilingual families and 2,400 comments**. It remains a proposal, with independent SOURCE review requested. Adoption and material creation have not begun. First, separate the old tools' historical paths and fixed-number assumptions into new-cohort Go configuration and prepare whole 400 evidence, omission, duplicate and split checks. Then create original situations using record-first storage.
+[Whole-slot Go checker PR189](https://github.com/teamswyg/laya-tools/pull/189) passed [all required Linux/macOS/secrets/quality CI 37741028864](https://github.com/teamswyg/laya-tools/actions/runs/37741028864) and bot-merged as [f542d73](https://github.com/teamswyg/laya-tools/commit/f542d7356297d4ce8770b30041a99ba07079ff3f) at 2026-10-08 07:28:18 UTC. [Usage](https://github.com/teamswyg/laya-tools/blob/main/docs/source-cohort-freeze.en.md). Actual prospective allocation and independent metadata audit verified **400 slots, eight strata of 50, 280/40/40/40 splits and DEV 30 short/10 general**. Source references were all null at allocation; this is no source-meaning or training-eligibility pass.
 
-Do not repair old failures or qualify a subset. Whole-cohort provenance, rights, meaning, references, support and style qualification precede **exactly two equally budgeted siblings from one fixed parent**. Existing definitions and .9/.05/T1 policy remain unchanged. Pilot, diagnostic, demo and probe inputs and variants stay excluded. AI review is neither human gold nor proof of independently established underlying models. This preparation performed **zero new Fits, model promotions or actual Riido state writes**.
+**The first 40 original source situations and creation records are durably saved**, with zero technical failures and revisions. The initial 15-record interruption was preserved; writing resumed at 16 through 40 without restarting. These sources are **not whole-SOURCE-QA qualified**. Authoring **41–80** and the first 40 sources' coder reads, observation inventories and saving are in progress. Narrow null-ID/receipt-binding fixes and a separate coder storage budget passed independent code review with zero P1/P2 findings. A separate meaning reviewer will inspect sources, observations and whole-unit inventories; that review has not started.
+
+New **bilingual families, comments, head labels and Fits remain zero**. Whole 400-source provenance, rights, meaning, dependency and split review precedes **1,200-family/2,400-comment authoring**. Complete input/frame/blind-reference/support/style/safety qualification precedes **exactly two equally budgeted siblings from one fixed parent**. Existing definitions, .9/.05/T1 and historical FAILs/STOPs/exclusions remain unchanged. No subset qualification, deficit refill or gate reduction follows. Current-model production quality remains unproved; no model promotion or actual Riido state write is claimed.
 
 [Latest issue status](https://github.com/teamswyg/laya-tools/issues/155) · [Execution-cost measurements](https://github.com/teamswyg/laya-tools/tree/main/experiments/live-claims-resource-probe-v1) · [Feature-information limits](https://github.com/teamswyg/laya-tools/tree/main/experiments/claim-feature-information-audit-v1)
 
