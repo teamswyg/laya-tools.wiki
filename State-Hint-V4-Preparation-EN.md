@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**The web demo is available; current stage is ③ Validate data and definitions.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages remains preserved. Both panels and final reconciliation of the separate 48-scenario pilot are complete. The pilot also records **FAIL** because semantic UNKNOWN support is insufficient. Semantic quality and usefulness in actual use remain unproved.
+**The web demo is running; current stage is ③ Validate data and definitions and prepare the next collection procedure.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages and the separate definition pilot’s **FAIL** remain preserved. The later source-coverage attempt also records **L1 FAIL**: five of 48 observations were held, and the review-start timestamp was missing. Semantic quality and usefulness in actual use remain unproved.
 
 ### Progress map at a glance
 
@@ -28,21 +28,21 @@ flowchart TB
     class C later;
 ```
 
-Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; diagnosis continues.
+Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; failure diagnosis and preparation of a separate prospective procedure continue.
 
 - **Done:** ① Design → ② Edit messages
-- **Current:** ③ Validate data · Diagnose
+- **Current:** ③ Validate data · Diagnose · Prepare the next collection procedure
 - **Planned:** ④ Compare models → ⑤ Test in use
 
 ### What can I try now?
 
 Follow the [local web instructions](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md). Whenever you edit a message, the real small Go model independently displays ❓ response-request, 🛠️ progress-report and ✅ completion-report hints. The model file is 73,988 bytes; this demo needs neither a GPU nor an external inference API. It is our own Go classifier, not converted Laya weights.
 
-Percentages are internal model scores, not an accuracy guarantee. The highest-scoring candidate and final decision are displayed separately; insufficient scores produce **abstention**. Inputs are processed by the local server without storage. [PR181](https://github.com/teamswyg/laya-tools/pull/181) merged after CI passed. [PR185](https://github.com/teamswyg/laya-tools/pull/185) improves typography and explanations; it also merged after Linux, macOS, secrets and quality CI passed.
+Percentages are internal model scores, not an accuracy guarantee. The highest-scoring candidate and final decision are displayed separately; insufficient scores produce **abstention**. Inputs are processed by the local server without storage. The local address is **http://127.0.0.1:8877**; actual browser edits and result updates were verified, and client behavior tests passed **10/10**. Abstentions were also observed for question and completion examples. [PR181](https://github.com/teamswyg/laya-tools/pull/181), [PR182](https://github.com/teamswyg/laya-tools/pull/182) and [PR185](https://github.com/teamswyg/laya-tools/pull/185) merged after CI passed.
 
 **An executable web feature and adequate semantic quality require separate evidence.** Actual Riido label/state writes remain zero.
 
-A separate diagnostic locked 24 new demo messages and executed each once. It found **an accepted positive current-work result for an explicitly negated English work report** (model score 0.946170). This small AI-authored diagnostic is not an accuracy estimate or final evaluation. The originals and failure are retained; these inputs are excluded from future training, evaluation and model selection.
+A separate diagnostic locked 24 new messages and executed each once. [PR186](https://github.com/teamswyg/laya-tools/pull/186) merged after CI passed at [98aedc8](https://github.com/teamswyg/laya-tools/commit/98aedc8). Its **72 outputs were 2 present, 21 absent and 49 abstentions**, retaining an incorrect accepted positive current-work result for an explicitly negated English work report (model score 0.946170). Publication and remote byte verification of the [immutable HF follow-up documents](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/tree/9b1b72df18c8c8c24e8e6e464c733ec3a7a3a5ab) are complete. This small AI-authored diagnostic is not accuracy or human gold. Diagnostic, demo and position-probe inputs and variants remain excluded from future training, evaluation and model selection.
 
 ### New definition pilot: what did we learn?
 
@@ -59,7 +59,22 @@ Preserving the prior full-data failure, we checked the rubric on a separate orig
 
 **Semantic UNKNOWN and model abstention differ.** UNKNOWN means the text itself does not support a definite semantic judgment; abstention means the model scores do not meet configured thresholds. The second panel cannot erase the first failure. This failed admitted pilot does not authorize final-source authoring or training.
 
-For a separate next procedure, we are considering broader observations of omitted context, referents, attribution and speech acts. The final target remains **400 groups · 1,200 bilingual families · 2,400 comments**, excluding pilot/demo/probe inputs. AI review is neither human gold nor judgments from independently established underlying models.
+### Later source collection: where did it stop?
+
+The separate attempt to broaden source observations retained **48 attempts, 43 acceptances and five holds**. Three holds concerned the scope of multiple negative propositions, one unsupported negation and one event/utterance-time confusion. **The review-start UTC record was also missing, so L1 remains FAIL**. This attempt created **zero comments, head judgments or Fits**. The 43 accepted observations do not establish a full-collection pass.
+
+The source-observation schema added two missing values—multiple distinct negative propositions and explicit event-reference time—at **exactly four enum nodes**. Independent **SOURCE peer review found zero P1/P2 items**; adoption is limited to **a separate prospective procedure**. Existing failures and held records were not relabeled, and the amendment alone does not admit formal collection or training.
+
+### Preparation tools and the next step
+
+| Item | Current evidence | What it establishes |
+| --- | --- | --- |
+| [Position-feature experiment PR187](https://github.com/teamswyg/laya-tools/pull/187) | Linux, macOS, secrets and quality passed in [CI 37721102012](https://github.com/teamswyg/laya-tools/actions/runs/37721102012); bot-merged at 2026-10-08 03:28:26 UTC as [28647fa](https://github.com/teamswyg/laya-tools/commit/28647fa9dc5b998f18b8436a933f1e901019cb17) | Distinguished **six** controlled, authored pairs whose original features matched. Development feature time was about **2.08×**, workspace **30,744→54,312 bytes**. No semantic accuracy improvement or model promotion is established; it is not integrated with the current model |
+| [Receipt-before-read tool PR188](https://github.com/teamswyg/laya-tools/pull/188) | Full local race/vet, format, public replay and secret scans passed. [Live CI 37723143888](https://github.com/teamswyg/laya-tools/actions/runs/37723143888) has Linux/macOS in progress and secrets passed | Saves a start record before this tool opens bounded input, then a result record after verification and before output. It does not prove an agent’s earliest read, global start, review quality or S2 authority |
+
+Next is a **plan** for a separately preregistered procedure using **six new public text fixtures and two null/reason controls**. The finite plan needs SOURCE peer review, and required tooling CI must pass before material access. These fixtures are permanently excluded from formal training/evaluation data; a procedure pass alone does not admit full collection or a new Fit. The same 48 observations will not be blindly rerun.
+
+An independently reviewed successor plan must then state the full source-acquisition entry conditions. The goal remains whole-data qualification of **400 groups · 1,200 bilingual families · 2,400 comments**, followed by continued training of **exactly two siblings from the same parent with matched budgets**, then sealed evaluation and actual application cost/display-usefulness checks. Pilot, diagnostic, demo and probe inputs and variants are excluded. AI review is neither human gold nor judgments from independently established underlying models. This preparation performed **zero new Fits, model promotions or production writes**.
 
 [Latest issue status](https://github.com/teamswyg/laya-tools/issues/155) · [Execution-cost measurements](https://github.com/teamswyg/laya-tools/tree/main/experiments/live-claims-resource-probe-v1) · [Feature-information limits](https://github.com/teamswyg/laya-tools/tree/main/experiments/claim-feature-information-audit-v1)
 
