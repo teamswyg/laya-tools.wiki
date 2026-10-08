@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**The web preview is running; at ③ we have written all 400 new sources and are completing observation records and independent meaning review.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages and the separate definition pilot’s **FAIL** remain preserved. The later source-coverage attempt also records **L1 FAIL**: five of 48 observations were held, and the review-start timestamp was missing. Semantic quality and usefulness in actual use remain unproved.
+**The web preview is running; independent review is complete for all 400 new sources. At ③ we are preparing whole-source QA and provenance freeze. Current selected reviews have zero semantic and procedural holds; no whole-source PASS is claimed.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages and the separate definition pilot’s **FAIL** remain preserved. The later source-coverage attempt also records **L1 FAIL**: five of 48 observations were held, and the review-start timestamp was missing. Semantic quality and usefulness in actual use remain unproved.
 
 ### Progress map at a glance
 
@@ -16,9 +16,9 @@ config:
     nodeSpacing: 24
 ---
 flowchart TB
-    A["DONE · ①②<br/>Design · Edit messages"]
-    B["CURRENT · ③<br/>Validate data"]
-    C["PLANNED · ④⑤<br/>Compare models · Test in use"]
+    A["DONE<br/>400 new sources · Independent review"]
+    B["CURRENT · ③<br/>Source QA · Provenance freeze"]
+    C["PLANNED<br/>1,200 families · 2,400 comments<br/>Compare models · Test in use"]
     A --> B --> C
     classDef done fill:#ecfdf5,stroke:#047857,color:#064e3b,stroke-width:2px,font-size:24px;
     classDef current fill:#fff4cc,stroke:#8a6500,color:#332600,stroke-width:4px,font-size:26px;
@@ -28,11 +28,11 @@ flowchart TB
     class C later;
 ```
 
-Read from top to bottom. **The thick-bordered ③ Validate data** is our current position; old failures remain preserved while collection and review of a new whole cohort continue.
+Read from top to bottom. **The thick-bordered ③ Source QA · Provenance freeze** is our current position; old failures remain preserved while whole-source QA and provenance freeze for a new whole cohort are prepared.
 
-- **Done:** ① Design → ② Edit messages
-- **Current:** ③ Validate data · Collect new sources · Record observations
-- **Planned:** ④ Compare models → ⑤ Test in use
+- **Done:** Author 400 new sources → Independent review
+- **Current:** ③ Whole-source QA · Provenance freeze
+- **Planned:** Author and qualify 1,200 bilingual families / 2,400 comments → Compare models → Test in use
 
 ### What can I try now?
 
@@ -84,15 +84,15 @@ Go V2 now exports the verified read's size and hash. Omitted/null/zero/actual-si
 
 The SoA storage experiment reduced representation size by **approximately 28.9%**, but decoding was **approximately 1.35× slower with 2.25× allocated bytes**. It was therefore not integrated into the current decoding path. This small development measurement does not establish total-memory/GPU-memory savings or faster inference.
 
-### Current work: collect and review a new whole cohort
+### Current work: whole-source QA and provenance freeze
 
-**Verified at 2026-10-08T20:43:45.000Z:** independent review records are complete for **400/400 new sources**. Currently selected versions retain **28 unresolved semantic holds and zero procedural holds**. Completed review is not whole-data qualification.
+**Selected reviews verified at 2026-10-08T23:11:36.492Z:** independent reviews are complete for **400/400 new sources across 39 actual AI reviewer roles**. Current selected versions have **zero unresolved semantic and procedural holds**. All 28 remaining assessments and all 28 original-reviewer corroborations are complete; **27 new candidate pairs** were independently accepted. The remaining unchanged original was accepted through independent reconsideration. Earlier holds, errors and procedural failures remain preserved.
 
-All ten bounded corrections were independently accepted by their original reviewers after full-record/prior-observation, exact-scope and evidence-link checks. A fresh actual reviewer saved independent records before assessing Source376's unchanged coding; the earlier failed procedure remains failed. Sources379,380,389,390 retained the limitation of an inferred direct-excerpt-only criterion and were reconsidered using the COMPLETE linked proposition evidence graph. New review versions accept the originals **without changing Source, observation or FULL inventory bytes**. All old holds and errors remain.
+**Whole-source QA and provenance freeze remain pending; no whole-source PASS is claimed.** The prior failed study of 400 scenarios, 1,200 bilingual families and 2,400 comments is historical. It is separate from the new **400 sources → 1,200 bilingual families → 2,400 comments** preparation. New successor families, comments, head references and Fits remain **zero**.
 
-Whole400 actual reviewer assignments, selected versions and retained holds are being assembled as metadata; bounded assessment of the remaining 28 holds is starting. New families, comments, head references and Fits remain **zero**. Whole-source qualification precedes 1,200 bilingual families / 2,400 comments; full reference/support/style/safety qualification precedes **exactly two equally budgeted fixed-parent siblings**. Frozen280/40/40/40 splits, DEV30 short/10 general and .9/.05/T1 remain. [PR194](https://github.com/teamswyg/laya-tools/pull/194) merged after all required CI passed; actual historical-wire adapters and semantic quality checks remain incomplete. Production usefulness is unproved, with zero actual Riido writes or model promotion.
+Whole-source qualification precedes authoring 1,200 bilingual families / 2,400 comments; full reference/support/style/safety qualification precedes **exactly two equally budgeted fixed-parent siblings**. Frozen280/40/40/40 splits, DEV30 short/10 general and .9/.05/T1 remain. [PR195](https://github.com/teamswyg/laya-tools/pull/195) has exact head [9ad41c31a06cafe12dac3b2395cf17026696283c](https://github.com/teamswyg/laya-tools/commit/9ad41c31a06cafe12dac3b2395cf17026696283c). Full local race/vet and formatting checks passed, with zero redacted secret-scan findings. Linux/macOS CI is running at this checkpoint under the existing bot auto-merge policy. These checks do not establish source qualification or semantic quality. Production usefulness remains unqualified, with zero actual Riido writes or model promotion. This update publishes no additional raw data, dataset or model to HF.
 
-[Progress issue](https://github.com/teamswyg/laya-tools/issues/155)
+[Latest dated progress](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6070925981)
 
 <details>
 <summary>Prior whole 2,400-input QA results and preserved records</summary>
