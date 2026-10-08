@@ -3,7 +3,7 @@
 <!-- statehint-wiki-current-start -->
 ## Where are we now?
 
-**Full data QA found gaps; current ③ Validate data / diagnose.** All 400 scenarios · 1,200 bilingual expression families · 2,400 messages remain frozen. One full-scope QA run stopped before any new training. This study's result remains **FAIL**.
+**The web demo is available; current stage is ③ Validate data and definitions.** The prior whole-data failure at 400 scenarios, 1,200 bilingual families and 2,400 messages remains preserved. Both panels and final reconciliation of the separate 48-scenario pilot are complete. The pilot also records **FAIL** because semantic UNKNOWN support is insufficient. Semantic quality and usefulness in actual use remain unproved.
 
 ### Progress map at a glance
 
@@ -33,6 +33,39 @@ Read from top to bottom. **The thick-bordered ③ Validate data** is our current
 - **Done:** ① Design → ② Edit messages
 - **Current:** ③ Validate data · Diagnose
 - **Planned:** ④ Compare models → ⑤ Test in use
+
+### What can I try now?
+
+Follow the [local web instructions](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md). Whenever you edit a message, the real small Go model independently displays ❓ response-request, 🛠️ progress-report and ✅ completion-report hints. The model file is 73,988 bytes; this demo needs neither a GPU nor an external inference API. It is our own Go classifier, not converted Laya weights.
+
+Percentages are internal model scores, not an accuracy guarantee. The highest-scoring candidate and final decision are displayed separately; insufficient scores produce **abstention**. Inputs are processed by the local server without storage. [PR181](https://github.com/teamswyg/laya-tools/pull/181) merged after CI passed. [PR185](https://github.com/teamswyg/laya-tools/pull/185) improves typography and explanations; local and real-browser checks passed, and GitHub CI is running.
+
+**An executable web feature and adequate semantic quality require separate evidence.** Actual Riido label/state writes remain zero.
+
+A separate diagnostic locked 24 new demo messages and executed each once. It found **an accepted positive current-work result for an explicitly negated English work report** (model score 0.946170). This small AI-authored diagnostic is not an accuracy estimate or final evaluation. The originals and failure are retained; these inputs are excluded from future training, evaluation and model selection.
+
+### New definition pilot: what did we learn?
+
+Preserving the prior full-data failure, we checked the rubric on a separate original set of 48 scenarios and 96 bilingual comments excluded from training.
+
+| Check | Result | Interpretation |
+| --- | --- | --- |
+| Both panels' reference records | **384 records · 1,152 head judgments** | Complete and locked; zero missing, blocked or technically failed records |
+| First-panel rater agreement | Preregistered agreement gates passed | Evidence that AI raters read similarly; not model accuracy |
+| First-panel state support | **11/36 conditions failed · nine with zero support** | Every shortfall concerns semantic UNKNOWN |
+| First-panel UNKNOWN support | Korean request 1/2 · progress 0/0 · completion 1/0; all three English heads 0/0 | Each number is one rater's count among 48 comments |
+| Rubric revisions | **Zero** | No qualifying clause defect; the planned second panel used the exact same rubric |
+| Final reconciliation | **Complete · FAIL** | Structural, record, review and agreement conditions were met; the first 11 UNKNOWN-support failures remain |
+
+**Semantic UNKNOWN and model abstention differ.** UNKNOWN means the text itself does not support a definite semantic judgment; abstention means the model scores do not meet configured thresholds. The second panel cannot erase the first failure. This failed admitted pilot does not authorize final-source authoring or training.
+
+For a separate next procedure, we are considering broader observations of omitted context, referents, attribution and speech acts. The final target remains **400 groups · 1,200 bilingual families · 2,400 comments**, excluding pilot/demo/probe inputs. AI review is neither human gold nor judgments from independently established underlying models.
+
+[Latest issue status](https://github.com/teamswyg/laya-tools/issues/155) · [Execution-cost measurements](https://github.com/teamswyg/laya-tools/tree/main/experiments/live-claims-resource-probe-v1) · [Feature-information limits](https://github.com/teamswyg/laya-tools/tree/main/experiments/claim-feature-information-audit-v1)
+
+
+<details>
+<summary>Prior whole 2,400-input QA results and preserved records</summary>
 
 ### Current counts
 
@@ -86,6 +119,8 @@ We are preparing a small Go model that offers **❓ response-request · 🛠️ 
 [Current full-QA record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6046180651) · [HF preparation snapshot · before whole QA](https://huggingface.co/datasets/JooYoon/riidolaya-development-short-core-pilot-v0.1/tree/eedbc2175a92298652b77a11e16c026b5ecb2b6b/followups/full2400-first-reference-preparation-v0.1) · [한국어](State-Hint-V4-Preparation-KO)
 
 The HF link is an immutable preparation snapshot from before whole QA. At that draft stage, all 1,200 first references in each locale were locked, while separate bilingual review covered 780 / 1,200 pairs with 420 remaining. Bilingual review is now complete, and subsequent whole QA recorded **FAIL**; the table above shows the current status. This is not a raw-data or new-model release.
+
+</details>
 <!-- statehint-wiki-current-end -->
 <details>
 <summary>Detailed verification of the 120 scenario designs</summary>
