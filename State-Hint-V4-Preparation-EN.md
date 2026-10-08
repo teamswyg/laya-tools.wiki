@@ -86,19 +86,15 @@ The SoA storage experiment reduced representation size by **approximately 28.9%*
 
 ### Current work: collect and review a new whole cohort
 
-Verified at **2026-10-08T13:41:14.556Z**. New training runs in this scope remain **zero**.
+Verified at **2026-10-08T16:01:12.536Z**: coding and evidence records **400/400**, independent meaning review **175/400**. Currently verified holds concern **nine semantic records** and **one procedural failure at Source 156**. Separate corrections for 86, 89, 93, 97 and 104 were accepted by their original reviewers; immutable sources and original held versions remain. Source 156's extra-read failure received a preregistered separate actual recheck. Remaining-source review and held-record analysis continue in parallel.
 
-Coding/evidence records for **all 400/400 new sources are saved**. A metadata audit verified 800 stored read-record pairs and bindings to 400 structural reports. Coding-phase storage is **26,387,142 / 67,108,864 bytes**. This does not establish source meaning acceptance or model accuracy.
+[Go frame PR192](https://github.com/teamswyg/laya-tools/pull/192) auto-merged as [145cb01](https://github.com/teamswyg/laya-tools/commit/145cb01f12f5841f6682eb1265eabcece1f7d4e9) after all Linux/macOS/secrets/quality checks in [CI37796659289](https://github.com/teamswyg/laya-tools/actions/runs/37796659289) passed. Conflicting pins across the reference set and a large-input memory-limit bypass were fixed and independently rechecked; full local checks also passed. This is **structural validation of generic declarations**, not semantic quality or data qualification. [English interface and limits](https://github.com/teamswyg/laya-tools/blob/main/docs/semantic-family-frame.en.md).
 
-Independent meaning review is verified through **85/400 sources**. **Four record mismatches remain unresolved**; their sources are neither rewritten nor excluded. Source64's bounded correction was accepted by its original reviewer. Source76's method-order problem received a new independently verified version from a separate actual reviewer reading the same original source. Original holds, the ordering error and the recheck's initial transport error remain preserved. Reviews of the66/69 candidates, scope checks for75/78 and remaining source reviews continue.
+A small Go projection module is being implemented to retain the accepted full-inventory raw bytes and pins, while linking a derived graph separately. It cannot substitute graph pins for full-inventory acceptance or generate producer/reviewer evidence. Eight later QA axes, semantic frames and three head references remain separate.
 
-The first coding metadata audit failed because newly added code demanded a broader directory-permission condition than the frozen contract. Only the audit was corrected; sources, coding records and permissions were unchanged. A limited source excerpt was also unintentionally exposed to the controller in a reviewer message; this procedural deviation is recorded and excluded from reference labeling, training and model selection.
+New families, comments, head references and Fits remain **zero**. Whole 400-source qualification precedes **1,200 families / 2,400 comments**; reference/support/style/safety qualification precedes **exactly two equally budgeted siblings from the fixed parent**. Original 280/40/40/40 splits, DEV 30 short / 10 general, historical failures and .9/.05/T1 remain unchanged. The local web stays available; production quality and usefulness are unproved, with no actual Riido write or model promotion.
 
-[PR191](https://github.com/teamswyg/laya-tools/pull/191) merged after all Linux/macOS/secrets/quality checks in [CI37773226201](https://github.com/teamswyg/laya-tools/actions/runs/37773226201) passed. The Go adapter checks declared **400-source→1,200-family→2,400-bilingual-comment** joins, counts and input limits. Source/frame references remain opaque declarations; the result is **STRUCTURAL_ONLY_QA_PENDING**. Eight proposed QA assessment axes are not eight semantic-frame fields.
-
-New families, comments and head references remain **zero**. Whole-source qualification precedes semantic-frame authoring, bilingual fidelity, naturalness, reference and support qualification, then **exactly two equally budgeted siblings from one fixed parent**. Historical failures, .9/.05/T1 and safety/usefulness gates remain unchanged. The [local web demo](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md) remains available; current-model production quality is unqualified. Actual Riido state writes and new model publications remain zero.
-
-[Latest issue status](https://github.com/teamswyg/laya-tools/issues/155)
+[Latest issue progress](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6063440517)
 
 
 <details>
