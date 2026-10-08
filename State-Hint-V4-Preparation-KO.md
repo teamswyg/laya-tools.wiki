@@ -38,7 +38,7 @@ flowchart TB
 
 [로컬 웹 실행 안내](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.ko.md)를 따라 실행하면, 문장을 수정할 때마다 실제 작은 Go 모델이 ❓응답 요청·🛠️진행 보고·✅완료 보고를 각각 표시합니다. 모델 파일은 73,988바이트이고 이 시연에는 GPU나 외부 추론 API가 필요하지 않습니다. Laya 가중치를 변환한 모델이 아니라 자체 Go 분류기입니다.
 
-백분율은 모델의 내부 점수이고 정확도 보증이 아닙니다. 점수가 가장 높은 후보와 최종 판정을 따로 보여주며, 기준을 충족하지 못하면 **판정 보류**로 표시합니다. 입력은 로컬 서버에서 처리하고 저장하지 않습니다. [PR181](https://github.com/teamswyg/laya-tools/pull/181)은 CI 통과 후 병합됐고, 글자와 설명을 개선하는 [PR185](https://github.com/teamswyg/laya-tools/pull/185)는 로컬·실제 브라우저 검증을 통과한 뒤 GitHub CI가 진행 중입니다.
+백분율은 모델의 내부 점수이고 정확도 보증이 아닙니다. 점수가 가장 높은 후보와 최종 판정을 따로 보여주며, 기준을 충족하지 못하면 **판정 보류**로 표시합니다. 입력은 로컬 서버에서 처리하고 저장하지 않습니다. [PR181](https://github.com/teamswyg/laya-tools/pull/181)은 CI 통과 후 병합됐고, 글자와 설명을 개선한 [PR185](https://github.com/teamswyg/laya-tools/pull/185)도 Linux·macOS·secrets·quality CI를 모두 통과해 병합됐습니다.
 
 **웹 기능을 실행할 수 있다는 것과 의미 판정 품질이 충분하다는 것은 별도입니다.** 뤼이도의 실제 라벨·상태 변경은 아직 하지 않았습니다.
 

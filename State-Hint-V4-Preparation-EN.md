@@ -38,7 +38,7 @@ Read from top to bottom. **The thick-bordered ③ Validate data** is our current
 
 Follow the [local web instructions](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md). Whenever you edit a message, the real small Go model independently displays ❓ response-request, 🛠️ progress-report and ✅ completion-report hints. The model file is 73,988 bytes; this demo needs neither a GPU nor an external inference API. It is our own Go classifier, not converted Laya weights.
 
-Percentages are internal model scores, not an accuracy guarantee. The highest-scoring candidate and final decision are displayed separately; insufficient scores produce **abstention**. Inputs are processed by the local server without storage. [PR181](https://github.com/teamswyg/laya-tools/pull/181) merged after CI passed. [PR185](https://github.com/teamswyg/laya-tools/pull/185) improves typography and explanations; local and real-browser checks passed, and GitHub CI is running.
+Percentages are internal model scores, not an accuracy guarantee. The highest-scoring candidate and final decision are displayed separately; insufficient scores produce **abstention**. Inputs are processed by the local server without storage. [PR181](https://github.com/teamswyg/laya-tools/pull/181) merged after CI passed. [PR185](https://github.com/teamswyg/laya-tools/pull/185) improves typography and explanations; it also merged after Linux, macOS, secrets and quality CI passed.
 
 **An executable web feature and adequate semantic quality require separate evidence.** Actual Riido label/state writes remain zero.
 
