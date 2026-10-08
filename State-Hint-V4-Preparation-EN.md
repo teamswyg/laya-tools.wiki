@@ -86,16 +86,13 @@ The SoA storage experiment reduced representation size by **approximately 28.9%*
 
 ### Current work: collect and review a new whole cohort
 
-Verified at **2026-10-08T16:01:12.536Z**: coding and evidence records **400/400**, independent meaning review **175/400**. Currently verified holds concern **nine semantic records** and **one procedural failure at Source 156**. Separate corrections for 86, 89, 93, 97 and 104 were accepted by their original reviewers; immutable sources and original held versions remain. Source 156's extra-read failure received a preregistered separate actual recheck. Remaining-source review and held-record analysis continue in parallel.
+Verified at **2026-10-08T17:18:09.027Z**: coding and evidence records **400/400**, independent meaning review **225/400**. Current unresolved semantic-record holds: **nine**; procedural holds in the currently selected review versions: **zero**. Separate corrections for 108, 127, 129, 131, 133, 136, 139 and 140 were also accepted by their original reviewers. Sources and all original holds/errors remain. The fresh Source156 review found a separate semantic-record defect; the earlier two-read procedural failure never became PASS.
 
-[Go frame PR192](https://github.com/teamswyg/laya-tools/pull/192) auto-merged as [145cb01](https://github.com/teamswyg/laya-tools/commit/145cb01f12f5841f6682eb1265eabcece1f7d4e9) after all Linux/macOS/secrets/quality checks in [CI37796659289](https://github.com/teamswyg/laya-tools/actions/runs/37796659289) passed. Conflicting pins across the reference set and a large-input memory-limit bypass were fixed and independently rechecked; full local checks also passed. This is **structural validation of generic declarations**, not semantic quality or data qualification. [English interface and limits](https://github.com/teamswyg/laya-tools/blob/main/docs/semantic-family-frame.en.md).
+The full-inventory-to-derived-graph Go module in https://github.com/teamswyg/laya-tools/pull/193 merged after Linux, macOS, secrets and quality CI passed. It retains exact full-record bytes and pins, binding the graph separately. Structural validation does not prove meaning, rights or whole-data qualification. An adapter for historical acceptance/producer/reviewer lineage remains necessary.
 
-A small Go projection module is being implemented to retain the accepted full-inventory raw bytes and pins, while linking a derived graph separately. It cannot substitute graph pins for full-inventory acceptance or generate producer/reviewer evidence. Eight later QA axes, semantic frames and three head references remain separate.
+Six held-record assessments are being checked against previously recorded independent inventories; candidate writes, acceptances and hold clears for these six remain zero. New families, comments, head references and Fits remain **zero**. Whole 400-source qualification precedes **1,200 bilingual families / 2,400 comments**; whole reference/support/style/safety qualification precedes **exactly two equally budgeted siblings**. Frozen splits 280/40/40/40, DEV30 short/10 general and .9/.05/T1 remain. The web preview stays available; production quality and practical usefulness remain unproved, with zero actual Riido writes or model promotion.
 
-New families, comments, head references and Fits remain **zero**. Whole 400-source qualification precedes **1,200 families / 2,400 comments**; reference/support/style/safety qualification precedes **exactly two equally budgeted siblings from the fixed parent**. Original 280/40/40/40 splits, DEV 30 short / 10 general, historical failures and .9/.05/T1 remain unchanged. The local web stays available; production quality and usefulness are unproved, with no actual Riido write or model promotion.
-
-[Latest issue progress](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6063440517)
-
+[Latest issue progress](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6064717771)
 
 <details>
 <summary>Prior whole 2,400-input QA results and preserved records</summary>
