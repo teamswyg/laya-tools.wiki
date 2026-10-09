@@ -12,7 +12,7 @@ The current model is an authored Go feature classifier, **not converted Laya wei
 
 ## Current progress
 
-Recorded complete reviews of official fields and supporting evidence cover 95 of 400 new situations: 95 current passes, zero current holds, and 305 still awaiting complete review. **Material-review counts are not model accuracy.** The previously held item passed a separate author repair and independent re-review. Its historical hold remains preserved.
+Recorded complete reviews of official fields and supporting evidence cover 125 of 400 new situations: 125 current passes, zero current holds, and 275 still awaiting complete review. **Material-review counts are not model accuracy.** The previously held item passed a separate author repair and independent re-review. Its historical hold remains preserved.
 
 The next study retains 400 situations → 1,200 communication families → 2,400 Korean/English comments. After complete meaning, expression, and reference QA, two matched warm fits from the same parent will compare old material with new material. No new fit has run in this continuation.
 
