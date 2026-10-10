@@ -12,7 +12,7 @@ The current model is an authored Go feature classifier, **not converted Laya wei
 
 ## Current progress
 
-Recorded complete reviews of official fields and supporting evidence cover 155 of 400 new situations: 152 current passes, three holds, and 245 still awaiting complete review. **Material-review counts are not model accuracy.** Earlier repaired candidates passed separate author repair and independent re-review. The three current holds remain open, and historical holds are preserved.
+Recorded complete reviews of official fields and supporting evidence cover 175 of 400 new situations: 172 current passes, three holds, and 225 still awaiting complete review. **Material-review counts are not model accuracy.** Earlier repaired candidates passed separate author repair and independent re-review. The three current holds remain open, and historical holds are preserved.
 
 The next study retains 400 situations → 1,200 communication families → 2,400 Korean/English comments. After complete meaning, expression, and reference QA, two matched warm fits from the same parent will compare old material with new material. No new fit has run in this continuation.
 
@@ -23,3 +23,5 @@ Quality on actual development work remains unqualified. Scores do not guarantee 
 [Profiling and launch guide](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md) · [Accumulated work and experiments](https://github.com/teamswyg/laya-tools/issues/155)
 
 Some current holds contain genuine ambiguity. We preserve it rather than inventing intent. One explicit-read-budget exception remains recorded; cumulative read bytes are not peak RAM or physical disk I/O. See the issue for the full record.
+
+One paired observation/FULL correction now requires new checker evidence and separate full400 QA. The old verification snapshot remains immutable; changed bytes are not certified by old pins. No new fit has run.
