@@ -1,6 +1,6 @@
 # Development comment hints: progress map on 2026-10-10
 
-[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6093515496)
+[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6093984875)
 
 When text changes, a small local model independently scores **🛠 current-work reports · ✅ completion reports · ❓ response requests**. This research preview suggests possible labels or emoji. A reported completion does not verify that the actual task is finished.
 
@@ -15,11 +15,11 @@ The current model is an authored Go feature classifier, **not converted Laya wei
 | Stage | Status | Meaning |
 | --- | --- | --- |
 | Local web preview | Running | Observe predictions and abstention while editing text |
-| Complete review of new situations | 305/400 declarations confirmed | 295 current passes, ten holds, 95 awaiting qualification |
+| Complete review of new situations | 315/400 declarations confirmed | 305 current passes, ten holds, 85 awaiting qualification |
 | Amendments and independent re-review | Ten current holds | Amend official findings or supporting evidence while preserving prior records |
 | Updated whole-cohort check | Plan and namespace ready, not executed | Zero metadata findings for two earlier observation changes; later changes need refresh |
-| Author reference joins | 186 original declarations saved | 79 independent reviewer references joined; actual findings, timestamps and histories preserved |
-| Preparation-check automation | Small Go guard fixes and independent re-review | Checks inputs, methods and read budgets; no semantic judgments |
+| Author reference joins | 186 original declarations saved | 88 independent reviewer references joined; actual findings, timestamps and histories preserved |
+| Preparation-check automation | Go guard source reviewed; no actual automatic review | Checks inputs, methods and read budgets; no semantic judgments |
 | Bilingual comment construction and QA | Pending | 1,200 communication families, 2,400 comments |
 | Matched comparison training | Pending | Exactly two matched fits from the same parent |
 | Usefulness on actual work | Unproved | Review counts and internal scores are not accuracy |
@@ -38,6 +38,8 @@ Model execution time differs from complete web latency. Go profiles differ from 
 
 The matched runner built with Go1.27.1 after exact verification of29 actually compiled Go files and four module files. No protected training/evaluation material or model was read, and no fit or evaluation ran.
 
-The 305 confirmed records cover sources 1–305. Twenty situations with insufficient historical read-accounting and input-scope evidence underwent genuinely new observations of registered native inputs. The new results are seventeen passes and three support-only holds; two historical passes became holds in the new review. Prior failures, findings and timestamps remain preserved, with new actual observations and judgments recorded separately. Historical procedures are not retroactively certified. READ, WRITE, process output and actual model display are distinguished.
+The 315 confirmed records cover sources 1–315. Twenty situations with insufficient historical read-accounting and input-scope evidence underwent genuinely new observations of registered native inputs. The new results are seventeen passes and three support-only holds; two historical passes became holds in the new review. Prior failures, findings and timestamps remain preserved, with new actual observations and judgments recorded separately. Historical procedures are not retroactively certified. READ, WRITE, process output and actual model display are distinguished.
 
 [Public bilingual HF snapshot at 305 reviews](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/62ce97ea465948d8185aee25603a2795c88f7958/followups/live-claim-hints-20261010-qualified305/PROGRESS.ko-en.md): only two documentation files were added and verified by download from the immutable revision. This is not a new weight release or training result.
+
+Latest ten reviews completed actual whole-evidence judgments. Oversized final metadata was sharded from already-recorded findings and actual timestamps without replaying semantic inputs; the failure remains preserved. Twenty more situations are under parallel review. The 315-review snapshot adds no trained weights.
