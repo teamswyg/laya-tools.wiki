@@ -1,6 +1,6 @@
 # Development comment hints: progress map on 2026-10-10
 
-[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092218544)
+[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092505456)
 
 When text changes, a small local model independently scores **🛠 current-work reports · ✅ completion reports · ❓ response requests**. This research preview suggests possible labels or emoji. A reported completion does not verify that the actual task is finished.
 
@@ -15,9 +15,10 @@ The current model is an authored Go feature classifier, **not converted Laya wei
 | Stage | Status | Meaning |
 | --- | --- | --- |
 | Local web preview | Running | Observe predictions and abstention while editing text |
-| Complete review of new situations | 225/400 reviewed | 225 current passes, zero holds, 175 pending |
-| Earlier held material amendments | Independent re-review passed | Fresh observations and full support checked; prior holds preserved |
-| Updated whole-cohort check | Plan preparation | Preserve prior verification and check all400 against new references |
+| Complete review of new situations | 255/400 reviewed | 253 current passes, two holds, 145 pending |
+| Amendments and independent re-review | Earlier repairs passed; two new holds | Temporal-relation repairs pending; all prior records preserved |
+| Updated whole-cohort check | Plan and namespace ready, not executed | Zero metadata findings for two earlier observation changes; later changes need refresh |
+| Author reference joins | 186 original declarations saved | Independent reviewer rebindings and amended-author checks remain pending |
 | Bilingual comment construction and QA | Pending | 1,200 communication families, 2,400 comments |
 | Matched comparison training | Pending | Exactly two matched fits from the same parent |
 | Usefulness on actual work | Unproved | Review counts and internal scores are not accuracy |
@@ -32,4 +33,6 @@ Model execution time differs from complete web latency. Go profiles differ from 
 
 [Profiling guide](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md) · [Earlier 205-review snapshot](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092033097) · [Accumulated experiments](https://github.com/teamswyg/laya-tools/issues/155)
 
-[Public English HF snapshot](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/d2f16c85e5d22f1bae1e4ad43a376f723f615197/followups/live-claim-hints-continuation-20261010-review225/README.en.md): only three public progress files were added and verified after publication. No new model weights were uploaded.
+[Earlier 225-review public English HF snapshot](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/d2f16c85e5d22f1bae1e4ad43a376f723f615197/followups/live-claim-hints-continuation-20261010-review225/README.en.md): only three public progress files were added and verified after publication. No new model weights were uploaded.
+
+The matched runner built with Go1.27.1 after exact verification of29 actually compiled Go files and four module files. No protected training/evaluation material or model was read, and no fit or evaluation ran.
