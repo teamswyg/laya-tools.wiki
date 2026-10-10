@@ -43,3 +43,5 @@ The 315 confirmed records cover sources 1–315. Twenty situations with insuffic
 [Public bilingual HF snapshot at 305 reviews](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/62ce97ea465948d8185aee25603a2795c88f7958/followups/live-claim-hints-20261010-qualified305/PROGRESS.ko-en.md): only two documentation files were added and verified by download from the immutable revision. This is not a new weight release or training result.
 
 Latest ten reviews completed actual whole-evidence judgments. Oversized final metadata was sharded from already-recorded findings and actual timestamps without replaying semantic inputs; the failure remains preserved. Twenty more situations are under parallel review. The 315-review snapshot adds no trained weights.
+
+[Public bilingual HF snapshot at 315 reviews](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/f118fcbafd91e45ed963a061449a0c825d8cf893/followups/live-claim-hints-20261010-qualified315/PROGRESS.ko-en.md): two public documents were added and verified by downloading the immutable revision. No new weights or training results were released.

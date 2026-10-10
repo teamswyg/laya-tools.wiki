@@ -43,3 +43,5 @@
 [Hugging Face 305건 시점의 공개 한·영 기록](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/62ce97ea465948d8185aee25603a2795c88f7958/followups/live-claim-hints-20261010-qualified305/PROGRESS.ko-en.md): 문서 두 파일만 추가하고 고정 버전에서 내려받아 내용을 대조했습니다. 새 가중치나 학습 결과는 아닙니다.
 
 추가 10건은 실제 전체 근거 검토를 마쳤습니다. 최종 기록의 크기 한도 초과는 이미 기록된 판정·실제 시각을 작은 파일로 나눠 복구했고, 본문을 반복 검토하지 않았습니다. 실패도 보존했습니다. 다음 20건은 병렬 검토 중입니다. 315건 시점의 기록에는 새 학습 가중치가 없습니다.
+
+[Hugging Face 315건 시점의 공개 한·영 기록](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/f118fcbafd91e45ed963a061449a0c825d8cf893/followups/live-claim-hints-20261010-qualified315/PROGRESS.ko-en.md): 공개 문서 두 파일을 추가하고 고정 버전에서 내려받아 내용을 확인했습니다. 모델 가중치나 학습 결과를 새로 올린 것은 아닙니다.
