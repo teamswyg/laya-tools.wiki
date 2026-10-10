@@ -1,6 +1,6 @@
 # Development comment hints: progress map on 2026-10-10
 
-[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6093278277)
+[한국어](Live-Claim-Hints-Continuation-2026-10-10) · [Latest detailed record](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6093515496)
 
 When text changes, a small local model independently scores **🛠 current-work reports · ✅ completion reports · ❓ response requests**. This research preview suggests possible labels or emoji. A reported completion does not verify that the actual task is finished.
 
@@ -15,10 +15,11 @@ The current model is an authored Go feature classifier, **not converted Laya wei
 | Stage | Status | Meaning |
 | --- | --- | --- |
 | Local web preview | Running | Observe predictions and abstention while editing text |
-| Complete review of new situations | 275/400 declarations confirmed | 268 current passes, seven holds, 125 awaiting qualification |
-| Amendments and independent re-review | Seven current holds | Amend official findings or supporting evidence while preserving prior records |
+| Complete review of new situations | 305/400 declarations confirmed | 295 current passes, ten holds, 95 awaiting qualification |
+| Amendments and independent re-review | Ten current holds | Amend official findings or supporting evidence while preserving prior records |
 | Updated whole-cohort check | Plan and namespace ready, not executed | Zero metadata findings for two earlier observation changes; later changes need refresh |
-| Author reference joins | 186 original declarations saved | Independent reviewer joins are being checked; amended authors and histories remain preserved |
+| Author reference joins | 186 original declarations saved | 79 independent reviewer references joined; actual findings, timestamps and histories preserved |
+| Preparation-check automation | Small Go guard fixes and independent re-review | Checks inputs, methods and read budgets; no semantic judgments |
 | Bilingual comment construction and QA | Pending | 1,200 communication families, 2,400 comments |
 | Matched comparison training | Pending | Exactly two matched fits from the same parent |
 | Usefulness on actual work | Unproved | Review counts and internal scores are not accuracy |
@@ -29,7 +30,7 @@ Partial success does not certify the whole study. Ambiguity remains explicit. **
 
 Current model quality is **unqualified for production**. One newly authored current-work/question sentence produced abstention on all three heads. This separate smoke check used no protected research material and is not an accuracy evaluation. Existing decision thresholds remain unchanged.
 
-Model execution time differs from complete web latency. Go profiles differ from total process and GPU memory. The current idle server RSS snapshot of 12,416 KiB is neither peak memory nor a minimum-hardware claim. Historical read-accounting and input-scope evidence gaps remain recorded; cumulative bytes do not measure physical disk I/O.
+Model execution time differs from complete web latency. Go profiles differ from total process and GPU memory. The recent idle server RSS snapshot of 12,416 KiB is neither peak memory nor a minimum-hardware claim. Historical read-accounting and input-scope evidence gaps remain recorded; cumulative bytes do not measure physical disk I/O.
 
 [Profiling guide](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.en.md) · [Earlier 205-review snapshot](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092033097) · [Accumulated experiments](https://github.com/teamswyg/laya-tools/issues/155)
 
@@ -37,6 +38,6 @@ Model execution time differs from complete web latency. Go profiles differ from 
 
 The matched runner built with Go1.27.1 after exact verification of29 actually compiled Go files and four module files. No protected training/evaluation material or model was read, and no fit or evaluation ran.
 
-The 275 confirmed records cover sources 1–255 and 276–295. Twenty other situations have semantic findings but remain procedurally held because complete read-accounting and historical input-scope evidence are insufficient. The 125 awaiting qualification are not all unread. READ and WRITE are separated, and prior failures are preserved.
+The 305 confirmed records cover sources 1–305. Twenty situations with insufficient historical read-accounting and input-scope evidence underwent genuinely new observations of registered native inputs. The new results are seventeen passes and three support-only holds; two historical passes became holds in the new review. Prior failures, findings and timestamps remain preserved, with new actual observations and judgments recorded separately. Historical procedures are not retroactively certified. READ, WRITE, process output and actual model display are distinguished.
 
-Ten of these situations have started a genuinely new observation of registered native inputs. This rereads underlying material and is distinct from replaying old review captures or retimestamping old findings. Historical procedural holds remain until actual new observation and review finish.
+[Public bilingual HF snapshot at 305 reviews](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/62ce97ea465948d8185aee25603a2795c88f7958/followups/live-claim-hints-20261010-qualified305/PROGRESS.ko-en.md): only two documentation files were added and verified by download from the immutable revision. This is not a new weight release or training result.
