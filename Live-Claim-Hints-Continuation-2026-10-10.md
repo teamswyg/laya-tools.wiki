@@ -1,6 +1,6 @@
 # 개발 댓글 힌트: 2026-10-10 진행 지도
 
-[English](Live-Claim-Hints-Continuation-2026-10-10-English) · [최신 상세 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092131943)
+[English](Live-Claim-Hints-Continuation-2026-10-10-English) · [최신 상세 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092218544)
 
 텍스트를 바꾸면 작은 로컬 모델이 **🛠 진행 보고 · ✅ 완료 보고 · ❓ 응답 요청**을 각각 판정합니다. 라벨이나 이모지를 제안하는 연구용 시연입니다. 글에 완료 주장이 있다는 것과 실제 업무가 완료됐다는 것은 별개입니다.
 
@@ -15,9 +15,9 @@
 | 단계 | 상태 | 의미 |
 | --- | --- | --- |
 | 로컬 웹 시연 | 실행 중 | 입력을 바꾸면서 결과와 보류를 관찰 |
-| 새 상황 전체 검토 | 215/400건 검토 | 현재 통과 214건, 보류 1건, 남은 검토 185건 |
-| 보류 자료 수정 | 진행 중 | 관측값과 전체 지원 기록을 함께 수정하고 독립 재검토 |
-| 변경 자료 전체 검사 | 대기 | 기존 검증 기록을 보존하고 새 참조로 400건 검사 |
+| 새 상황 전체 검토 | 225/400건 검토 | 현재 통과 225건, 보류 0건, 남은 검토 175건 |
+| 기존 보류 자료 수정 | 독립 재검토 통과 | 새 관측값·전체 근거를 확인, 이전 보류 이력 보존 |
+| 변경 자료 전체 검사 | 계획 준비 중 | 기존 검증 기록을 보존하고 새 참조로 400건 검사 |
 | 한·영 댓글 구성·검증 | 대기 | 1,200개 의사소통 가족, 댓글 2,400개 |
 | 비교 학습 | 대기 | 같은 부모 모델에서 조건을 맞춘 두 번의 학습 |
 | 실제 업무 유용성 입증 | 미완료 | 자료 검토 수나 내부 점수는 정확도가 아님 |
@@ -31,3 +31,5 @@
 추론 시간과 웹 응답 시간은 다릅니다. Go 프로파일과 전체 프로세스·GPU 메모리도 다릅니다. 과거 RSS 관측값 14,064 KiB는 최대 메모리나 최소 사양을 뜻하지 않습니다. 명시적 읽기 예산 초과 1건은 계속 기록에 남겨 두며, 누적 바이트를 실제 디스크 I/O로 해석하지 않습니다.
 
 [프로파일링 안내](https://github.com/teamswyg/laya-tools/blob/main/docs/live-claims-demo.ko.md) · [이전 205건 시점 기록](https://github.com/teamswyg/laya-tools/issues/155#issuecomment-6092033097) · [누적 실험](https://github.com/teamswyg/laya-tools/issues/155)
+
+[Hugging Face 공개 한글 기록](https://huggingface.co/JooYoon/riidolaya-development-claim-hints-semantic-contrast-v0.1/blob/d2f16c85e5d22f1bae1e4ad43a376f723f615197/followups/live-claim-hints-continuation-20261010-review225/README.ko.md): 공개 진행 문서 세 파일만 추가했고 게시 후 내용을 대조했습니다. 새 모델 가중치는 올리지 않았습니다.
